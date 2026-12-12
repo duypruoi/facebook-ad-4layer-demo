@@ -245,6 +245,27 @@ def _khoi_phuc_dau_tieng_viet(text: str) -> str:
     return chuan_hoa_chinh_ta_viet(text)
 
 
+class _RapidOcrAdapter:
+    """Lớp bọc giúp RapidOCR hoạt động giống hệt giao diện reader.readtext() của EasyOCR."""
+    def __init__(self):
+        from rapidocr_onnxruntime import RapidOCR
+        self._engine = RapidOCR()
+
+    def readtext(self, image, detail=1, **kwargs):
+        from pathlib import Path
+        img_input = str(image) if isinstance(image, Path) else image
+        result, _ = self._engine(img_input)
+        if not result:
+            return []
+        if detail == 0:
+            return [str(item[1]).strip() for item in result if len(item) >= 2 and str(item[1]).strip()]
+        return [
+            (item[0], str(item[1]).strip(), float(item[2]) if len(item) > 2 else 0.9)
+            for item in result
+            if len(item) >= 2 and str(item[1]).strip()
+        ]
+
+
 def _get_easy_ocr():
     global _EASY_OCR_READER, _EASY_OCR_UNAVAILABLE
     if _EASY_OCR_UNAVAILABLE:
@@ -254,8 +275,11 @@ def _get_easy_ocr():
             import easyocr
             _EASY_OCR_READER = easyocr.Reader(["vi", "en"], gpu=False, verbose=False)
         except Exception:
-            _EASY_OCR_UNAVAILABLE = True
-            return None
+            try:
+                _EASY_OCR_READER = _RapidOcrAdapter()
+            except Exception:
+                _EASY_OCR_UNAVAILABLE = True
+                return None
     return _EASY_OCR_READER
 
 
