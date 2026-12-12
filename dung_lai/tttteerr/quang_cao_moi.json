@@ -1,0 +1,34 @@
+{
+  "id": "tttteerr_moi",
+  "nguon_goc": "tttteerr",
+  "meta": {
+    "advertiser": "Bánh Quy Hoàng Gia"
+  },
+  "creative": {
+    "primary_text": "Thưởng thức ngay hương vị bánh quy bơ thơm ngon giòn rụm tan chảy trong miệng",
+    "headline": "Hương vị bơ sữa đậm đà",
+    "description": null,
+    "cta": "Mua ngay",
+    "display_link": "banhquyhoanggia.vn",
+    "text_in_image": [
+      "Bánh Quy Giòn Rụm",
+      "Thử Ngay"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Hộp bánh quy bơ cao cấp mở nắp với những chiếc bánh vàng óng, giòn rụm được xếp ngay ngắn bên trong",
+    "boi_canh": "Bối cảnh sân khấu biểu diễn âm nhạc chuyên nghiệp, ánh sáng đèn pha màu đỏ rực rỡ #DC2626 và đen #000000, nổi bật chi tiết chiếc bánh quy và dòng chữ trắng #FFFFFF",
+    "bang_mau": "#DC2626, #FFFFFF, #000000"
+  },
+  "noi_dung_offer": {
+    "hua_gi": null,
+    "dieu_kien": null,
+    "cach_nhan": null
+  },
+  "bang_chung": {
+    "Social Proof": "Được hàng triệu tín đồ ăn vặt yêu thích mỗi ngày",
+    "Active": "Năng lượng bùng nổ trong từng chiếc bánh giòn tan",
+    "Amazed": "Trải nghiệm vị giác tuyệt vời khó quên ngay từ miếng cắn đầu tiên"
+  },
+  "prompt_anh": "A professional music stage photography style poster, vibrant red #DC2626 and black #000000 lighting, featuring a premium butter cookies box open with golden crispy cookies, minimalist white #FFFFFF typography layout, high contrast, dynamic lighting performance atmosphere, wide horizontal 1.91:1 ratio."
+}

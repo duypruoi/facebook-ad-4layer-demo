@@ -40,7 +40,7 @@ pip install -r requirements.txt
 ### Bước 3: Chạy thử trực tiếp với ảnh quảng cáo bất kỳ (Chế độ `api`)
 1. Thiết lập biến môi trường `GEMINI_API_KEY` trước khi chạy server (Windows PowerShell):
        $env:GEMINI_API_KEY="DAN_API_KEY_CUA_THAY_VAO_DAY"
-       $env:MO_HINH="gemini-3.5-flash-lite"
+       $env:PYTHONUTF8="1"
        $env:PYTHONUTF8=1; $env:PYTHONIOENCODING="utf-8"
        python demo_web.py
 2. Trên giao diện web:

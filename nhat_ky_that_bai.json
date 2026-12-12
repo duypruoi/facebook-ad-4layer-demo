@@ -597,6 +597,18 @@
         "Độ khớp cảm xúc Lớp 1 còn thấp (0.25).",
         "Cơ chế offer Lớp 4 chưa khớp hoàn toàn (0.625)."
       ]
+    },
+    {
+      "id": "tttteerr",
+      "thoi_gian": "2026-12-12 19:54:34",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "bánh quy",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.7917,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.5)."
+      ]
     }
   ]
 }
