@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0",
+  "id": "66666666",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Shopee",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)",
+    "kich_thuoc_anh": "602x477",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 13,
+        "so_ky_tu": 65,
+        "so_doan": 1,
+        "cac_doan": [
+          "MỪNG SINH NHẬT SHOPEE CÙNG LINEUP BÙNG NỔ SAO LIVE ĐỈNH CHÓP 🥳..."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 5,
+        "so_ky_tu": 24,
+        "so_doan": 1,
+        "cac_doan": [
+          "SAO LIVE ĐỈNH CHÓP 11.12"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 13,
+        "so_doan": 1,
+        "cac_doan": [
+          "Tìm hiểu thêm"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "VN.SHP.EE"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 15,
+        "so_ky_tu": 69,
+        "so_doan": 4,
+        "cac_doan": [
+          "TRỰC TIẾP",
+          "7,3K",
+          "chả có nhiều đó thôi đó. Dạ. Các",
+          "Nhấp để mở rộng"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "66666666.png",
+    "primary_text": "MỪNG SINH NHẬT SHOPEE CÙNG LINEUP BÙNG NỔ SAO LIVE ĐỈNH CHÓP 🥳...",
+    "headline": "SAO LIVE ĐỈNH CHÓP 11.12",
+    "description": null,
+    "cta": "Tìm hiểu thêm",
+    "display_link": "VN.SHP.EE",
+    "text_in_image": "TRỰC TIẾP | 7,3K | chả có nhiều đó thôi đó. Dạ. Các | Nhấp để mở rộng",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite"
+  },
+  "layer1": {
+    "topic": "shopping",
+    "sentiments": [
+      "cheerful",
+      "active",
+      "youthful"
+    ],
+    "strategies": [
+      "Human",
+      "Culture"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Nhấn nút Tìm hiểu thêm hoặc tham gia xem livestream",
+      "reason": "Sự kiện sinh nhật Shopee với dàn sao live đỉnh chóp thu hút người xem"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Social Identity",
+      "Active"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Active",
+          "Cheerful"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Active"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Social Identity",
+          "Active"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "MỪNG SINH NHẬT SHOPEE CÙNG LINEUP BÙNG NỔ SAO LIVE ĐỈNH CHÓP, SAO LIVE ĐỈNH CHÓP 11.12",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Video",
+    "grid_layout": "1_khung",
+    "so_anh_con": 1,
+    "aspect_ratio": "4:5 (dọc)",
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "visual_style": "Ảnh chụp màn hình livestream sự kiện ca nhạc giải trí với sân khấu ánh sáng đỏ rực.",
+    "color_palette": [
+      "#DC2626",
+      "#000000",
+      "#FFFFFF"
+    ],
+    "components": {
+      "logo": true,
+      "product": false,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Phải",
+      "product": "Không có",
+      "text_block": "Dưới-Giữa"
+    },
+    "focal_element": "Ba nghệ sĩ đang biểu diễn trên sân khấu live",
+    "text_ratio": "<20%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Giá đặc biệt / bảng giá"
+    ],
+    "promise_text": "Sinh nhật Shopee với các chương trình Sao Live đỉnh chóp 11.12",
+    "price": null,
+    "conditions": [
+      "Thời gian"
+    ],
+    "conditions_text": "Ngày 11.12",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Website"
+      ],
+      "cta_text": "Tìm hiểu thêm",
+      "link": "VN.SHP.EE"
+    },
+    "completeness": "Thiếu 1 phần",
+    "evidence": "SAO LIVE ĐỈNH CHÓP 11.12, MỪNG SINH NHẬT SHOPEE",
+    "notes": ""
+  }
+}

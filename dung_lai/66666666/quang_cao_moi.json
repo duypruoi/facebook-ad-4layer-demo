@@ -1,0 +1,33 @@
+{
+  "id": "66666666_moi",
+  "nguon_goc": "66666666",
+  "meta": {
+    "advertiser": "Shopee Vietnam Official"
+  },
+  "creative": {
+    "primary_text": "Bữa tiệc âm nhạc cực đỉnh chờ đón bạn tại đại tiệc âm nhạc trực tuyến hôm nay.",
+    "headline": "Săn deal hot ngay",
+    "description": null,
+    "cta": "Xem ngay",
+    "display_link": "shopee.vn",
+    "text_in_image": [
+      "ĐẠI NHẠC HỘI SAO VÀNG",
+      "XEM LIVESTREAM NGAY"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Ba ca sĩ trẻ nổi tiếng đang biểu diễn năng động dưới ánh đèn sân khấu rực rỡ",
+    "boi_canh": "Màn hình phát trực tiếp sự kiện âm nhạc với tông màu chủ đạo đỏ rực và đen huyền bí, phong cách đồ họa hiện đại",
+    "bang_mau": "#DC2626, #000000, #FFFFFF"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Ưu đãi giá đặc biệt trong khung giờ vàng",
+    "dieu_kien": "Áp dụng trong thời gian diễn ra sự kiện trực tiếp",
+    "cach_nhan": "Nhấp vào nút CTA để truy cập website nhận ưu đãi"
+  },
+  "bang_chung": {
+    "Social Identity": "Hình ảnh nghệ sĩ biểu diễn tạo sự gần gũi và kết nối cộng đồng",
+    "Active": "Không khí âm nhạc sôi động kích thích tương tác trực tiếp"
+  },
+  "prompt_anh": "A dynamic livestream concert screenshot with three popular artists performing on a stage illuminated by glowing red lights and deep black shadows, modern graphic style, vibrant atmosphere, color palette of #DC2626, #000000, #FFFFFF, 4:5 vertical ratio, high energy performance"
+}

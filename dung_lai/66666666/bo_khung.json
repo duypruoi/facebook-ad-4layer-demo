@@ -1,0 +1,120 @@
+{
+  "id_goc": "66666666",
+  "lop1": {
+    "chu_de": "shopping",
+    "cam_xuc_nguoi_xem": [
+      "cheerful",
+      "active",
+      "youthful"
+    ],
+    "thu_phap_hinh_anh": [
+      "Human",
+      "Culture"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Social Identity",
+      "Active"
+    ],
+    "theo_o": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Active",
+          "Cheerful"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Active"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Social Identity",
+          "Active"
+        ]
+      }
+    }
+  },
+  "lop3": {
+    "dang": "Video",
+    "kieu_luoi_anh": "1_khung",
+    "so_anh_con": 1,
+    "ti_le_khung": "4:5 (dọc)",
+    "kieu_bo_cuc": "Người cầm hoặc dùng sản phẩm",
+    "phong_cach_do_hoa": "Ảnh chụp màn hình livestream sự kiện ca nhạc giải trí với sân khấu ánh sáng đỏ rực.",
+    "bang_mau": [
+      "#DC2626",
+      "#000000",
+      "#FFFFFF"
+    ],
+    "diem_nhan_thi_giac": "Ba nghệ sĩ đang biểu diễn trên sân khấu live",
+    "vi_tri": {
+      "logo": "Trên-Phải",
+      "product": "Không có",
+      "text_block": "Dưới-Giữa"
+    },
+    "ti_le_chu_tren_anh": "<20%",
+    "thanh_phan": {
+      "logo": true,
+      "product": false,
+      "human": true,
+      "overlay_text": true
+    },
+    "o_chu": {
+      "primary_text": {
+        "co_hien_thi": true,
+        "vai_tro": "Kể chuyện / giới thiệu",
+        "do_dai": "Ngắn (<3 dòng)",
+        "so_tu_muc_tieu": 13,
+        "so_doan_muc_tieu": 1
+      },
+      "headline": {
+        "co_hien_thi": true,
+        "vai_tro": "Nêu offer",
+        "so_tu_muc_tieu": 5
+      },
+      "description": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy",
+        "so_tu_muc_tieu": 0
+      },
+      "cta": {
+        "co_hien_thi": true,
+        "vai_tro": "Kêu gọi hành động",
+        "so_tu_muc_tieu": 3
+      },
+      "display_link": {
+        "co_hien_thi": true,
+        "vai_tro": "Tên miền"
+      },
+      "text_in_image": {
+        "co_hien_thi": true,
+        "so_tu_muc_tieu": 15,
+        "so_doan_muc_tieu": 4
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Giá đặc biệt / bảng giá"
+    ],
+    "loai_dieu_kien": [
+      "Thời gian"
+    ],
+    "kenh_nhan": [
+      "Nút CTA",
+      "Website"
+    ],
+    "du_3_phan": "Thiếu 1 phần"
+  }
+}

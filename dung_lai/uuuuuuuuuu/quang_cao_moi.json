@@ -1,0 +1,35 @@
+{
+  "id": "uuuuuuuuuu_moi",
+  "nguon_goc": "uuuuuuuuuu",
+  "meta": {
+    "advertiser": "Học Viện Thanh Nhạc VocalPro"
+  },
+  "creative": {
+    "primary_text": "Cam kết làm chủ giọng hát, hát đúng nốt và nâng tông rõ rệt chỉ sau 8 buổi cùng giảng viên Nhạc viện. Đăng ký ngay hôm nay nhận ưu đãi!",
+    "headline": "Tặng Buổi Thu Âm Studio Và Giảm 1 Triệu Học Phí",
+    "description": null,
+    "cta": "Đăng ký ngay",
+    "display_link": "vocalpro.edu.vn",
+    "text_in_image": [
+      "KHÓA HỌC THANH NHẠC KÈM 1-1",
+      "GIẢM 1.000.000Đ + TẶNG BUỔI THU ÂM",
+      "ĐĂNG KÝ NGAY"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Giảng viên thanh nhạc chuyên nghiệp đang hướng dẫn học viên luyện giọng bên đàn piano sang trọng và micro studio cao cấp",
+    "boi_canh": "Album thiết kế dạng 5 ảnh ghép (2 ô lớn phía trên, 3 ô nhỏ phía dưới) thể hiện lộ trình học ca hát, lịch khai giảng tháng mới và hình ảnh phòng thu. Phông nền đỏ rượu quý phái (#800000), khung viền và chữ nổi bật màu vàng kim (#FFD700) kết hợp chữ trắng chèn thông tin chi tiết (#FFFFFF).",
+    "bang_mau": "#FFD700, #800000, #FFFFFF"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Giảm ngay 1.000.000đ học phí và tặng 1 buổi thu âm studio chuyên nghiệp",
+    "dieu_kien": "Dành cho học viên mới đăng ký khóa học thanh nhạc tháng này",
+    "cach_nhan": "Nhấn nút 'Đăng ký ngay' hoặc nhắn tin trực tiếp cho trang"
+  },
+  "bang_chung": {
+    "Guarantees": "Cam kết làm chủ giọng hát, hát đúng nốt và nâng tông rõ rệt chỉ sau 8 buổi",
+    "Authority": "Đội ngũ giảng viên đào tạo trực tiếp tốt nghiệp từ Nhạc viện",
+    "Concreteness": "Lộ trình 8 buổi rõ ràng, giảm 1.000.000đ học phí và tặng 1 buổi thu âm studio"
+  },
+  "prompt_anh": "A professional graphic design layout featuring a 5-photo album grid (2 on top, 3 on bottom) for a singing academy advertisement. The visual showcases a professional vocal instructor teaching a student at a grand piano with a studio condenser microphone. Burgundy red background (#800000), elegant metallic gold frames and accent labels (#FFD700), clean white typography overlay (#FFFFFF). Studio atmosphere, warm luxury lighting, high-end promotional course banner style, ultra detailed, 8k resolution."
+}

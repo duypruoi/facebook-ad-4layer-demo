@@ -1,0 +1,101 @@
+{
+  "id_goc": "cccccc",
+  "lop1": {
+    "chu_de": "food_beverage",
+    "cam_xuc_nguoi_xem": [
+      "cheerful",
+      "eager"
+    ],
+    "thu_phap_hinh_anh": [
+      "Human",
+      "Literal"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Concreteness",
+      "Emotional Appeal"
+    ],
+    "theo_o": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Emotional Appeal"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Emotional Appeal"
+        ]
+      }
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "ti_le_khung": "4:5 (dọc)",
+    "kieu_bo_cuc": "Người cầm hoặc dùng sản phẩm",
+    "vi_tri": {
+      "logo": "Trên-Trái",
+      "product": "Trên-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "thanh_phan": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "o_chu": {
+      "primary_text": {
+        "co_hien_thi": true,
+        "vai_tro": "Nêu offer"
+      },
+      "headline": {
+        "co_hien_thi": true,
+        "vai_tro": "Nêu offer"
+      },
+      "description": {
+        "co_hien_thi": true,
+        "vai_tro": "Mô tả tính năng"
+      },
+      "cta": {
+        "co_hien_thi": true,
+        "vai_tro": "Kêu gọi hành động"
+      },
+      "display_link": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy"
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Voucher / ưu đãi trực tiếp"
+    ],
+    "loai_dieu_kien": [
+      "Số lượng",
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "kenh_nhan": [
+      "Nút CTA"
+    ],
+    "du_3_phan": "Đủ"
+  }
+}

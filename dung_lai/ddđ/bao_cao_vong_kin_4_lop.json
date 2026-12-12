@@ -1,0 +1,78 @@
+{
+  "thoi_gian_kiem_tra": "2026-12-06 11:55:34",
+  "diem_nhat_quan_tong_the": 0.7542,
+  "ket_luan": "ĐẠT (Nhất quán cao)",
+  "lop1": {
+    "cam_xuc_goc": [
+      "cheerful",
+      "eager",
+      "urgent"
+    ],
+    "cam_xuc_mo_xe_nguoc": [
+      "cheerful",
+      "eager",
+      "urgent"
+    ],
+    "goc_thu_phap": [
+      "Human",
+      "Contrast",
+      "Storytelling"
+    ],
+    "moi_thu_phap": [
+      "Human",
+      "Contrast",
+      "Storytelling"
+    ],
+    "jaccard": 1.0
+  },
+  "lop2": {
+    "chien_luoc_goc": [
+      "Emotional Appeal",
+      "Problem-Solution",
+      "Eager"
+    ],
+    "chien_luoc_mo_xe_nguoc": [
+      "Emotional Appeal",
+      "Problem-Solution",
+      "Concreteness"
+    ],
+    "jaccard": 0.5
+  },
+  "lop3": {
+    "ti_le_khung_khop": true,
+    "kieu_bo_cuc_khop": true,
+    "vi_tri_khop": {
+      "logo": false,
+      "product": false,
+      "text_block": false
+    },
+    "o_chu_khop": {
+      "primary_text": true,
+      "headline": false,
+      "description": false,
+      "cta": true,
+      "text_in_image": true
+    },
+    "ti_le_dat": 0.6
+  },
+  "lop4": {
+    "co_offer_khop": true,
+    "uu_dai_goc": [
+      "Giảm giá",
+      "Deal ngập tràn"
+    ],
+    "uu_dai_mo_xe_nguoc": [
+      "Giảm giá",
+      "Deal ngập tràn",
+      "Quà tặng"
+    ],
+    "dieu_kien_goc": [
+      "Không có điều kiện"
+    ],
+    "dieu_kien_mo_xe_nguoc": [
+      "Không có điều kiện"
+    ],
+    "diem_trung_binh_lop4": 0.9167
+  },
+  "nguon_doi_chieu": "Gemini Multimodal (Ảnh mới + 5 ô chữ mới)"
+}

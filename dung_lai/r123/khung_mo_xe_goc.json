@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "id": "r123",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Ponnie Vietnam",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "Windows Native Vietnamese OCR (vi)",
+    "kich_thuoc_anh": "723x806"
+  },
+  "creative": {
+    "image_file": "r123.png",
+    "primary_text": "x Ai nöi dCra tré hiéu chuyén mới cö keo, cön dL'ra tré hif chång thé cö quä? ...",
+    "headline": "Ponnie Vietnam",
+    "description": "Sån phäm/Dtch vu",
+    "cta": "Mua ngay",
+    "display_link": null,
+    "text_in_image": "PONNIE | NGON .7TH!T | s DEALNCÄPTRAN | Naturehike | NG4p | NGAP THITTI",
+    "notes": "Trích xuất offline bằng Windows Native Vietnamese OCR (vi)"
+  },
+  "layer1": {
+    "topic": "food_beverage",
+    "sentiments": [
+      "cheerful",
+      "eager"
+    ],
+    "strategies": [
+      "Human",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Khám phá sản phẩm / ưu đãi từ Ponnie Vietnam",
+      "reason": "PONNIE"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Emotional Appeal"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Emotional Appeal"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Emotional Appeal"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "PONNIE | NGON .7TH!T | s DEALNCÄPTRAN | Naturehike | NG4p | NGAP THITTI",
+    "notes": "Phân tích rule offline (Windows Native Vietnamese OCR (vi))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "4:5 (dọc)",
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Trên-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Người dùng / sản phẩm nổi bật",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Mô tả tính năng"
+      }
+    },
+    "notes": "Tỷ lệ khung 4:5, trọng tâm Trên-Giữa"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Voucher / ưu đãi trực tiếp"
+    ],
+    "promise_text": "PONNIE",
+    "price": null,
+    "conditions": [
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "conditions_text": "Áp dụng theo thông báo trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA"
+      ],
+      "cta_text": "Mua ngay",
+      "link": null
+    },
+    "completeness": "Đủ",
+    "evidence": "Ponnie Vietnam",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id_goc": "cccc",
+  "lop1": {
+    "chu_de": "education",
+    "cam_xuc_nguoi_xem": [
+      "eager",
+      "amazed",
+      "excited"
+    ],
+    "thu_phap_hinh_anh": [
+      "Literal",
+      "Social Proof",
+      "Storytelling"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Emotional Appeal",
+      "Problem-Solution",
+      "Eager"
+    ],
+    "theo_o": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Emotional Appeal",
+          "Eager"
+        ]
+      },
+      "headline": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Emotional Appeal",
+          "Eager"
+        ]
+      }
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "ti_le_khung": "1:1 (vuông)",
+    "kieu_bo_cuc": "Sản phẩm ở trung tâm",
+    "phong_cach_do_hoa": "Poster đồ họa vector 2D/3D tươi sáng, nền vàng kem ấm, vật phẩm trung tâm nổi bật kèm minh họa bối cảnh giao thông phía dưới",
+    "bang_mau": [
+      "#FDE68A",
+      "#DC2626",
+      "#FFFFFF"
+    ],
+    "diem_nhan_thi_giac": "Hình ảnh chiếc điện thoại iPhone 18 Pro Max ở chính giữa",
+    "vi_tri": {
+      "logo": "Trên-Giữa",
+      "product": "Giữa-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "thanh_phan": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "o_chu": {
+      "primary_text": {
+        "co_hien_thi": true,
+        "vai_tro": "Nêu offer"
+      },
+      "headline": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy"
+      },
+      "description": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy"
+      },
+      "cta": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy"
+      },
+      "display_link": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy"
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Trúng thưởng"
+    ],
+    "loai_dieu_kien": [
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "kenh_nhan": [
+      "Không thấy"
+    ],
+    "du_3_phan": "Thiếu 1 phần"
+  }
+}

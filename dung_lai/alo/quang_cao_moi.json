@@ -1,0 +1,126 @@
+{
+  "id": "alo_moi",
+  "nguon_goc": "alo",
+  "che_do": "rule_offline",
+  "creative": {
+    "primary_text": "Khám phá giải pháp mới từ X: (ba — thiết kế chỉn chu, thông tin rõ ràng, mang lại giá trị thiết thực cho người dùng. Xem chi tiết ngay hôm nay!",
+    "headline": null,
+    "description": null,
+    "cta": null,
+    "display_link": null,
+    "text_in_image": [
+      "X • THIẾT KẾ MỚI",
+      "(BA"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "(ba",
+    "boi_canh": "Thiết kế quảng cáo Facebook (Ảnh nền toàn khung, chữ phủ lên), giữ nguyên cấu trúc 4 lớp",
+    "bang_mau": "#1e3a8a, #0f172a, #f59e0b"
+  },
+  "bang_chung": {
+    "Concreteness": "Khớp theo bộ khung 4 lớp"
+  },
+  "layer1": {
+    "topic": "technology",
+    "sentiments": [
+      "confident",
+      "educated"
+    ],
+    "strategies": [
+      "Contrast",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Khám phá sản phẩm / ưu đãi từ X",
+      "reason": "(ba | 63 org | Ircos 8 | Iho-9 | 12 13.12.2026 TP. HCM Mua VE Tai"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "headline": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "(ba | 63 org | Ircos 8 | Iho-9 | 12 13.12.2026 TP. HCM Mua VE Tai",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "9:16 (dọc đứng)",
+    "layout_type": "Ảnh nền toàn khung, chữ phủ lên",
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Dưới-Phải",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Khối tiêu đề & sản phẩm trung tâm",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Không"
+      },
+      "headline": {
+        "role": "Không thấy"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": "Tỷ lệ khung 9:16, trọng tâm Dưới-Phải"
+  },
+  "layer4": {
+    "has_offer": false,
+    "promise_types": [
+      "Không có offer"
+    ],
+    "promise_text": null,
+    "price": null,
+    "conditions": [
+      "Không áp dụng (không có offer)"
+    ],
+    "conditions_text": null,
+    "how_to_get": {
+      "channels": [
+        "Không thấy"
+      ],
+      "cta_text": null,
+      "link": null
+    },
+    "completeness": "Không áp dụng (không có offer)",
+    "evidence": "Vo",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

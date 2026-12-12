@@ -1,0 +1,86 @@
+{
+  "id": "hihihi_MOI",
+  "nguon": "hihihi",
+  "phuong_an": 1,
+  "san_pham": "Giữ đúng sản phẩm, thương hiệu và cơ chế ưu đãi của mẫu gốc (Báo Tiền Phong | Hỗ trợ tới đa 60% cho các khóa học IELTS Online | Chương trình học bổng ACCESS Global mùa 2 - Hỗ trợ lên tới 60% chi phí học tập | [Chính thức] Triển khai học bổng ACCESS Global mùa 2 hỗ trợ đến 60% cho chương trình IELTS Online chuẩn quốc tế.\nNhằm hiện thực hóa mục tiêu | HOCBONGACCESS.COM.VN), nhưng viết lại toàn bộ câu chữ và ý tưởng hình ảnh mới 100%, không lặp lại câu từ cũ.",
+  "creative": {
+    "primary_text": "Săn quỹ tài trợ học tập quốc tế tài trợ giảm đến 60% học phí chương trình luyện thi IELTS trực tuyến đợt này.",
+    "headline": "Học bổng IELTS trực tuyến giảm đến 60%",
+    "description": null,
+    "cta": "Đăng ký",
+    "display_link": "HOCBONGACCESS.COM.VN",
+    "text_in_image": [
+      "CHƯƠNG TRÌNH HỖ TRỢ GIÁO DỤC TOÀN CẦU",
+      "Trợ giá 60% học phí IELTS trực tuyến",
+      "Chỉ tiêu có hạn - Giữ suất ngay"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Thông tin chương trình tài trợ giáo dục và biểu ngữ nổi bật trên nền thiết kế đồ họa chuyên nghiệp",
+    "phong_cach": "Hiện đại, uy tín, tối giản, tập trung vào typography rõ ràng",
+    "mau_sac": "Xanh dương đậm, trắng và vàng đồng",
+    "ghi_chu_bo_cuc": "Bố cục cân đối, chữ là chủ đạo chiếm hơn 50% diện tích khung hình vuông 1:1, không có logo hay hình người"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Hỗ trợ tới đa 60% cho các khóa học IELTS Online",
+    "dieu_kien": "Số lượng giới hạn và thời gian áp dụng có hạn",
+    "cach_nhan": "Đăng ký qua website chính thức",
+    "gia_dinh": false
+  },
+  "bang_chung": {
+    "Social Impact": "Chương trình tài trợ giáo dục toàn cầu hỗ trợ cộng đồng học tập"
+  },
+  "kiem_dinh": {
+    "quang_cao_goc": "hihihi",
+    "phuong_an": 1,
+    "che_do": "api",
+    "chong_sao_chep": {
+      "primary_text": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "headline": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[0]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[1]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[2]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      },
+      "display_link": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      }
+    },
+    "loi_cau_truc": [],
+    "vong_kin": {
+      "phuong_phap": "AI",
+      "L2_tong_the_Jaccard": 0.5,
+      "L4_co_offer_khop": true,
+      "L4_loai_uu_dai_Jaccard": 1.0,
+      "L4_dieu_kien_Jaccard": 0.5,
+      "L4_kenh_nhan_Jaccard": 1.0,
+      "vai_tro_o_chu_khop": {
+        "primary_text": true,
+        "headline": true,
+        "description": false
+      },
+      "luu_y": "So sánh vòng kín trên các trường suy ra được từ nội dung chữ và nút CTA."
+    },
+    "diem_chat_luong": 130.0
+  }
+}

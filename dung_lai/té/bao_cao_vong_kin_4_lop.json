@@ -1,0 +1,84 @@
+{
+  "thoi_gian_kiem_tra": "2026-12-11 18:07:41",
+  "nguon_doi_chieu": "Rule Offline (5 ô chữ + image_brief)",
+  "diem_nhat_quan_tong_the": 0.6979,
+  "ket_luan": "Giữ cấu trúc ở mức khá",
+  "lop1": {
+    "cam_xuc_goc": [
+      "cheerful",
+      "loving"
+    ],
+    "cam_xuc_mo_xe_nguoc": [
+      "amazed",
+      "confident",
+      "educated",
+      "loving",
+      "thrifty"
+    ],
+    "goc_thu_phap": [
+      "Contrast",
+      "Literal"
+    ],
+    "moi_thu_phap": [
+      "Contrast",
+      "Literal"
+    ],
+    "jaccard": 0.1667
+  },
+  "lop2": {
+    "chien_luoc_goc": [
+      "Concreteness",
+      "Reciprocity",
+      "Scarcity"
+    ],
+    "chien_luoc_mo_xe_nguoc": [
+      "Concreteness",
+      "Reciprocity",
+      "Scarcity"
+    ],
+    "jaccard": 1.0
+  },
+  "lop3": {
+    "ti_le_khung_khop": true,
+    "kieu_bo_cuc_khop": true,
+    "vi_tri_khop": {
+      "logo": true,
+      "product": true,
+      "text_block": true
+    },
+    "o_chu_khop": {
+      "primary_text": true,
+      "headline": true,
+      "description": true,
+      "cta": true,
+      "display_link": true,
+      "text_in_image": true
+    },
+    "ti_le_dat": 1.0
+  },
+  "lop4": {
+    "co_offer_khop": true,
+    "uu_dai_goc": [
+      "Giá đặc biệt / bảng giá",
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "uu_dai_mo_xe_nguoc": [
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "dieu_kien_goc": [
+      "Thời gian"
+    ],
+    "dieu_kien_mo_xe_nguoc": [
+      "Số lượng",
+      "Thời gian"
+    ],
+    "kenh_nhan_goc": [
+      "Nút CTA",
+      "Website"
+    ],
+    "kenh_nhan_mo_xe_nguoc": [
+      "Nút CTA"
+    ],
+    "diem_trung_binh_lop4": 0.625
+  }
+}

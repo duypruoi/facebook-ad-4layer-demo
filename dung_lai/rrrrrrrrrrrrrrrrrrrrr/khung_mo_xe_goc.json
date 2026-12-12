@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0",
+  "id": "rrrrrrrrrrrrrrrrrrrrr",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Luyện thi IELTS LangGo",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "577x765",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 34,
+        "so_ky_tu": 161,
+        "so_doan": 1,
+        "cac_doan": [
+          "KHAI GIẢNG IELTS THÁNG 12 ĐÓN NOEL RỘN RÀNG, BÚT PHÁ 7.0+! Tháng cuối cùng của năm đã đến, mục tiêu IELTS vẫn còn dang dở? Muốn đạt 7.0+ nhung vẫn loay hoay vì:."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 11,
+        "so_ky_tu": 45,
+        "so_doan": 1,
+        "cac_doan": [
+          "Test trình độ MIỄN PHÍ > > Cam kết 7.0+ IELTS"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Gửi Tin Nhắn"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "MESSENGER"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 24,
+        "so_ky_tu": 130,
+        "so_doan": 8,
+        "cac_doan": [
+          "Sẵn sàng Rinh Band",
+          "IELTS LangGo",
+          "Giáng sinhrôn ràng",
+          "CAM KÉT ĐÁU RA",
+          "ĐĂNG KÝ NGAY",
+          "TRINH [ BÁM",
+          "GIANG ViÊN 8,0 IELTS*",
+          "NHO"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "rrrrrrrrrrrrrrrrrrrrr.png",
+    "primary_text": "KHAI GIẢNG IELTS THÁNG 12 ĐÓN NOEL RỘN RÀNG, BÚT PHÁ 7.0+! Tháng cuối cùng của năm đã đến, mục tiêu IELTS vẫn còn dang dở? Muốn đạt 7.0+ nhung vẫn loay hoay vì:.",
+    "headline": "Test trình độ MIỄN PHÍ > > Cam kết 7.0+ IELTS",
+    "description": null,
+    "cta": "Gửi Tin Nhắn",
+    "display_link": "MESSENGER",
+    "text_in_image": "Sẵn sàng Rinh Band | IELTS LangGo | Giáng sinhrôn ràng | CAM KÉT ĐÁU RA | ĐĂNG KÝ NGAY | TRINH [ BÁM | GIANG ViÊN 8,0 IELTS* | NHO",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en) | Cảnh báo schema: 1"
+  },
+  "layer1": {
+    "topic": "education",
+    "sentiments": [
+      "cheerful",
+      "eager"
+    ],
+    "strategies": [
+      "Human",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Gửi Tin Nhắn",
+      "reason": "Sẵn sàng Rinh Band"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Reciprocity",
+      "Authority"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Sẵn sàng Rinh Band | IELTS LangGo | Giáng sinhrôn ràng | CAM KÉT ĐÁU RA | ĐĂNG KÝ NGAY | TRINH [ BÁM | GIANG ViÊN 8,0 IELTS* | NHO",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "grid_layout": "1_khung",
+    "so_anh_con": 1,
+    "aspect_ratio": "1:1 (vuông)",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        110,
+        577,
+        676
+      ],
+      "width": 577,
+      "height": 566,
+      "exact_ratio": 1.0194
+    },
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "visual_style": "Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #DC2427, #EFE2E0, #BEA088",
+    "color_palette": [
+      "#DC2427",
+      "#EFE2E0",
+      "#BEA088"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Giữa-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Người dùng / sản phẩm nổi bật",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Trung bình (3-5 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": "Tỷ lệ khung 1:1, trọng tâm Giữa-Giữa"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Dùng thử / miễn phí"
+    ],
+    "promise_text": "Sẵn sàng Rinh Band",
+    "price": null,
+    "conditions": [
+      "Thời gian"
+    ],
+    "conditions_text": "Áp dụng theo điều kiện nêu trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Website"
+      ],
+      "cta_text": "Gửi Tin Nhắn",
+      "link": "MESSENGER"
+    },
+    "completeness": "Đủ",
+    "evidence": "Test trình độ MIỄN PHÍ > > Cam kết 7.0+ IELTS",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

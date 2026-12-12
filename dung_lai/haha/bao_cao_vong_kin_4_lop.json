@@ -1,0 +1,69 @@
+{
+  "thoi_gian_kiem_tra": "2026-12-05 15:48:51",
+  "diem_nhat_quan_tong_the": 0.5625,
+  "ket_luan": "Giữ cấu trúc ở mức khá",
+  "lop1": {
+    "goc_cam_xuc": [
+      "feminine",
+      "fashionable",
+      "loving"
+    ],
+    "moi_cam_xuc": [
+      "trust",
+      "warm",
+      "inspired"
+    ],
+    "goc_thu_phap": [
+      "Literal"
+    ],
+    "moi_thu_phap": [
+      "Literal",
+      "Emotional Storytelling"
+    ],
+    "jaccard": 0.25
+  },
+  "lop2": {
+    "goc": [
+      "Fashionable",
+      "Feminine"
+    ],
+    "moi": [
+      "Emotional Appeal",
+      "Concreteness"
+    ],
+    "jaccard": 0.0
+  },
+  "lop3": {
+    "ti_le_khung_khop": true,
+    "kieu_bo_cuc_khop": true,
+    "vi_tri_khop": {
+      "logo": false,
+      "product": false,
+      "text_block": false
+    },
+    "o_chu_khop": {
+      "primary_text": true,
+      "headline": true,
+      "description": true,
+      "cta": true,
+      "text_in_image": true
+    },
+    "ti_le_dat": 1.0
+  },
+  "lop4": {
+    "goc_uu_dai": [
+      "Không có offer"
+    ],
+    "moi_uu_dai": [
+      "Không có offer"
+    ],
+    "goc_dieu_kien": [
+      "Không áp dụng (không có offer)"
+    ],
+    "moi_dieu_kien": [
+      "Không áp dụng (không có offer)"
+    ],
+    "diem_trung_binh_lop4": 1.0
+  },
+  "nguon_doi_chieu": "Gemini Multimodal (Ảnh mới + 5 ô chữ mới)"
+}

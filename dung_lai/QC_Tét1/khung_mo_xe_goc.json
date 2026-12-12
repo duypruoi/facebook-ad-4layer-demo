@@ -1,0 +1,133 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "QC_Tét1",
+    "status": "draft",
+    "split": "unassigned",
+    "meta": {
+      "advertiser": "Ponnie Vietnam",
+      "language": "vi",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "anh_test\\QC_Tét1.png",
+      "notes": "Tự nhận diện từ ảnh: primary_text, cta, text_in_image",
+      "primary_text": "Ai nói đứa trẻ hiểu chuyện mới có kẹo, còn đứa trẻ hư chẳng thể có quà? ... Xem thêm",
+      "headline": null,
+      "description": null,
+      "cta": "Mua ngay",
+      "display_link": null,
+      "text_in_image": "NGON NGẬP THỊT CHRISTMAS DEAL NGẬP TRÀN PONNIE NGONNG NGẬP THITTT"
+    },
+    "layer1": {
+      "topic": "seasoning",
+      "sentiments": [
+        "cheerful",
+        "eager"
+      ],
+      "strategies": [
+        "Literal",
+        "Surprise"
+      ],
+      "symbolism": [
+        "Giáng sinh",
+        "Hộp quà",
+        "Ông già Noel"
+      ],
+      "action_reason": {
+        "action": "Mua hàng",
+        "reason": "Ưu đãi Giáng sinh ngập tràn"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Reciprocity",
+        "Eager"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Eager"
+          ]
+        },
+        "headline": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Reciprocity",
+            "Creative"
+          ]
+        }
+      },
+      "hard_pairs": null,
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": null,
+      "notes": null
+    },
+    "layer3": {
+      "format": "Ảnh đơn",
+      "aspect_ratio": "1:1 (vuông)",
+      "layout_type": "Ảnh nền toàn khung, chữ phủ lên",
+      "components": {
+        "logo": true,
+        "product": true,
+        "human": true,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Trên-Giữa",
+        "product": "Dưới-Giữa",
+        "text_block": "Trên-Giữa"
+      },
+      "focal_element": "Hộp quà và các sản phẩm Ponnie",
+      "text_ratio": "20-50%",
+      "text_fields": {
+        "primary": {
+          "role": "Kể chuyện / giới thiệu",
+          "length": "Ngắn (<3 dòng)",
+          "truncated": "Có"
+        },
+        "headline": {
+          "role": "Không thấy"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": null
+    },
+    "layer4": {
+      "has_offer": true,
+      "promise_types": [
+        "Mua 1 tặng 1 / tặng kèm",
+        "Giá đặc biệt / bảng giá"
+      ],
+      "promise_text": "Christmas Deal Ngập Tràn",
+      "price": null,
+      "conditions": [
+        "Không thấy điều kiện"
+      ],
+      "conditions_text": null,
+      "how_to_get": {
+        "channels": [
+          "Nút CTA"
+        ],
+        "cta_text": "Mua ngay",
+        "link": null
+      },
+      "completeness": "Thiếu 1 phần",
+      "evidence": "Deal ngập tràn và quà tặng kèm trong hộp",
+      "notes": null
+    }
+  }
+]

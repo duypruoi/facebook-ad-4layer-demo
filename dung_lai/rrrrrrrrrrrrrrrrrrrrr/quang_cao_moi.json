@@ -1,0 +1,36 @@
+{
+  "id": "rrrrrrrrrrrrrrrrrrrrr_moi",
+  "nguon_goc": "rrrrrrrrrrrrrrrrrrrrr",
+  "che_do": "rule_offline",
+  "meta": {
+    "advertiser": "Thương Hiệu Mới"
+  },
+  "creative": {
+    "primary_text": "Cùng Thương Hiệu Mới lan tỏa niềm vui rộn ràng, tươi mới tràn đầy năng lượng: Bộ sưu tập & giải pháp thế hệ mới thiết kế tối ưu cho trải nghiệm thực tế, áp dụng chương trình trải nghiệm dùng thử.",
+    "headline": "Thương Hiệu Mới — Ưu đãi giới hạn",
+    "description": null,
+    "cta": "Tìm hiểu thêm",
+    "display_link": "THUONGHIEUMOI.VN",
+    "text_in_image": [
+      "THƯƠNG HIỆU MỚI",
+      "ƯU ĐÃI ĐẶC BIỆT",
+      "SỐ LƯỢNG CÓ HẠN",
+      "PHIÊN BẢN GIỚI HẠN"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Sản phẩm & bộ nhận diện mới của Thương Hiệu Mới",
+    "boi_canh": "Thiết kế ảnh quảng cáo hoàn toàn mới theo đúng bố cục 'Người cầm hoặc dùng sản phẩm', trọng tâm tại Giữa-Giữa, giữ nguyên cấu trúc 4 lớp gốc",
+    "bang_mau": "#DC2427, #EFE2E0, #BEA088"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "trải nghiệm dùng thử miễn phí",
+    "dieu_kien": "Áp dụng duy nhất trong tuần lễ mở bán giới hạn",
+    "cach_nhan": "Nút CTA, Website"
+  },
+  "bang_chung": {
+    "Concreteness": "Thể hiện theo đúng bộ khung 4 lớp gốc",
+    "Reciprocity": "Thể hiện theo đúng bộ khung 4 lớp gốc",
+    "Authority": "Thể hiện theo đúng bộ khung 4 lớp gốc"
+  }
+}

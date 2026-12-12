@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "id": "ddđdđ",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Pow Ponnie Vietnam",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "723x806"
+  },
+  "creative": {
+    "image_file": "ddđdđ.png",
+    "primary_text": "Ai nói đứa trẻ hiểu chuyện mới có kẹo, còn đứa trẻ hư 'chẳng thể có quà? Xem thêm",
+    "headline": "Ponnie Vietnam",
+    "description": "Sản phẩm/Dịch vụ",
+    "cta": "Mua ngay",
+    "display_link": null,
+    "text_in_image": "C NGON TISemas 'NGÂP 'THỊT | DEAL_ NCÂP TRÀN | Maturehike | [PONNIE | NGẬP NGON",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en)"
+  },
+  "layer1": {
+    "topic": "food_beverage",
+    "sentiments": [
+      "cheerful",
+      "eager"
+    ],
+    "strategies": [
+      "Human",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Khám phá sản phẩm / ưu đãi từ Pow Ponnie Vietnam",
+      "reason": "C NGON TISemas 'NGÂP 'THỊT"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Emotional Appeal"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Emotional Appeal"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Emotional Appeal"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "C NGON TISemas 'NGÂP 'THỊT | DEAL_ NCÂP TRÀN | Maturehike | [PONNIE | NGẬP NGON",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "4:5 (dọc)",
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Trên-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Người dùng / sản phẩm nổi bật",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Mô tả tính năng"
+      }
+    },
+    "notes": "Tỷ lệ khung 4:5, trọng tâm Trên-Giữa"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Voucher / ưu đãi trực tiếp"
+    ],
+    "promise_text": "C NGON TISemas 'NGÂP 'THỊT",
+    "price": null,
+    "conditions": [
+      "Số lượng",
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "conditions_text": "Áp dụng theo thông báo trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA"
+      ],
+      "cta_text": "Mua ngay",
+      "link": null
+    },
+    "completeness": "Đủ",
+    "evidence": "Ponnie Vietnam",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hihihihihihihihiiiii_moi",
+  "nguon_goc": "hihihihihihihihiiiii",
+  "che_do": "rule_offline",
+  "meta": {
+    "advertiser": "Thương Hiệu Mới"
+  },
+  "creative": {
+    "primary_text": "Cùng Thương Hiệu Mới lan tỏa niềm vui rộn ràng, tươi mới tràn đầy năng lượng: Bộ sưu tập & giải pháp thế hệ mới thiết kế tối ưu cho trải nghiệm thực tế, áp dụng chương trình suất học bổng.",
+    "headline": "Thương Hiệu Mới — Ưu đãi giới hạn",
+    "description": "Số lượng ưu đãi giới hạn trong đợt ra mắt.",
+    "cta": "Đặt hàng ngay",
+    "display_link": null,
+    "text_in_image": [
+      "THƯƠNG HIỆU MỚI",
+      "ƯU ĐÃI ĐẶC BIỆT"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Sản phẩm & bộ nhận diện mới của Thương Hiệu Mới",
+    "boi_canh": "Thiết kế ảnh quảng cáo hoàn toàn mới theo đúng bố cục 'Người cầm hoặc dùng sản phẩm', trọng tâm tại Giữa-Phải, giữ nguyên cấu trúc 4 lớp gốc",
+    "bang_mau": "#B8535B, #D6263C, #661D28"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "suất học bổng hỗ trợ đặc biệt",
+    "dieu_kien": "Số lượng ưu đãi giới hạn trong đợt ra mắt",
+    "cach_nhan": "Nút CTA"
+  },
+  "bang_chung": {
+    "Concreteness": "Thể hiện theo đúng bộ khung 4 lớp gốc",
+    "Authority": "Thể hiện theo đúng bộ khung 4 lớp gốc"
+  }
+}

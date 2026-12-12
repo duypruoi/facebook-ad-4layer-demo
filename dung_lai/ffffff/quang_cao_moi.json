@@ -1,0 +1,32 @@
+{
+  "id": "ffffff_moi",
+  "nguon_goc": "ffffff",
+  "meta": {
+    "advertiser": "Kẹo Dẻo Trái Cây Tự Nhiên YumYum"
+  },
+  "creative": {
+    "primary_text": "Thưởng thức ngay hương vị trái cây tự nhiên tuyệt hảo từ kẹo dẻo mới! Cam kết chuẩn vị nguyên bản, an toàn tuyệt đối cho sức khỏe cả gia đình bạn hôm nay.",
+    "headline": "Mua 1 Hộp Kẹo Dẻo Tặng Ngay 1 Gói Dùng Thử Miễn Phí",
+    "description": null,
+    "cta": "Nhận Ưu Đãi Ngay",
+    "display_link": "yumyum.vn",
+    "text_in_image": [
+      "Kẹo Dẻo Trái Cây",
+      "Mua 1 Tặng 1 Ngay"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Những viên kẹo dẻo trái cây nhiều màu sắc tươi tắn, hình trái cây ngộ nghĩnh",
+    "boi_canh": "Poster thiết kế lưới (grid) hiện đại, bố cục 3x3 rõ ràng, làm nổi bật các hộp sản phẩm và bảng thành phần tự nhiên, sử dụng dải màu vàng đỏ rực rỡ",
+    "bang_mau": "#FBBF24, #DC2626, #FFFFFF"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Mua 1 Hộp Kẹo Dẻo Tặng Ngay 1 Gói Dùng Thử Miễn Phí",
+    "dieu_kien": "Áp dụng cho 100 khách hàng đặt hàng đầu tiên trong ngày",
+    "cach_nhan": "Nhấn nút Nhận Ưu Đãi Ngay hoặc nhắn tin trực tiếp cho fanpage"
+  },
+  "bang_chung": {
+    "Guarantees": "Cam kết chuẩn vị nguyên bản, an toàn tuyệt đối cho sức khỏe"
+  },
+  "prompt_anh": "A vibrant and modern vertical 4:5 Facebook ad poster for natural fruit gummy candies, grid layout style featuring multiple colorful gummy pieces and product boxes, dominant color palette of #FBBF24 yellow, #DC2626 red, and #FFFFFF white, clear typography spaces, high contrast, professional food product advertising photography, bright studio lighting."
+}

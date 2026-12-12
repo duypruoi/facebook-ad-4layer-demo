@@ -1,0 +1,105 @@
+{
+  "id_goc": "ddđ",
+  "lop1": {
+    "chu_de": "food_beverage",
+    "cam_xuc_nguoi_xem": [
+      "cheerful",
+      "eager",
+      "urgent"
+    ],
+    "thu_phap_hinh_anh": [
+      "Human",
+      "Contrast",
+      "Storytelling"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Emotional Appeal",
+      "Problem-Solution",
+      "Eager"
+    ],
+    "theo_o": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Emotional Appeal",
+          "Storytelling"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Authority"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Emotional Appeal",
+          "Problem-Solution"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Emotional Appeal",
+          "Eager"
+        ]
+      }
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "ti_le_khung": "1:1 (vuông)",
+    "kieu_bo_cuc": "Sản phẩm ở trung tâm",
+    "vi_tri": {
+      "logo": "Trên-Giữa",
+      "product": "Giữa-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "thanh_phan": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "o_chu": {
+      "primary_text": {
+        "co_hien_thi": true,
+        "vai_tro": "Kể chuyện / giới thiệu"
+      },
+      "headline": {
+        "co_hien_thi": true,
+        "vai_tro": "Không thấy"
+      },
+      "description": {
+        "co_hien_thi": true,
+        "vai_tro": "Không thấy"
+      },
+      "cta": {
+        "co_hien_thi": true,
+        "vai_tro": "Kêu gọi hành động"
+      },
+      "display_link": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy"
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Giảm giá",
+      "Deal ngập tràn"
+    ],
+    "loai_dieu_kien": [
+      "Không có điều kiện"
+    ],
+    "kenh_nhan": [
+      "Nút CTA"
+    ],
+    "du_3_phan": "Thiếu 1 phần"
+  }
+}

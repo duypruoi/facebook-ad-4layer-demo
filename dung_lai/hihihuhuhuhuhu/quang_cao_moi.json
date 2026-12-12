@@ -1,0 +1,36 @@
+{
+  "id": "hihihuhuhuhuhu_moi",
+  "nguon_goc": "hihihuhuhuhuhu",
+  "che_do": "rule_offline",
+  "meta": {
+    "advertiser": "TH true mart Studio"
+  },
+  "creative": {
+    "primary_text": "Khám phá ưu đãi mới từ TH true mart Studio: Bộ sưu tập & giải pháp thế hệ mới thiết kế tối ưu cho trải nghiệm thực tế. Áp dụng trong thời gian mở bán giới hạn. Nhấn Tìm hiểu thêm ngay hôm nay để nhận quyền lợi! Sản phẩm từ TH true mart Studio cam kết chất lượng minh bạch, hỗ trợ tư vấn tận tâm và giao nhận nhanh chóng trên toàn quốc.",
+    "headline": "TH true mart Studio — Ưu đãi đặc.",
+    "description": null,
+    "cta": "Tìm hiểu thêm",
+    "display_link": null,
+    "text_in_image": [
+      "TH TRUE MART STUDIO",
+      "ƯU ĐÃI ĐẶC BIỆT",
+      "SỐ LƯỢNG CÓ HẠN",
+      "KHÁM PHÁ NGAY"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Sản phẩm & bộ nhận diện mới của TH true mart Studio",
+    "boi_canh": "Thiết kế ảnh quảng cáo hoàn toàn mới theo đúng bố cục 'Ảnh nền toàn khung, chữ phủ lên', trọng tâm tại Trên-Giữa, giữ nguyên cấu trúc 4 lớp gốc",
+    "bang_mau": "#B0DFFD, #68A4CC, #D1E9F5"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Bộ sưu tập & giải pháp thế hệ mới thiết kế tối ưu cho trải nghiệm thực tế",
+    "dieu_kien": "Áp dụng trong thời gian mở bán giới hạn",
+    "cach_nhan": "Nút CTA, Website"
+  },
+  "bang_chung": {
+    "Concreteness": "Thể hiện theo đúng bộ khung 4 lớp gốc",
+    "Reciprocity": "Thể hiện theo đúng bộ khung 4 lớp gốc",
+    "Scarcity": "Thể hiện theo đúng bộ khung 4 lớp gốc"
+  }
+}

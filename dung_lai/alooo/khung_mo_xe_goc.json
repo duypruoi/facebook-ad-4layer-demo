@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "id": "alooo",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Du học Đức và học tiẽng Đức cùng German Link",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "425x692"
+  },
+  "creative": {
+    "image_file": "alooo.png",
+    "primary_text": "Dudcts tro-@",
+    "headline": "41 01",
+    "description": "(aco 9c 'Lichkhal 'Lichkhgl giang 11 7o6 11 Du học Đức và học tiếng Đức cùng German Link Trưàng ngoại ngừ",
+    "cta": "(0 aco giang Gửi tin nhản",
+    "display_link": null,
+    "text_in_image": "(91àng 683 11 613 11 Thope | KHAI GIẢNG tháng 11 30+ LỚP TIẾNG ĐỨC | A1-+B2 Offline Online | Đảm bảo tiến độ | du học Đức",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en)"
+  },
+  "layer1": {
+    "topic": "clothing",
+    "sentiments": [
+      "cheerful",
+      "eager"
+    ],
+    "strategies": [
+      "Human",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "(0 aco giang Gửi tin nhản",
+      "reason": "(91àng 683 11 613 11 Thope | KHAI GIẢNG tháng 11 30+ LỚP TIẾNG ĐỨC | A1-+B2 Offline Online | Đảm bảo"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Authority"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Authority"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Authority"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Authority"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "(91àng 683 11 613 11 Thope | KHAI GIẢNG tháng 11 30+ LỚP TIẾNG ĐỨC | A1-+B2 Offline Online | Đảm bảo tiến độ | du học Đức",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "4:5 (dọc)",
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "visual_style": "Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #E2013B, #E19FA3, #E20037",
+    "color_palette": [
+      "#E2013B",
+      "#E19FA3",
+      "#E20037"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Dưới-Trái",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Người dùng / sản phẩm nổi bật",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Không"
+      },
+      "headline": {
+        "role": "Mô tả tính năng"
+      },
+      "description": {
+        "role": "Mô tả tính năng"
+      }
+    },
+    "notes": "Tỷ lệ khung 4:5, trọng tâm Dưới-Trái"
+  },
+  "layer4": {
+    "has_offer": false,
+    "promise_types": [
+      "Không có offer"
+    ],
+    "promise_text": null,
+    "price": null,
+    "conditions": [
+      "Không áp dụng (không có offer)"
+    ],
+    "conditions_text": null,
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Website"
+      ],
+      "cta_text": "(0 aco giang Gửi tin nhản",
+      "link": null
+    },
+    "completeness": "Không áp dụng (không có offer)",
+    "evidence": "41 01",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

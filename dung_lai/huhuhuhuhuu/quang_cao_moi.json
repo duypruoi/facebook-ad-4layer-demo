@@ -1,0 +1,36 @@
+{
+  "id": "huhuhuhuhuu_moi",
+  "nguon_goc": "huhuhuhuhuu",
+  "che_do": "rule_offline",
+  "meta": {
+    "advertiser": "Thương Hiệu Mới"
+  },
+  "creative": {
+    "primary_text": "Cùng Thương Hiệu Mới lan tỏa trọn vẹn yêu thương, gắn kết khoảnh khắc đáng nhớ bên người.",
+    "headline": null,
+    "description": null,
+    "cta": null,
+    "display_link": null,
+    "text_in_image": [
+      "THƯƠNG HIỆU MỚI",
+      "TẶNG QUÀ ĐỘC QUYỀN",
+      "SỐ LƯỢNG CÓ HẠN",
+      "XEM CHI TIẾT",
+      "PHIÊN BẢN GIỚI HẠN"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Sản phẩm & bộ nhận diện mới của Thương Hiệu Mới",
+    "boi_canh": "Thiết kế ảnh quảng cáo hoàn toàn mới theo đúng bố cục 'Người cầm hoặc dùng sản phẩm', trọng tâm tại Giữa-Giữa, giữ nguyên cấu trúc 4 lớp gốc",
+    "bang_mau": "#FDDF9C, #FAF1D8, #7C6364"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "mua 1 tặng 1 và tặng kèm quà độc quyền",
+    "dieu_kien": "Áp dụng duy nhất trong tuần lễ mở bán giới hạn",
+    "cach_nhan": "Không thấy"
+  },
+  "bang_chung": {
+    "Reciprocity": "Thể hiện theo đúng bộ khung 4 lớp gốc",
+    "Scarcity": "Thể hiện theo đúng bộ khung 4 lớp gốc"
+  }
+}

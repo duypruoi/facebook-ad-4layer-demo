@@ -1,0 +1,70 @@
+{
+  "ngon_ngu_goc": "vi",
+  "lop1": {
+    "cam_xuc_nguoi_xem": [
+      "eager",
+      "calm"
+    ],
+    "thu_phap_hinh_anh": [
+      "Literal",
+      "Human"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Eager",
+      "Trustworthiness"
+    ],
+    "chien_luoc_theo_o": {
+      "primary_text": [
+        "Eager",
+        "Trustworthiness"
+      ],
+      "headline": "not_visible",
+      "description": "not_visible",
+      "image": "none"
+    }
+  },
+  "lop3": {
+    "dang": "Carousel",
+    "ti_le_khung": "4:5 (dọc)",
+    "kieu_bo_cuc": "Ảnh địa điểm / phong cảnh / sự kiện",
+    "thanh_phan": {
+      "logo": true,
+      "product": false,
+      "human": true,
+      "overlay_text": false
+    },
+    "vi_tri": {
+      "logo": "Không rõ",
+      "product": "Không có",
+      "text_block": "Không có"
+    },
+    "ti_le_chu_tren_anh": "Không có chữ",
+    "o_chu": {
+      "primary_text": {
+        "vai_tro": "Kể chuyện / giới thiệu",
+        "do_dai": "Dài (>5 dòng)"
+      },
+      "headline": {
+        "vai_tro": "Không thấy"
+      },
+      "description": {
+        "vai_tro": "Không thấy"
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": false,
+    "loai_uu_dai": [
+      "Không có offer"
+    ],
+    "loai_dieu_kien": [
+      "Không áp dụng (không có offer)"
+    ],
+    "kenh_nhan": [
+      "Nhắn tin"
+    ],
+    "du_3_phan": "Không áp dụng (không có offer)"
+  }
+}

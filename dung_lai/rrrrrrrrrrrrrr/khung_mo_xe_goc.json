@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "id": "rrrrrrrrrrrrrr",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "đang phát trực tiếp.",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "602x477",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 12,
+        "so_ky_tu": 60,
+        "so_doan": 1,
+        "cac_doan": [
+          "MỪNG SINH NHẬT SHOPEE CÙNG LINEUP BÙNG NỔ SAO LIVE ĐỈNH CHÓP"
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 7,
+        "so_doan": 1,
+        "cac_doan": [
+          "VNSHPEE"
+        ]
+      },
+      "description": {
+        "co_chu": true,
+        "so_tu": 5,
+        "so_ky_tu": 24,
+        "so_doan": 1,
+        "cac_doan": [
+          "SAO LIVE ĐÍNH CHỎP 11.12"
+        ]
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 13,
+        "so_doan": 1,
+        "cac_doan": [
+          "Tìm Hiểu Thêm"
+        ]
+      },
+      "display_link": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 17,
+        "so_ky_tu": 74,
+        "so_doan": 4,
+        "cac_doan": [
+          "Nhấp để mở rộng",
+          "9 ca",
+          "TRUC TIẼP 7,3K",
+          "chả có nhiêu đó thôi đó. Da. Các"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "rrrrrrrrrrrrrr.png",
+    "primary_text": "MỪNG SINH NHẬT SHOPEE CÙNG LINEUP BÙNG NỔ SAO LIVE ĐỈNH CHÓP",
+    "headline": "VNSHPEE",
+    "description": "SAO LIVE ĐÍNH CHỎP 11.12",
+    "cta": "Tìm Hiểu Thêm",
+    "display_link": null,
+    "text_in_image": "Nhấp để mở rộng | 9 ca | TRUC TIẼP 7,3K | chả có nhiêu đó thôi đó. Da. Các",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en) | Cảnh báo schema: 1"
+  },
+  "layer1": {
+    "topic": "clothing",
+    "sentiments": [
+      "cheerful",
+      "eager"
+    ],
+    "strategies": [
+      "Human",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Tìm Hiểu Thêm",
+      "reason": "Nhấp để mở rộng | 9 ca | TRUC TIẼP 7,3K | chả có nhiêu đó thôi đó. Da. Các"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Trustworthiness",
+      "Concreteness"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness",
+          "Concreteness"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness",
+          "Concreteness"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Nhấp để mở rộng | 9 ca | TRUC TIẼP 7,3K | chả có nhiêu đó thôi đó. Da. Các",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "grid_layout": "1_khung",
+    "so_anh_con": 1,
+    "aspect_ratio": "1.91:1 (ngang)",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        73,
+        602,
+        393
+      ],
+      "width": 602,
+      "height": 320,
+      "exact_ratio": 1.8813
+    },
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "visual_style": "Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #D71A42, #672036, #D6B0C5",
+    "color_palette": [
+      "#D71A42",
+      "#672036",
+      "#D6B0C5"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Giữa-Phải",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Người dùng / sản phẩm nổi bật",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Mô tả tính năng"
+      },
+      "description": {
+        "role": "Mô tả tính năng"
+      }
+    },
+    "notes": "Tỷ lệ khung 1.91:1, trọng tâm Giữa-Phải"
+  },
+  "layer4": {
+    "has_offer": false,
+    "promise_types": [
+      "Không có offer"
+    ],
+    "promise_text": null,
+    "price": null,
+    "conditions": [
+      "Không áp dụng (không có offer)"
+    ],
+    "conditions_text": null,
+    "how_to_get": {
+      "channels": [
+        "Nút CTA"
+      ],
+      "cta_text": "Tìm Hiểu Thêm",
+      "link": null
+    },
+    "completeness": "Không áp dụng (không có offer)",
+    "evidence": "VNSHPEE",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

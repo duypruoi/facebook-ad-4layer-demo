@@ -1,0 +1,79 @@
+{
+  "ngon_ngu_goc": "vi",
+  "lop1": {
+    "cam_xuc_nguoi_xem": [
+      "eager",
+      "cheerful",
+      "thrifty"
+    ],
+    "thu_phap_hinh_anh": [
+      "Literal"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Concreteness",
+      "Scarcity",
+      "Eager"
+    ],
+    "chien_luoc_theo_o": {
+      "primary_text": [
+        "Concreteness",
+        "Scarcity"
+      ],
+      "headline": [
+        "Concreteness",
+        "Scarcity"
+      ],
+      "description": "duplicate",
+      "image": [
+        "Scarcity",
+        "Eager"
+      ]
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "ti_le_khung": "1:1 (vuông)",
+    "kieu_bo_cuc": "Chữ là chủ đạo",
+    "thanh_phan": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "vi_tri": {
+      "logo": "Trên-Trái",
+      "product": "Toàn khung / trải đều",
+      "text_block": "Giữa-Giữa"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "o_chu": {
+      "primary_text": {
+        "vai_tro": "Nêu offer",
+        "do_dai": "Trung bình (3-5 dòng)"
+      },
+      "headline": {
+        "vai_tro": "Nêu offer"
+      },
+      "description": {
+        "vai_tro": "Lặp lại ô khác"
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "loai_dieu_kien": [
+      "Mức tối thiểu mua",
+      "Thời gian"
+    ],
+    "kenh_nhan": [
+      "Nút CTA",
+      "Hotline"
+    ],
+    "du_3_phan": "Đủ"
+  }
+}

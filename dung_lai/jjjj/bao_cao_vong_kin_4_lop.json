@@ -1,0 +1,67 @@
+{
+  "thoi_gian_kiem_tra": "2026-12-05 18:00:46",
+  "diem_nhat_quan_tong_the": 0.7708,
+  "ket_luan": "ĐẠT (Nhất quán cao)",
+  "lop1": {
+    "cam_xuc_goc": [
+      "cheerful",
+      "eager"
+    ],
+    "cam_xuc_mo_xe_nguoc": [
+      "cheerful",
+      "eager"
+    ],
+    "jaccard": 1.0
+  },
+  "lop2": {
+    "chien_luoc_goc": [
+      "Emotional Appeal"
+    ],
+    "chien_luoc_mo_xe_nguoc": [
+      "Eager",
+      "Emotional Appeal",
+      "Scarcity"
+    ],
+    "jaccard": 0.3333
+  },
+  "lop3": {
+    "ti_le_khung_khop": true,
+    "kieu_bo_cuc_khop": true,
+    "vi_tri_khop": {
+      "logo": false,
+      "product": false,
+      "text_block": false
+    },
+    "o_chu_khop": {
+      "primary_text": true,
+      "headline": true,
+      "description": true,
+      "cta": true,
+      "text_in_image": true
+    },
+    "ti_le_dat": 1.0
+  },
+  "lop4": {
+    "co_offer_khop": true,
+    "uu_dai_goc": [
+      "Không có offer"
+    ],
+    "uu_dai_mo_xe_nguoc": [
+      "Không có offer"
+    ],
+    "dieu_kien_goc": [
+      "Số lượng"
+    ],
+    "dieu_kien_mo_xe_nguoc": [
+      "Không áp dụng (không có offer)",
+      "Thời gian"
+    ],
+    "kenh_nhan_goc": [
+      "Nút CTA"
+    ],
+    "kenh_nhan_mo_xe_nguoc": [
+      "Nút CTA"
+    ],
+    "diem_trung_binh_lop4": 0.75
+  }
+}

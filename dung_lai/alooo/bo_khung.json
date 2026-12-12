@@ -1,0 +1,106 @@
+{
+  "id_goc": "alooo",
+  "lop1": {
+    "chu_de": "clothing",
+    "cam_xuc_nguoi_xem": [
+      "cheerful",
+      "eager"
+    ],
+    "thu_phap_hinh_anh": [
+      "Human",
+      "Literal"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Authority"
+    ],
+    "theo_o": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Authority"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Authority"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Authority"
+        ]
+      }
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "ti_le_khung": "4:5 (dọc)",
+    "kieu_bo_cuc": "Người cầm hoặc dùng sản phẩm",
+    "phong_cach_do_hoa": "Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #E2013B, #E19FA3, #E20037",
+    "bang_mau": [
+      "#E2013B",
+      "#E19FA3",
+      "#E20037"
+    ],
+    "diem_nhan_thi_giac": "Người dùng / sản phẩm nổi bật",
+    "vi_tri": {
+      "logo": "Trên-Trái",
+      "product": "Dưới-Trái",
+      "text_block": "Trên-Giữa"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "thanh_phan": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "o_chu": {
+      "primary_text": {
+        "co_hien_thi": true,
+        "vai_tro": "Kể chuyện / giới thiệu",
+        "do_dai": "Ngắn (<3 dòng)"
+      },
+      "headline": {
+        "co_hien_thi": true,
+        "vai_tro": "Mô tả tính năng"
+      },
+      "description": {
+        "co_hien_thi": true,
+        "vai_tro": "Mô tả tính năng"
+      },
+      "cta": {
+        "co_hien_thi": true,
+        "vai_tro": "Kêu gọi hành động"
+      },
+      "display_link": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy"
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": false,
+    "loai_uu_dai": [
+      "Không có offer"
+    ],
+    "loai_dieu_kien": [
+      "Không áp dụng (không có offer)"
+    ],
+    "kenh_nhan": [
+      "Nút CTA",
+      "Website"
+    ],
+    "du_3_phan": "Không áp dụng (không có offer)"
+  }
+}

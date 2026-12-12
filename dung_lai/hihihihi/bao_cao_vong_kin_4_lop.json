@@ -1,0 +1,74 @@
+{
+  "thoi_gian_kiem_tra": "2026-12-05 15:43:40",
+  "diem_nhat_quan_tong_the": 0.5083,
+  "ket_luan": "Cần tinh chỉnh lại câu chữ/bố cục",
+  "lop1": {
+    "goc_cam_xuc": [
+      "educated",
+      "eager",
+      "confident"
+    ],
+    "moi_cam_xuc": [
+      "warm",
+      "inspired",
+      "trust"
+    ],
+    "goc_thu_phap": [
+      "Literal",
+      "Process"
+    ],
+    "moi_thu_phap": [
+      "Emotional Storytelling",
+      "Social Proof Visual"
+    ],
+    "jaccard": 0.0
+  },
+  "lop2": {
+    "goc": [
+      "Authority",
+      "Social Impact",
+      "Scarcity"
+    ],
+    "moi": [
+      "Emotional Appeal",
+      "Social Proof",
+      "Authority"
+    ],
+    "jaccard": 0.2
+  },
+  "lop3": {
+    "ti_le_khung_khop": true,
+    "kieu_bo_cuc_khop": true,
+    "vi_tri_khop": {
+      "logo": true,
+      "product": true,
+      "text_block": false
+    },
+    "o_chu_khop": {
+      "primary_text": true,
+      "headline": true,
+      "description": true,
+      "cta": true,
+      "text_in_image": true
+    },
+    "ti_le_dat": 1.0
+  },
+  "lop4": {
+    "goc_uu_dai": [
+      "Học bổng / ưu đãi tổ chức"
+    ],
+    "moi_uu_dai": [
+      "Học bổng / ưu đãi tổ chức"
+    ],
+    "goc_dieu_kien": [
+      "Thời gian",
+      "Số lượng"
+    ],
+    "moi_dieu_kien": [
+      "Đối tượng áp dụng",
+      "Số lượng"
+    ],
+    "diem_trung_binh_lop4": 0.8333
+  },
+  "nguon_doi_chieu": "Gemini Multimodal (Ảnh mới + 5 ô chữ mới)"
+}

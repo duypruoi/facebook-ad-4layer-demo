@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "id": "alo1234",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "NHẬN NGAY E-COUPON",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "578x866",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "headline": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "display_link": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 159,
+        "so_ky_tu": 803,
+        "so_doan": 16,
+        "cac_doan": [
+          "TH truemart",
+          "NHẬNE-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ",
+          "SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút \"Đăng ký\" để nhận E-coupon tặng 01 Phomat tươi tự nhiên",
+          "TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER",
+          "Chuong trình chỉ áp dụng cho các khách hàng nhìn thấy và bấm nút 'Đăng ký ngay\" trên bài",
+          "quảng cáo. Chuong trình không áp dụng cho khách hàng click vào link share bài viết phát mã hoặc",
+          "Mỗi khách hàng được nhận và sử dụng tối đa 01 mã quà tặng trong suốt thời gian diễn ra",
+          "Khi mua hóa đơn từ 100.000 đổng có Bơ hoặc Phomat TH",
+          "Ma Được tài trợ",
+          "Luuý:",
+          "inbox trực tiếp Fanpage để nhận mã.",
+          "chưong trình Mỗi mã có giá trị sử dụng 01 lần duy nhất:",
+          "toàn quốc",
+          "Tặng Phomat tươi tự nhiên TH true CHEESE Mozzarella",
+          "MESSENGER Đăng ký ngay",
+          "NHẬN NGAY E-COUPON"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "alo1234.png",
+    "primary_text": null,
+    "headline": null,
+    "description": null,
+    "cta": null,
+    "display_link": null,
+    "text_in_image": "TH truemart | NHẬNE-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút \"Đăng ký\" để nhận E-coupon tặng 01 Phomat tươi tự nhiên | TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER | Chuong trình chỉ áp dụng cho các khách hàng nhìn thấy và bấm nút 'Đăng ký ngay\" trên bài | quảng cáo. Chuong trình không áp dụng cho khách hàng click vào link share bài viết phát mã hoặc | Mỗi khách hàng được nhận và sử dụng tối đa 01 mã quà tặng trong suốt thời gian diễn ra | Khi mua hóa đơn từ 100.000 đổng có Bơ hoặc Phomat TH | Ma Được tài trợ | Luuý: | inbox trực tiếp Fanpage để nhận mã. | chưong trình Mỗi mã có giá trị sử dụng 01 lần duy nhất: | toàn quốc | Tặng Phomat tươi tự nhiên TH true CHEESE Mozzarella | MESSENGER Đăng ký ngay | NHẬN NGAY E-COUPON",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en)"
+  },
+  "layer1": {
+    "topic": "shopping",
+    "sentiments": [
+      "loving",
+      "cheerful"
+    ],
+    "strategies": [
+      "Contrast",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Khám phá sản phẩm / ưu đãi từ NHẬN NGAY E-COUPON",
+      "reason": "TH truemart"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Reciprocity",
+      "Scarcity"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "headline": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "TH truemart | NHẬNE-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút \"Đăng ký\" để nhận E-coupon tặng 01 Phomat tươi tự nhiên | TH true CHEESE ",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "9:16 (dọc đứng)",
+    "layout_type": "Chữ là chủ đạo",
+    "visual_style": "Bố cục chữ là chủ đạo với bảng màu chủ đạo #F5F6F6, #B9D6E7, #C0E3F8",
+    "color_palette": [
+      "#F5F6F6",
+      "#B9D6E7",
+      "#C0E3F8"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Giữa-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Khối tiêu đề & sản phẩm trung tâm",
+    "text_ratio": ">50%",
+    "text_fields": {
+      "primary": {
+        "role": "Không thấy",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Không"
+      },
+      "headline": {
+        "role": "Không thấy"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": "Tỷ lệ khung 9:16, trọng tâm Giữa-Giữa"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "promise_text": "TH truemart",
+    "price": null,
+    "conditions": [
+      "Thời gian",
+      "Số lượng"
+    ],
+    "conditions_text": "Áp dụng theo điều kiện nêu trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Website",
+        "Nhắn tin"
+      ],
+      "cta_text": null,
+      "link": null
+    },
+    "completeness": "Đủ",
+    "evidence": "TH truemart | NHẬNE-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút \"Đăng ký\" để nhận E-coupon tặng 01 Phomat tươi tự nhi",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

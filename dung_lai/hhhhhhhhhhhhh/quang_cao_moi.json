@@ -1,0 +1,34 @@
+{
+  "id": "hhhhhhhhhhhhh_moi",
+  "nguon_goc": "hhhhhhhhhhhhh",
+  "meta": {
+    "advertiser": "The IELTS Workshop - Luyện Thi IELTS Độc Quyền"
+  },
+  "creative": {
+    "primary_text": "Bứt phá band điểm IELTS cùng giảng viên 9.0 hàng đầu. Nhận ngay suất học thử đặc quyền kèm lộ trình cá nhân hóa hoàn toàn miễn phí hôm nay!",
+    "headline": "Đăng ký sớm nhận trọn bộ quà tặng độc quyền",
+    "description": null,
+    "cta": "Đăng ký ngay",
+    "display_link": "tiem.ieltsworkshop.vn",
+    "text_in_image": [
+      "HỌC THỬ MIỄN PHÍ",
+      "ĐĂNG KÝ SỚM"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Ảnh chụp chân dung giảng viên IELTS nam chuyên nghiệp, thần thái tự tin, đứng cạnh bảng thông tin khóa học và học phí chi tiết.",
+    "boi_canh": "Poster đồ họa kết hợp ảnh chụp chân dung giảng viên, tông màu vàng kem ấm áp chủ đạo, điểm nhấn màu đỏ nổi bật, bố cục chia lưới album 5 ảnh hài hòa.",
+    "bang_mau": "#FDE68A, #DC2626, #FFFFFF"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Nhận suất học thử miễn phí khóa học IELTS chăm sóc 1-1 và tặng thêm Khóa Luyện Đề Listening & Reading khi đăng ký sớm",
+    "dieu_kien": "Chỉ còn 25 suất đăng ký sớm trong tháng",
+    "cach_nhan": "Nhấn nút Đăng ký ngay để nhận tư vấn lộ trình chi tiết"
+  },
+  "bang_chung": {
+    "Authority": "Học trực tiếp cùng thầy cô top 9.0",
+    "Guarantees": "Cam kết chuẩn đầu ra lộ trình 1-1",
+    "Concreteness": "Bảng học phí chi tiết và lịch khai giảng tháng mới"
+  },
+  "prompt_anh": "Graphic design poster style combined with professional portrait photography of an IELTS instructor, warm cream yellow tone #FDE68A, fiery red accents #DC2626, pure white text highlights #FFFFFF, 5-photo grid layout composition, featuring bold typography for free trial classes and detailed tuition fee charts, premium education aesthetic, high resolution, photorealistic."
+}

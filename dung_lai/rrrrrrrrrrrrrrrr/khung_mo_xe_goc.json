@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "id": "rrrrrrrrrrrrrrrr",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Shopee",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)",
+    "kich_thuoc_anh": "602x477",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 13,
+        "so_ky_tu": 65,
+        "so_doan": 1,
+        "cac_doan": [
+          "MỪNG SINH NHẬT SHOPEE CÙNG LINEUP BÙNG NỔ SAO LIVE ĐỈNH CHÓP 🥳..."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 5,
+        "so_ky_tu": 24,
+        "so_doan": 1,
+        "cac_doan": [
+          "SAO LIVE ĐỈNH CHÓP 11.12"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 13,
+        "so_doan": 1,
+        "cac_doan": [
+          "Tìm hiểu thêm"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "VN.SHP.EE"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 15,
+        "so_ky_tu": 69,
+        "so_doan": 4,
+        "cac_doan": [
+          "TRỰC TIẾP",
+          "7,3K",
+          "chả có nhiều đó thôi đó. Dạ. Các",
+          "Nhấp để mở rộng"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "rrrrrrrrrrrrrrrr.png",
+    "primary_text": "MỪNG SINH NHẬT SHOPEE CÙNG LINEUP BÙNG NỔ SAO LIVE ĐỈNH CHÓP 🥳...",
+    "headline": "SAO LIVE ĐỈNH CHÓP 11.12",
+    "description": null,
+    "cta": "Tìm hiểu thêm",
+    "display_link": "VN.SHP.EE",
+    "text_in_image": "TRỰC TIẾP | 7,3K | chả có nhiều đó thôi đó. Dạ. Các | Nhấp để mở rộng",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite | Cảnh báo kiểm tra: 1"
+  },
+  "layer1": {
+    "topic": "shopping",
+    "sentiments": [
+      "cheerful",
+      "youthful",
+      "amazed"
+    ],
+    "strategies": [
+      "Human",
+      "Culture"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Nhấn 'Tìm hiểu thêm' hoặc xem trực tiếp buổi livestream",
+      "reason": "Tham gia sự kiện sinh nhật Shopee với các nghệ sĩ nổi tiếng biểu diễn trực tiếp"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Social Proof",
+      "Authority"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Cheerful",
+          "Active"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Social Proof"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Authority",
+          "Social Proof"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Hình ảnh các nghệ sĩ nổi tiếng biểu diễn trực tiếp trên sân khấu sinh nhật Shopee kèm lượt xem trực tiếp '7,3K'.",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Video",
+    "grid_layout": "1_khung",
+    "so_anh_con": 1,
+    "aspect_ratio": "1.91:1 (ngang)",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        73,
+        602,
+        393
+      ],
+      "width": 602,
+      "height": 320,
+      "exact_ratio": 1.8813
+    },
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "visual_style": "Ảnh chụp màn hình buổi biểu diễn trực tiếp trên sân khấu với ánh sáng rực rỡ",
+    "color_palette": [
+      "#DC2626",
+      "#FFA500",
+      "#FFFFFF"
+    ],
+    "components": {
+      "logo": true,
+      "product": false,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Phải",
+      "product": "Không có",
+      "text_block": "Giữa-Giữa"
+    },
+    "focal_element": "Ba nghệ sĩ đang biểu diễn cầm micro trên sân khấu",
+    "text_ratio": "<20%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": false,
+    "promise_types": [
+      "Không có offer"
+    ],
+    "promise_text": null,
+    "price": null,
+    "conditions": [
+      "Không áp dụng (không có offer)"
+    ],
+    "conditions_text": null,
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Nhắn tin"
+      ],
+      "cta_text": "Tìm hiểu thêm",
+      "link": "VN.SHP.EE"
+    },
+    "completeness": "Không áp dụng (không có offer)",
+    "evidence": "Quảng cáo tập trung giới thiệu sự kiện phát sóng trực tiếp 'SAO LIVE ĐỈNH CHÓP 11.12' mà không nêu cụ thể ưu đãi giảm giá hay quà tặng.",
+    "notes": ""
+  }
+}

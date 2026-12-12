@@ -1,0 +1,67 @@
+{
+  "thoi_gian_kiem_tra": "2026-12-04 16:53:55",
+  "diem_nhat_quan_tong_the": 0.4708,
+  "ket_luan": "CẦN RÀ SOÁT",
+  "lop1": {
+    "cam_xuc_goc": [
+      "cheerful",
+      "loving"
+    ],
+    "cam_xuc_mo_xe_nguoc": [
+      "cheerful",
+      "eager"
+    ],
+    "jaccard": 0.3333
+  },
+  "lop2": {
+    "chien_luoc_goc": [
+      "Cheerful",
+      "Social Identity"
+    ],
+    "chien_luoc_mo_xe_nguoc": [
+      "Cheerful",
+      "Concreteness",
+      "Eager"
+    ],
+    "jaccard": 0.25
+  },
+  "lop3": {
+    "ti_le_khung_khop": true,
+    "kieu_bo_cuc_khop": true,
+    "vi_tri_khop": {
+      "logo": false,
+      "product": true,
+      "text_block": true
+    },
+    "o_chu_khop": {
+      "primary_text": true,
+      "headline": true,
+      "description": false,
+      "cta": true,
+      "text_in_image": true
+    },
+    "ti_le_dat": 0.8
+  },
+  "lop4": {
+    "co_offer_khop": true,
+    "uu_dai_goc": [
+      "Không có offer"
+    ],
+    "uu_dai_mo_xe_nguoc": [],
+    "dieu_kien_goc": [
+      "Không áp dụng (không có offer)"
+    ],
+    "dieu_kien_mo_xe_nguoc": [
+      "Thời gian"
+    ],
+    "kenh_nhan_goc": [
+      "Nút CTA",
+      "Website"
+    ],
+    "kenh_nhan_mo_xe_nguoc": [
+      "Nút CTA",
+      "Website"
+    ],
+    "diem_trung_binh_lop4": 0.5
+  }
+}

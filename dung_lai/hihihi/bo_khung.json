@@ -1,0 +1,77 @@
+{
+  "ngon_ngu_goc": "vi",
+  "lop1": {
+    "cam_xuc_nguoi_xem": [
+      "educated",
+      "confident"
+    ],
+    "thu_phap_hinh_anh": [
+      "Literal"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Authority",
+      "Social Impact",
+      "Scarcity"
+    ],
+    "chien_luoc_theo_o": {
+      "primary_text": [
+        "Social Impact"
+      ],
+      "headline": [
+        "Social Impact"
+      ],
+      "description": "not_visible",
+      "image": [
+        "Authority",
+        "Social Impact",
+        "Scarcity"
+      ]
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "ti_le_khung": "1:1 (vuông)",
+    "kieu_bo_cuc": "Chữ là chủ đạo",
+    "thanh_phan": {
+      "logo": false,
+      "product": false,
+      "human": false,
+      "overlay_text": true
+    },
+    "vi_tri": {
+      "logo": "Không có",
+      "product": "Không có",
+      "text_block": "Toàn khung / trải đều"
+    },
+    "ti_le_chu_tren_anh": ">50%",
+    "o_chu": {
+      "primary_text": {
+        "vai_tro": "Nêu offer",
+        "do_dai": "Ngắn (<3 dòng)"
+      },
+      "headline": {
+        "vai_tro": "Nêu offer"
+      },
+      "description": {
+        "vai_tro": "Khác"
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Học bổng / ưu đãi tổ chức"
+    ],
+    "loai_dieu_kien": [
+      "Số lượng",
+      "Thời gian"
+    ],
+    "kenh_nhan": [
+      "Nút CTA",
+      "Website"
+    ],
+    "du_3_phan": "Đủ"
+  }
+}

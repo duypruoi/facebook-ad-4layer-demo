@@ -1,0 +1,75 @@
+{
+  "thoi_gian_kiem_tra": "2026-12-04 16:40:05",
+  "diem_nhat_quan_tong_the": 0.5208,
+  "ket_luan": "CẦN RÀ SOÁT",
+  "lop1": {
+    "cam_xuc_goc": [
+      "persuaded",
+      "thrifty"
+    ],
+    "cam_xuc_mo_xe_nguoc": [
+      "amazed",
+      "thrifty"
+    ],
+    "jaccard": 0.3333
+  },
+  "lop2": {
+    "chien_luoc_goc": [
+      "Concreteness",
+      "Guarantees",
+      "Overcoming Resistance"
+    ],
+    "chien_luoc_mo_xe_nguoc": [
+      "Concreteness",
+      "Foot in the door",
+      "Guarantees",
+      "Overcoming Resistance",
+      "Reciprocity",
+      "Scarcity"
+    ],
+    "jaccard": 0.5
+  },
+  "lop3": {
+    "ti_le_khung_khop": true,
+    "kieu_bo_cuc_khop": true,
+    "vi_tri_khop": {
+      "logo": false,
+      "product": true,
+      "text_block": false
+    },
+    "o_chu_khop": {
+      "primary_text": true,
+      "headline": true,
+      "description": true,
+      "cta": true,
+      "text_in_image": true
+    },
+    "ti_le_dat": 1.0
+  },
+  "lop4": {
+    "co_offer_khop": true,
+    "uu_dai_goc": [
+      "Bảo hành / hoàn trả",
+      "Giảm giá số tiền cố định",
+      "Trả góp / trả sau"
+    ],
+    "uu_dai_mo_xe_nguoc": [
+      "Dùng thử / miễn phí"
+    ],
+    "dieu_kien_goc": [
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "dieu_kien_mo_xe_nguoc": [
+      "Kênh đặt hàng bắt buộc",
+      "Thời gian"
+    ],
+    "kenh_nhan_goc": [
+      "Không thấy"
+    ],
+    "kenh_nhan_mo_xe_nguoc": [
+      "Hotline",
+      "Nút CTA"
+    ],
+    "diem_trung_binh_lop4": 0.25
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "id": "cccc",
+  "status": "parsed",
+  "split": "test",
+  "meta": {
+    "advertiser": "Dân trí",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)"
+  },
+  "creative": {
+    "image_file": "cccc.png",
+    "primary_text": "Trả lời đúng - Trúng iPhone 18 Pro Max...",
+    "headline": null,
+    "description": null,
+    "cta": null,
+    "display_link": null,
+    "text_in_image": "IPHONE 18 PRO MAX | CƠ HỘI NHẬN | THAM GIA NGAY HÔM NAY | CUỘC THI TÌM HIỂU PHÁP LUẬT VỀ TRẬT TỰ AN TOÀN GIAO THÔNG ĐƯỜNG BỘ NĂM 2026 | THAM GIA NGAY | BỘ NỘI VỤ BÁO DÂN TRÍ | BỘ CÔNG AN CỤC CẢNH SÁT GIAO THÔNG | HIỆP HỘI BẢO HIỂM VIỆT NAM QUỸ BẢO HIỂM XE CƠ GIỚI",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite"
+  },
+  "layer1": {
+    "topic": "education",
+    "sentiments": [
+      "eager",
+      "amazed",
+      "excited"
+    ],
+    "strategies": [
+      "Literal",
+      "Social Proof",
+      "Storytelling"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Tham gia cuộc thi tìm hiểu pháp luật",
+      "reason": "Cơ hội nhận phần thưởng giá trị cao là iPhone 18 Pro Max"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Emotional Appeal",
+      "Problem-Solution",
+      "Eager"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Emotional Appeal",
+          "Eager"
+        ]
+      },
+      "headline": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Emotional Appeal",
+          "Eager"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Câu chữ 'Trả lời đúng - Trúng iPhone 18 Pro Max' kết hợp hình ảnh phần thưởng lớn kích thích người xem tham gia.",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "1:1 (vuông)",
+    "layout_type": "Sản phẩm ở trung tâm",
+    "visual_style": "Poster đồ họa vector 2D/3D tươi sáng, nền vàng kem ấm, vật phẩm trung tâm nổi bật kèm minh họa bối cảnh giao thông phía dưới",
+    "color_palette": [
+      "#FDE68A",
+      "#DC2626",
+      "#FFFFFF"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Giữa",
+      "product": "Giữa-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Hình ảnh chiếc điện thoại iPhone 18 Pro Max ở chính giữa",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Không thấy"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Trúng thưởng"
+    ],
+    "promise_text": "Trúng iPhone 18 Pro Max khi trả lời đúng",
+    "price": "iPhone 18 Pro Max",
+    "conditions": [
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "conditions_text": "Trả lời đúng câu hỏi của cuộc thi",
+    "how_to_get": {
+      "channels": [
+        "Không thấy"
+      ],
+      "cta_text": null,
+      "link": null
+    },
+    "completeness": "Thiếu 1 phần",
+    "evidence": "Nội dung 'Trả lời đúng - Trúng iPhone 18 Pro Max' trên bài viết và hình ảnh.",
+    "notes": ""
+  }
+}

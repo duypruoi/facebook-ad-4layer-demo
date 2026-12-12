@@ -1,0 +1,140 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "QC_tét",
+    "status": "draft",
+    "split": "unassigned",
+    "meta": {
+      "advertiser": "Soul Of The Forest",
+      "language": "vi",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "anh_test\\QC_tét.png",
+      "notes": "Tự nhận diện từ ảnh: primary_text, headline, cta, text_in_image",
+      "primary_text": "ĐÊM NHẠC “MỸ VỊ CUỘC ĐỜI” | TRUNG QUÂN - THÀNH ĐẠT\n💥 CHÍNH THỨC MỞ BÁN VÉ - ƯU ĐÃI EARLY BIRD 10% CHO 100 VÉ ĐẦU TIÊN...",
+      "headline": "ƯU ĐÃI EARLY BIRD 10% CHO 100 VÉ ĐẦU TIÊN",
+      "description": null,
+      "cta": "Mua ngay",
+      "display_link": null,
+      "text_in_image": "Soul Of The Forest by Flamingo, Flamingo Dai Lai Resort, Mỹ vị cuộc đời, Live Show Trung Quân, Special Guest Thành Đạt, 20H00 09.01, Hotline: 1900 8655, www.souloftheforest.vn"
+    },
+    "layer1": {
+      "topic": "travel",
+      "sentiments": [
+        "amazed",
+        "fashionable",
+        "emotional"
+      ],
+      "strategies": [
+        "Human",
+        "Literal"
+      ],
+      "symbolism": [
+        "Ca sĩ nổi tiếng",
+        "Sự kiện âm nhạc",
+        "Nghệ thuật"
+      ],
+      "action_reason": {
+        "action": "Mua vé tham gia đêm nhạc",
+        "reason": "Ưu đãi giảm giá vé sớm và thưởng thức âm nhạc nghệ sĩ yêu thích"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Reciprocity",
+        "Scarcity",
+        "Concreteness"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Reciprocity",
+            "Scarcity",
+            "Concreteness"
+          ]
+        },
+        "headline": {
+          "status": "labeled",
+          "strategies": [
+            "Reciprocity",
+            "Scarcity",
+            "Concreteness"
+          ]
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Concreteness"
+          ]
+        }
+      },
+      "hard_pairs": null,
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "ƯU ĐÃI EARLY BIRD 10% CHO 100 VÉ ĐẦU TIÊN",
+      "notes": null
+    },
+    "layer3": {
+      "format": "Ảnh đơn",
+      "aspect_ratio": "1:1 (vuông)",
+      "layout_type": "Ảnh nền toàn khung, chữ phủ lên",
+      "components": {
+        "logo": true,
+        "product": false,
+        "human": true,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Trên-Trái",
+        "product": "Không có",
+        "text_block": "Toàn khung / trải đều"
+      },
+      "focal_element": "Hình ảnh hai ca sĩ Trung Quân và Thành Đạt",
+      "text_ratio": "20-50%",
+      "text_fields": {
+        "primary": {
+          "role": "Nêu offer",
+          "length": "Ngắn (<3 dòng)",
+          "truncated": "Không"
+        },
+        "headline": {
+          "role": "Nêu offer"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": null
+    },
+    "layer4": {
+      "has_offer": true,
+      "promise_types": [
+        "Giảm giá theo %"
+      ],
+      "promise_text": "Ưu đãi Early Bird 10%",
+      "price": null,
+      "conditions": [
+        "Số lượng"
+      ],
+      "conditions_text": "Cho 100 vé đầu tiên",
+      "how_to_get": {
+        "channels": [
+          "Website",
+          "Hotline"
+        ],
+        "cta_text": "Mua ngay",
+        "link": "WWW.SOULOFTHEFOREST.VN"
+      },
+      "completeness": "Đủ",
+      "evidence": "Ưu đãi Early Bird 10% cho 100 vé đầu tiên",
+      "notes": null
+    }
+  }
+]

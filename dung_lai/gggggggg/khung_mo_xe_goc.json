@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "id": "gggggggg",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "X",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "687x852",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 34,
+        "so_ky_tu": 152,
+        "so_doan": 1,
+        "cac_doan": [
+          "Khi ánh đèn Giáng Sinh bừng sáng tại JW Café, một buổi tối đặc biệt mở ra với những hương vị tinh tế, những cuộc gặp gỡ và khoảnh khắc sum vầy đáng nhớ:"
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 4,
+        "so_ky_tu": 23,
+        "so_doan": 1,
+        "cac_doan": [
+          "JW Marriott Hotel Hanoi"
+        ]
+      },
+      "description": {
+        "co_chu": true,
+        "so_tu": 2,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "Khách sạn"
+        ]
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Gửi Tin Nhắn"
+        ]
+      },
+      "display_link": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 15,
+        "so_ky_tu": 109,
+        "so_doan": 4,
+        "cac_doan": [
+          "A Feast (Beyond Expectations",
+          "Christmas Eve Dinner Christmas Day Lunch Christmas Day Dinner",
+          "Roo",
+          "YDinonon"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "gggggggg.png",
+    "primary_text": "Khi ánh đèn Giáng Sinh bừng sáng tại JW Café, một buổi tối đặc biệt mở ra với những hương vị tinh tế, những cuộc gặp gỡ và khoảnh khắc sum vầy đáng nhớ:",
+    "headline": "JW Marriott Hotel Hanoi",
+    "description": "Khách sạn",
+    "cta": "Gửi Tin Nhắn",
+    "display_link": null,
+    "text_in_image": "A Feast (Beyond Expectations | Christmas Eve Dinner Christmas Day Lunch Christmas Day Dinner | Roo | YDinonon",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en) | Cảnh báo schema: 1"
+  },
+  "layer1": {
+    "topic": "clothing",
+    "sentiments": [
+      "calm",
+      "confident"
+    ],
+    "strategies": [
+      "Human",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Gửi Tin Nhắn",
+      "reason": "A Feast (Beyond Expectations | Christmas Eve Dinner Christmas Day Lunch Christmas Day Dinner | Roo |"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Scarcity"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Scarcity"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Scarcity"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Scarcity"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "A Feast (Beyond Expectations | Christmas Eve Dinner Christmas Day Lunch Christmas Day Dinner | Roo | YDinonon",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "grid_layout": "1_khung",
+    "so_anh_con": 1,
+    "aspect_ratio": "1:1 (vuông)",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        106,
+        687,
+        788
+      ],
+      "width": 687,
+      "height": 682,
+      "exact_ratio": 1.0073
+    },
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "visual_style": "Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #674D2E, #89755B, #412B15",
+    "color_palette": [
+      "#674D2E",
+      "#89755B",
+      "#412B15"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Dưới-Phải",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Người dùng / sản phẩm nổi bật",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Trung bình (3-5 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Mô tả tính năng"
+      },
+      "description": {
+        "role": "Mô tả tính năng"
+      }
+    },
+    "notes": "Tỷ lệ khung 1:1, trọng tâm Dưới-Phải"
+  },
+  "layer4": {
+    "has_offer": false,
+    "promise_types": [
+      "Không có offer"
+    ],
+    "promise_text": null,
+    "price": null,
+    "conditions": [
+      "Không áp dụng (không có offer)"
+    ],
+    "conditions_text": null,
+    "how_to_get": {
+      "channels": [
+        "Nút CTA"
+      ],
+      "cta_text": "Gửi Tin Nhắn",
+      "link": null
+    },
+    "completeness": "Không áp dụng (không có offer)",
+    "evidence": "JW Marriott Hotel Hanoi",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

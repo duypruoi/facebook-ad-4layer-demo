@@ -1,0 +1,135 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "hihihihi",
+    "status": "draft",
+    "split": "unassigned",
+    "meta": {
+      "advertiser": "Báo Tiền Phong",
+      "language": "vi",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "anh_test\\hihihihi.png",
+      "notes": "Tự nhận diện từ ảnh: primary_text, headline, description, cta, display_link, text_in_image",
+      "primary_text": "[Chính thức] Triển khai học bổng ACCESS Global mùa 2 hỗ trợ đến 60% cho chương trình IELTS Online chuẩn quốc tế.\nNhằm hiện thực hóa mục tiêu của Việt Nam trong việc đưa... Xem thêm",
+      "headline": "Chương trình học bổng ACCESS Global mùa 2 - Hỗ trợ lên tới 60% chi phí học tập",
+      "description": "HOCBONGBACCESS.COM.VN",
+      "cta": "Tìm hiểu thêm",
+      "display_link": "HOCBONGBACCESS.COM.VN",
+      "text_in_image": "THÔNG BÁO\nCHƯƠNG TRÌNH THÚC ĐẨY ĐÀO TẠO TIẾNG ANH CHẤT LƯỢNG CAO\nHỖ TRỢ TỚI ĐA 60% CHO CÁC KHÓA HỌC IELTS ONLINE\n(Mô hình học nhóm nhỏ với giáo viên 8.0+)\n1. Người tham gia\n- Học sinh (lớp 8-12)\n- Sinh viên\n- Người đi làm\n- Người học có định hướng và mục tiêu rõ ràng.\n2. Các tổ chức đồng hành\n- IDP Việt Nam\n- Các đơn vị truyền thông uy tín\n- Các đối tác tài chính lớn\n3. Hình thức xét duyệt: Đăng ký trực tuyến\n- Đăng ký ở đường link phía dưới\n- Ưu tiên người học thực sự có nhu cầu ở thời điểm hiện tại\n* Lưu ý: Ban tổ chức sẽ trao tối đa 1.450 suất học bổng từ nay đến hết năm 2026. Chương trình sẽ kết thúc khi đủ số lượng.\nNgười học trên toàn quốc nhanh tay đăng ký để nhận được hỗ trợ kịp thời."
+    },
+    "layer1": {
+      "topic": "education",
+      "sentiments": [
+        "educated",
+        "eager",
+        "confident"
+      ],
+      "strategies": [
+        "Literal",
+        "Process"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "Đăng ký học bổng IELTS online",
+        "reason": "Nhận hỗ trợ tài chính học phí đến 60%"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Authority",
+        "Social Impact",
+        "Scarcity"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Social Impact"
+          ]
+        },
+        "headline": {
+          "status": "labeled",
+          "strategies": [
+            "Social Impact"
+          ]
+        },
+        "description": {
+          "status": "none",
+          "strategies": []
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Authority",
+            "Social Impact",
+            "Scarcity"
+          ]
+        }
+      },
+      "hard_pairs": null,
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "Có sự tham gia bảo trợ của IDP và Báo Tiền Phong, giới hạn 1.450 suất học bổng",
+      "notes": null
+    },
+    "layer3": {
+      "format": "Ảnh đơn",
+      "aspect_ratio": "1:1 (vuông)",
+      "layout_type": "Chữ là chủ đạo",
+      "components": {
+        "logo": false,
+        "product": false,
+        "human": false,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Không có",
+        "product": "Không có",
+        "text_block": "Toàn khung / trải đều"
+      },
+      "focal_element": "Tiêu đề THÔNG BÁO và thông tin học bổng 60%",
+      "text_ratio": ">50%",
+      "text_fields": {
+        "primary": {
+          "role": "Nêu offer",
+          "length": "Ngắn (<3 dòng)",
+          "truncated": "Có"
+        },
+        "headline": {
+          "role": "Nêu offer"
+        },
+        "description": {
+          "role": "Khác"
+        }
+      },
+      "notes": null
+    },
+    "layer4": {
+      "has_offer": true,
+      "promise_types": [
+        "Học bổng / ưu đãi tổ chức"
+      ],
+      "promise_text": "Hỗ trợ đến 60% cho chương trình IELTS Online",
+      "price": null,
+      "conditions": [
+        "Thời gian",
+        "Số lượng"
+      ],
+      "conditions_text": "Tối đa 1.450 suất học bổng từ nay đến hết năm 2026. Dành cho học sinh, sinh viên, người đi làm.",
+      "how_to_get": {
+        "channels": [
+          "Nút CTA",
+          "Website"
+        ],
+        "cta_text": "Tìm hiểu thêm",
+        "link": "HOCBONGBACCESS.COM.VN"
+      },
+      "completeness": "Đủ",
+      "evidence": "Hỗ trợ 60%, giới hạn 1.450 suất đến hết 2026, đối tượng cụ thể",
+      "notes": null
+    }
+  }
+]

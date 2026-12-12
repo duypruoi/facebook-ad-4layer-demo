@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0",
+  "id": "hhhhhh",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Chiến binh IELTS \"",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "768x808",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 38,
+        "so_ky_tu": 166,
+        "so_doan": 1,
+        "cac_doan": [
+          "Deadline học IELTS tới nơi rồi, còn chờ gì mà chưa book lớp? Bạn đang cần 7.0+ IELTS để ra trường. săn học bổng hay du học? Hay đơn giản là muốn đi ngủ cũng mo thấy m"
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 8,
+        "so_ky_tu": 36,
+        "so_doan": 1,
+        "cac_doan": [
+          "Tư vấn lộ trình chinh phục 7.0 IELTS"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Gửi Tin Nhắn"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "MESSENGER"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 72,
+        "so_ky_tu": 392,
+        "so_doan": 14,
+        "cac_doan": [
+          "LỊCH KHAI GIẢNG",
+          "Basic (2.0+) 2 tháng",
+          "Pre IELTS (3.0+) 2 tháng",
+          "LỚP CẤP TỐC 7.0+ Cam kết đầu ra Foundation (5.0+) 2,5 tháng Học bổng tớ",
+          "Intensive (5.5+) 2,5 tháng trừ thẳng và",
+          "Fighter A (6,0+) 2,5 tháng học phí",
+          "Fighter B (6.5+) 2,5 tháng",
+          "LỘ TRÌNH THỜI GIAN HỌC PHÍ",
+          "Pre Foundation (4.0+) 2 tháng 89k/h học",
+          "Luyện đề (+0.5 band) 1,5 tháng",
+          "XEM BẢNG HỌC PHÍ",
+          "IELIS",
+          "FGHTER",
+          "0i"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "hhhhhh.png",
+    "primary_text": "Deadline học IELTS tới nơi rồi, còn chờ gì mà chưa book lớp? Bạn đang cần 7.0+ IELTS để ra trường. săn học bổng hay du học? Hay đơn giản là muốn đi ngủ cũng mo thấy m",
+    "headline": "Tư vấn lộ trình chinh phục 7.0 IELTS",
+    "description": null,
+    "cta": "Gửi Tin Nhắn",
+    "display_link": "MESSENGER",
+    "text_in_image": "LỊCH KHAI GIẢNG | Basic (2.0+) 2 tháng | Pre IELTS (3.0+) 2 tháng | LỚP CẤP TỐC 7.0+ Cam kết đầu ra Foundation (5.0+) 2,5 tháng Học bổng tớ | Intensive (5.5+) 2,5 tháng trừ thẳng và | Fighter A (6,0+) 2,5 tháng học phí | Fighter B (6.5+) 2,5 tháng | LỘ TRÌNH THỜI GIAN HỌC PHÍ | Pre Foundation (4.0+) 2 tháng 89k/h học | Luyện đề (+0.5 band) 1,5 tháng | XEM BẢNG HỌC PHÍ | IELIS | FGHTER | 0i",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en) | Cảnh báo schema: 1"
+  },
+  "layer1": {
+    "topic": "education",
+    "sentiments": [
+      "calm",
+      "confident"
+    ],
+    "strategies": [
+      "Contrast",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Gửi Tin Nhắn",
+      "reason": "LỊCH KHAI GIẢNG"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Authority"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Authority"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Authority"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "LỊCH KHAI GIẢNG | Basic (2.0+) 2 tháng | Pre IELTS (3.0+) 2 tháng | LỚP CẤP TỐC 7.0+ Cam kết đầu ra Foundation (5.0+) 2,5 tháng Học bổng tớ | Intensive (5.5+) 2",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Nhiều ảnh (Album)",
+    "grid_layout": "luoi_15x5",
+    "so_anh_con": 75,
+    "aspect_ratio": "1:1 (vuông)",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        134,
+        647,
+        703
+      ],
+      "width": 647,
+      "height": 569,
+      "exact_ratio": 1.1371
+    },
+    "layout_type": "Chia đôi / so sánh / lưới nhiều mục",
+    "visual_style": "Bố cục chia đôi / so sánh / lưới nhiều mục với bảng màu chủ đạo #FFFFFF, #DBDADA, #FDFFFD",
+    "color_palette": [
+      "#FFFFFF",
+      "#DBDADA",
+      "#FDFFFD"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Giữa-Phải",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Lưới nhiều góc nhìn sản phẩm",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Trung bình (3-5 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": "Tỷ lệ khung 1:1, trọng tâm Giữa-Phải"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Học bổng / ưu đãi tổ chức"
+    ],
+    "promise_text": "LỊCH KHAI GIẢNG",
+    "price": "89k",
+    "conditions": [
+      "Thời gian"
+    ],
+    "conditions_text": "Áp dụng theo điều kiện nêu trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Website"
+      ],
+      "cta_text": "Gửi Tin Nhắn",
+      "link": "MESSENGER"
+    },
+    "completeness": "Đủ",
+    "evidence": "Tư vấn lộ trình chinh phục 7.0 IELTS",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

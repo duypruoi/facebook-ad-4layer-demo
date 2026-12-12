@@ -1,0 +1,33 @@
+{
+  "id": "rrrrrrrr_moi",
+  "nguon_goc": "rrrrrrrr",
+  "meta": {
+    "advertiser": "TH true mart"
+  },
+  "creative": {
+    "primary_text": "Thưởng thức trọn vẹn hương vị chocolate béo ngậy kết hợp cùng sự dẻo thơm hảo hạng mỗi ngày. Đặc quyền dành riêng cho tín đồ ẩm thực: Nhận ngay 01 gói Phomat tươi tự nhiên TH true CHEESE Mozzarella hoàn toàn miễn phí khi quý khách sở hữu hóa đơn mua sắm từ 100.000 đồng bao gồm sản phẩm Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella tại toàn bộ hệ thống cửa hàng. Cơ hội tuyệt vời để nâng tầm món ngon cho gia đình bạn với những nguyên liệu tinh sạch từ thiên nhiên. Số lượng E-coupon có hạn, chương trình áp dụng trong thời gian ngắn. Nhanh tay nhấp vào nút Đăng ký bên dưới để lưu ngay mã ưu đãi ngay hôm nay!",
+    "headline": "Săn ngay E-coupon",
+    "description": null,
+    "cta": "Đăng ký ngay",
+    "display_link": "thtruemart.vn",
+    "text_in_image": [
+      "ĐẶC QUYỀN MUA SẮM",
+      "NHẬN NGAY E-COUPON"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Gói sản phẩm Phomat tươi tự nhiên TH true CHEESE Mozzarella được đặt trang trọng trên bục trưng bày màu trắng sáng ở chính giữa khung hình, kết hợp banner ưu đãi E-coupon nổi bật.",
+    "boi_canh": "Poster quảng cáo sản phẩm với nền xanh dương đậm đặc trưng, phong cách đồ họa hiện đại, bố cục cân đối theo tỷ lệ dọc 4:5, ánh sáng studio làm nổi bật sản phẩm và các chi tiết điểm nhấn bằng màu vàng nhạt.",
+    "bang_mau": "#00529B, #FFFFFF, #FDE68A"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella",
+    "dieu_kien": "Mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella",
+    "cach_nhan": "Bấm vào nút Đăng ký để nhận E-coupon"
+  },
+  "bang_chung": {
+    "Guarantees": "Nhận ngay 01 gói Phomat tươi tự nhiên TH true CHEESE Mozzarella hoàn toàn miễn phí",
+    "Concreteness": "hóa đơn mua sắm từ 100.000 đồng bao gồm sản phẩm Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella"
+  },
+  "prompt_anh": "Professional product advertisement poster, vertical ratio 4:5, deep blue background (#00529B), minimalist white display podium in the center. A pack of TH true CHEESE Mozzarella natural fresh cheese is prominently placed in the middle. Next to it is a clean E-coupon promotional banner in soft yellow (#FDE68A) and white (#FFFFFF). Studio lighting, crisp details, commercial graphic design style, modern typography layout."
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "id": "ddđ",
+  "status": "parsed",
+  "split": "test",
+  "meta": {
+    "advertiser": "Ponnie Vietnam",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)"
+  },
+  "creative": {
+    "image_file": "ddđ.png",
+    "primary_text": "Ai nói đứa trẻ hiểu chuyện mới có kẹo, còn đứa trẻ hư chẳng thể có quà? ...",
+    "headline": "Ponnie Vietnam",
+    "description": "Sản phẩm/Dịch vụ",
+    "cta": "Mua ngay",
+    "display_link": null,
+    "text_in_image": "PONNIE | NGON NGẬP THỊT | Christmas DEAL NGẬP TRÀN | NGONN NGẬP THITTT",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite"
+  },
+  "layer1": {
+    "topic": "food_beverage",
+    "sentiments": [
+      "cheerful",
+      "eager",
+      "urgent"
+    ],
+    "strategies": [
+      "Human",
+      "Contrast",
+      "Storytelling"
+    ],
+    "symbolism": [
+      "Hộp quà giáng sinh",
+      "Ông già Noel",
+      "Cây thông Noel"
+    ],
+    "action_reason": {
+      "action": "Nhấn nút Mua ngay để nhận ưu đãi",
+      "reason": "Sản phẩm ngon ngập thịt kết hợp không khí Giáng sinh với nhiều deal hấp dẫn"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Emotional Appeal",
+      "Problem-Solution",
+      "Eager"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Emotional Appeal",
+          "Storytelling"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Authority"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Emotional Appeal",
+          "Problem-Solution"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Emotional Appeal",
+          "Eager"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Primary text nhắc đến đứa trẻ hư vẫn có quà, hình ảnh mang phong cách Giáng sinh với các dòng chữ 'NGON NGẬP THỊT', 'Christmas DEAL NGẬP TRÀN'.",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "1:1 (vuông)",
+    "layout_type": "Sản phẩm ở trung tâm",
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Giữa",
+      "product": "Giữa-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Bếp nướng và hộp quà sản phẩm Ponnie",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Không thấy"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Giảm giá",
+      "Deal ngập tràn"
+    ],
+    "promise_text": "Christmas DEAL NGẬP TRÀN",
+    "price": null,
+    "conditions": [
+      "Không có điều kiện"
+    ],
+    "conditions_text": null,
+    "how_to_get": {
+      "channels": [
+        "Nút CTA"
+      ],
+      "cta_text": "Mua ngay",
+      "link": null
+    },
+    "completeness": "Thiếu 1 phần",
+    "evidence": "Chữ 'Christmas DEAL NGẬP TRÀN' trên ảnh kết hợp nút 'Mua ngay'.",
+    "notes": ""
+  }
+}

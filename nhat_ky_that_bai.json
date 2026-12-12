@@ -1,0 +1,602 @@
+{
+  "danh_sach_thu_nghiem": [
+    {
+      "id": "hihihi",
+      "thoi_gian": "2026-12-05 15:42:14",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu và cơ chế ưu đãi của mẫu gốc (Báo Tiền Phong | Hỗ trợ tới đa 60% cho các khóa học IELTS Online | Chương trình học bổng ACCESS Global mùa 2 - Hỗ trợ lên tới 60% chi phí học tập | [Chính thức] Triển khai học bổng ACCESS Global mùa 2 hỗ trợ đến 60% cho chương trình IELTS Online chuẩn quốc tế.\nNhằm hiện thực hóa mục tiêu | HOCBONGACCESS.COM.VN), nhưng viết lại toàn bộ câu chữ và ý tưởng hình ảnh mới 100%, không lặp lại câu từ cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.6479,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.4167).",
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.5)."
+      ]
+    },
+    {
+      "id": "hihihihi",
+      "thoi_gian": "2026-12-05 15:43:30",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Trà Sữa Mixue",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.5417,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.1667).",
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.0)."
+      ]
+    },
+    {
+      "id": "haha",
+      "thoi_gian": "2026-12-05 15:48:37",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu và cơ chế ưu đãi của mẫu gốc (Huy Thanh Jewelry | BẠN ĐỜI - BST NHẪN CẦU HÔN 2026 💍\nTham khảo ngay tại: https://q.me-qr.com/l/cauhonBandoi... Xem thêm | https://q.me-qr.com/l/cauhonBandoi...), nhưng viết lại toàn bộ câu chữ và ý tưởng hình ảnh mới 100%, không lặp lại câu từ cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.5625,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.25).",
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.0)."
+      ]
+    },
+    {
+      "id": "jjjj",
+      "thoi_gian": "2026-12-05 18:00:46",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu và cơ chế ưu đãi của mẫu gốc (Ponnie Vietnam | Ponnie Vietnam | Dudctaitrg· Ai noi đứa trẻ hiểu chuyện mới co keo, con dta tre hu chẳng thể có quà? ... Xem thêm), nhưng viết lại toàn bộ câu chữ và ý tưởng hình ảnh mới 100%, không lặp lại câu từ cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.7708,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.3333)."
+      ]
+    },
+    {
+      "id": "r123",
+      "thoi_gian": "2026-12-06 11:40:12",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu và cơ chế ưu đãi của mẫu gốc (Ponnie Vietnam | PONNIE | Ponnie Vietnam | x Ai nöi dCra tré hiéu chuyén mới cö keo, cön dL'ra tré hif chång thé cö quä? ...), nhưng viết lại toàn bộ câu chữ và ý tưởng hình ảnh mới 100%, không lặp lại câu từ cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.5625,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.25).",
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.5).",
+        "Cơ chế offer Lớp 4 chưa khớp hoàn toàn (0.5)."
+      ]
+    },
+    {
+      "id": "ddđ",
+      "thoi_gian": "2026-12-06 11:55:23",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu và cơ chế ưu đãi của mẫu gốc (Ponnie Vietnam | Christmas DEAL NGẬP TRÀN | Ponnie Vietnam | Ai nói đứa trẻ hiểu chuyện mới có kẹo, còn đứa trẻ hư chẳng thể có quà? ...), nhưng viết lại toàn bộ câu chữ và ý tưởng hình ảnh mới 100%, không lặp lại câu từ cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.7542,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.5)."
+      ]
+    },
+    {
+      "id": "ddđdđ",
+      "thoi_gian": "2026-12-06 11:57:31",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu và cơ chế ưu đãi của mẫu gốc (Pow Ponnie Vietnam | C NGON TISemas 'NGÂP 'THỊT | Ponnie Vietnam | Ai nói đứa trẻ hiểu chuyện mới có kẹo, còn đứa trẻ hư 'chẳng thể có quà? Xem thêm), nhưng viết lại toàn bộ câu chữ và ý tưởng hình ảnh mới 100%, không lặp lại câu từ cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.8854,
+      "trang_thai": "ĐẠT",
+      "cac_van_de_ghi_nhan": []
+    },
+    {
+      "id": "ddđdđdđdd",
+      "thoi_gian": "2026-12-06 11:58:57",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu và cơ chế ưu đãi của mẫu gốc (Dân trí | Cơ hội nhận iPhone 18 Pro Max khi trả lời đúng | Trả lời đúng - Trúng iPhone 18 Pro Max), nhưng viết lại toàn bộ câu chữ và ý tưởng hình ảnh mới 100%, không lặp lại câu từ cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.8021,
+      "trang_thai": "ĐẠT",
+      "cac_van_de_ghi_nhan": []
+    },
+    {
+      "id": "cccc",
+      "thoi_gian": "2026-12-06 12:10:13",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (Dân trí | Trúng iPhone 18 Pro Max khi trả lời đúng | Trả lời đúng - Trúng iPhone 18 Pro Max... | IPHONE 18 PRO MAX | CƠ HỘI NHẬN | THAM GIA NGAY HÔM NAY | CUỘC THI TÌM HIỂU PHÁP LUẬT VỀ TRẬT TỰ AN TOÀN GIAO THÔNG ĐƯỜN | Poster đồ họa vector 2D/3D tươi sáng, nền vàng kem ấm, vật phẩm trung tâm nổi bật kèm minh họa bối cảnh giao thông phía dưới), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.8083,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.4)."
+      ]
+    },
+    {
+      "id": "ccccc",
+      "thoi_gian": "2026-12-06 12:11:04",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (DAntr Dân trí X | Trả lời đúng Trúng iPhone 18 Pro Max. Xem thêm | uo | DANTRI | THAM GIA NGAY | TÌM HIỂU PHÁP LUẬT VỂ | NAM 2026 | CƠ HỘl NHẬN | IPHONE 18 PRO MAX), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.7708,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.3333)."
+      ]
+    },
+    {
+      "id": "cccccc",
+      "thoi_gian": "2026-12-06 12:11:51",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (Pow Ponnie Vietnam | C NGON TISemas 'NGÂP 'THỊT | Ponnie Vietnam | Ai nói đứa trẻ hiểu chuyện mới có kẹo, còn đứa trẻ hư 'chẳng thể có quà? Xem thêm | C NGON TISemas 'NGÂP 'THỊT | DEAL_ NCÂP TRÀN | Maturehike | [PONNIE | NGẬP NGON), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.9167,
+      "trang_thai": "ĐẠT",
+      "cac_van_de_ghi_nhan": []
+    },
+    {
+      "id": "g",
+      "thoi_gian": "2026-12-06 12:28:33",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (DAntr Dân trí X | Trả lời đúng Trúng iPhone 18 Pro Max. Xem thêm | uo | DANTRI | THAM GIA NGAY | TÌM HIỂU PHÁP LUẬT VỂ | NAM 2026 | CƠ HỘl NHẬN | IPHONE 18 PRO MAX), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.7292,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.5)."
+      ]
+    },
+    {
+      "id": "alo",
+      "thoi_gian": "2026-12-11 15:32:13",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (X | Vo | (ba | 63 org | Ircos 8 | Iho-9 | 12 13.12.2026 TP. HCM Mua VE Tai), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.6771,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.5).",
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.3333)."
+      ]
+    },
+    {
+      "id": "alooo",
+      "thoi_gian": "2026-12-11 15:53:56",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (Du học Đức và học tiẽng Đức cùng German Link | Ngành: clothing | Điểm nhấn: Người dùng / sản phẩm nổi bật | 41 01 | Dudcts tro-@ | (91àng 683 11 613 11 Thope | KHAI GIẢNG tháng 11 30+ LỚP TIẾNG ĐỨC | A1-+B2 Offline Online | Đảm bảo tiến độ | du học Đức | Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #E2013B, #E19FA3, #E20037), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.5938,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.25).",
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.25)."
+      ]
+    },
+    {
+      "id": "alo1234",
+      "thoi_gian": "2026-12-11 17:06:45",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (NHẬN NGAY E-COUPON | Ngành: shopping | Điểm nhấn: Khối tiêu đề & sản phẩm trung tâm | TH truemart | TH truemart | NHẬNE-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút \"Đăng ký\" để nhận E-coupon tặng 01 Phomat tươi tự nhiên | TH true CHEESE  | Bố cục chữ là chủ đạo với bảng màu chủ đạo #F5F6F6, #B9D6E7, #C0E3F8), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.525,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.0).",
+        "Cơ chế offer Lớp 4 chưa khớp hoàn toàn (0.5).",
+        "Nghi sao chép ở ô 'text_in_image[0]' (trùng 4 từ liên tiếp).",
+        "Nghi sao chép ở ô 'text_in_image[2]' (trùng 4 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "hihihuhuhuhuhu",
+      "thoi_gian": "2026-12-11 17:34:52",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (TH true mart | Ngành: shopping | Điểm nhấn: Khối tiêu đề & sản phẩm trung tâm | TH truemart | NHẬN NGAY E-COUPON MESSENGER | SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút 'Đăng ký\" để nhận E-coupon tặng 01 Phomat tuơi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tuoi tự nhiên TH true CHEESE Mozzarella tại hệ | TH truemart | NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Khi mua hóa đơn từ 100.000 đổng có Bơ hoặc Phomat TH | CHEESE | Bố cục ảnh nền toàn khung, chữ phủ lên với bảng màu chủ đạo #B0DFFD, #68A4CC, #D1E9F5), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.5312,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.0).",
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.5).",
+        "Cơ chế offer Lớp 4 chưa khớp hoàn toàn (0.625).",
+        "Nghi sao chép ở ô 'text_in_image[0]' (trùng 3 từ liên tiếp).",
+        "Nghi sao chép ở ô 'text_in_image[2]' (trùng 4 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "hihiihihihii",
+      "thoi_gian": "2026-12-11 17:38:56",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (' | Ngành: shopping | Điểm nhấn: Người dùng / sản phẩm nổi bật | CƠ HỘl NHẬN | Trả Iời đúng Trúng iPhone 18 Pro Max_. | CƠ HỘl NHẬN | IPHONE 18 PRO MAX | TIM HIỂU PHÁP LUẬT VỂ | DANIRI | THAM GIA NGAY | NAM 2026 | Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #FDDF9C, #FAF1D8, #7C6364), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.5625,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.0).",
+        "Cơ chế offer Lớp 4 chưa khớp hoàn toàn (0.5833)."
+      ]
+    },
+    {
+      "id": "huhuhuhu",
+      "thoi_gian": "2026-12-11 17:46:48",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (TH true mart | Ngành: shopping | Điểm nhấn: Gói sản phẩm TH true CHEESE Mozzarella ở chính giữa | Tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella | NHẬN NGAY E-COUPON | SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút “Đăng ký” để nhận E-coupon tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella tại hệ | NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Tặng 1 Phomat tươi tự nhiên TH true CHEESE Mozzarella Khi mua hóa đơn từ 100.000 đồng có Bơ hoặc Phomat TH | TH true CHE | Poster quảng cáo đồ họa sạch sẽ, nền xanh dương và trắng kem, sản phẩm đặt trên bục trưng bày trung tâm.), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.5396,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.2).",
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.5).",
+        "Cơ chế offer Lớp 4 chưa khớp hoàn toàn (0.4583).",
+        "Nghi sao chép ở ô 'primary_text' (trùng 16 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "huhuhuhuhuu",
+      "thoi_gian": "2026-12-11 17:49:07",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (' | Ngành: shopping | Điểm nhấn: Người dùng / sản phẩm nổi bật | CƠ HỘl NHẬN | Trả Iời đúng Trúng iPhone 18 Pro Max_. | CƠ HỘl NHẬN | IPHONE 18 PRO MAX | TIM HIỂU PHÁP LUẬT VỂ | DANIRI | THAM GIA NGAY | NAM 2026 | Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #FDDF9C, #FAF1D8, #7C6364), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.7916,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.3333)."
+      ]
+    },
+    {
+      "id": "tétttt1",
+      "thoi_gian": "2026-12-11 17:59:25",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (Trang Duong | Ngành: education | Điểm nhấn: Khung chữ màu đỏ chèn trên ảnh chụp màn hình | Ưu đãi đặc biệt tháng 6/2025: Giảm giá còn 1.525.000đ (Giá gốc: 3.596.000đ, Tiết kiệm: 2.071.000đ, -57%) | Tăng 2+ Band IELTS chỉ với 3k/ngày | ❌❌ĐỪNG TỐN TIỀN ĐKI KHOÁ IELTS 6.5+ CỦA STUDY4 MẤY BẠN ƠI 👇 😂 Đúng phực mấy thánh chưa học mà phán z đó. Là 1 real user bỏ ra gần 2 củ để học full 4 kỹ năng ở đây và thi được 6.5 sau 6 tháng (base 5.0) >> Mình sẽ review chi tiết khoá cho mn | Mình thấy khoá IELTS 6.5+ của Study4 rẻ, đông người học mà chưa biết hiệu quả và chất lượng sao 🤔??? Ai học rồi cho mình xin review thực tế về khoá này với | CO | Ảnh chụp màn hình giao diện trang web khóa học kết hợp với lớp phủ khung chữ màu đỏ nổi bật phía trên.), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 1.0,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Nghi sao chép ở ô 'text_in_image[0]' (trùng 3 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "tttttt",
+      "thoi_gian": "2026-12-11 18:04:40",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (TH true mart | Ngành: chocolate | Điểm nhấn: Gói sản phẩm TH true CHEESE Mozzarella đặt ở trung tâm | Tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella. | NHẬN NGAY E-COUPON | SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút “Đăng ký” để nhận E-coupon tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella tại hệ | NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Tặng 1 Phomat tươi tự nhiên TH true CHEESE Mozzarella Khi mua hóa đơn từ 100.000 đồng có Bơ hoặc Phomat TH | TH true CHE | Poster quảng cáo đồ họa sạch sẽ, nền xanh dương và trắng, sản phẩm đặt nổi bật trên bục trưng bày studio.), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.875,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Nghi sao chép ở ô 'primary_text' (trùng 16 từ liên tiếp).",
+        "Nghi sao chép ở ô 'headline' (trùng 4 từ liên tiếp).",
+        "Nghi sao chép ở ô 'text_in_image[0]' (trùng 4 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "teeeee",
+      "thoi_gian": "2026-12-11 18:06:47",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (TH true mart | Ngành: shopping | Điểm nhấn: Khối tiêu đề & sản phẩm trung tâm | TH truemart | NHẬN NGAY E-COUPON MESSENGER | SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút 'Đăng ký\" để nhận E-coupon tặng 01 Phomat tuơi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tuoi tự nhiên TH true CHEESE Mozzarella tại hệ | TH truemart | NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Khi mua hóa đơn từ 100.000 đổng có Bơ hoặc Phomat TH | CHEESE | Bố cục ảnh nền toàn khung, chữ phủ lên với bảng màu chủ đạo #B0DFFD, #68A4CC, #D1E9F5), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.7188,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.25).",
+        "Nghi sao chép ở ô 'text_in_image[0]' (trùng 3 từ liên tiếp).",
+        "Nghi sao chép ở ô 'text_in_image[2]' (trùng 4 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "té",
+      "thoi_gian": "2026-12-11 18:07:41",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (Trang Duong Group Tự Học IELTS 8.0 | Ngành: shopping | Điểm nhấn: Khối tiêu đề & sản phẩm trung tâm | IELTS | Tăng 2+ Band IELTS chỉ với 3k/ngày | ID Lưu: 1055219423373010 ĐỪNG TÓN TIÈN ĐKI KHOÁ IELTS 6.5+ CUA STUDY4 MÁY BAN ƠI Đúng phục mấy thánh chua học mà phán z đó. Là 1 real user bò ra gần 2 cuđế học full 4 kỹ năng ở đây và thỉ được 6.5 sau 6 tháng (base 5.0) Mình sẽ review chi t | IELTS | INTENSIVE | 1.525.0o0đ | hoc mà chưa biết hiệu quà và chất lượng sao 2?? | Ai học rồi cho mÌnh xin review thực tế về khoá này với | COMBO | king Ưu đẵi  | Bố cục chữ là chủ đạo với bảng màu chủ đạo #C5C2BA, #E2E2D7, #410E0E), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.6979,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.1667).",
+        "Cơ chế offer Lớp 4 chưa khớp hoàn toàn (0.625)."
+      ]
+    },
+    {
+      "id": "ffffff",
+      "thoi_gian": "2026-12-11 19:55:48",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "kẹo dẻo",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.6354,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.4167).",
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.5).",
+        "Cơ chế offer Lớp 4 chưa khớp hoàn toàn (0.625)."
+      ]
+    },
+    {
+      "id": "hihihihihihihih",
+      "thoi_gian": "2026-12-11 20:19:03",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (TH true mart | Ngành: chocolate | Điểm nhấn: Gói sản phẩm TH true CHEESE Mozzarella ở giữa ảnh | Tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella | NHẬN NGAY E-COUPON | SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút “Đăng ký” để nhận E-coupon tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella tại hệ | NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Tặng 1 Phomat tươi tự nhiên TH true CHEESE Mozzarella Khi mua hóa đơn từ 100.000 đồng có Bơ hoặc Phomat TH | TH true CHE | Poster quảng cáo sản phẩm sữa/phomat với nền xanh dương và vàng kem, sản phẩm đặt trên bục trưng bày sáng sủa.), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.8021,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Cơ chế offer Lớp 4 chưa khớp hoàn toàn (0.5417).",
+        "Nghi sao chép ở ô 'primary_text' (trùng 16 từ liên tiếp).",
+        "Nghi sao chép ở ô 'headline' (trùng 4 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "hihihihihihihihii",
+      "thoi_gian": "2026-12-11 20:22:36",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (TH true mart | Ngành: shopping | Điểm nhấn: Khối tiêu đề & sản phẩm trung tâm | TH truemart | NHẬN NGAY E-COUPON MESSENGER | SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút 'Đăng ký\" để nhận E-coupon tặng 01 Phomat tuơi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tuoi tự nhiên TH true CHEESE Mozzarella tại hệ | TH truemart | NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Khi mua hóa đơn từ 100.000 đổng có Bơ hoặc Phomat TH | CHEESE | Bố cục ảnh nền toàn khung, chữ phủ lên với bảng màu chủ đạo #B0DFFD, #68A4CC, #D1E9F5), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.7188,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.25).",
+        "Nghi sao chép ở ô 'text_in_image[2]' (trùng 4 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "hihihihihihihihiiiii",
+      "thoi_gian": "2026-12-11 20:23:49",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (Báo Tiền Phong | Ngành: clothing | Điểm nhấn: Người dùng / sản phẩm nổi bật | IEL AREI ank | Báo Tiền Phong | IELTS Arena và VPBank ký kết hợp tác chiến lược trong khuôn khổ chương trình học bổng ACCESS Global A91 mùa 2 (giai đoạn 2026-2027) Học bổng ACCESS Global A91 mùa 2 là | IEL AREI ank | 4 KÝ | Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #B8535B, #D6263C, #661D28), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.6458,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.3333).",
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.5)."
+      ]
+    },
+    {
+      "id": "hihihihihihihihiiiiiii",
+      "thoi_gian": "2026-12-11 20:24:46",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (Báo Tiền Phong | Ngành: education | Điểm nhấn: Hai nhân vật đại diện cầm bìa tài liệu ký kết | Học bổng ACCESS Global A91 mùa 2 (giai đoạn 2026-2027) | Báo Tiền Phong | IELTS Arena và VPBank ký kết hợp tác chiến lược trong khuôn khổ chương trình học bổng ACCESS Global A91 mùa 2 (giai đoạn 2026-2027) Học bổng ACCESS Global A91 mùa 2 là... | LỄ KÝ KẾT HỢP TÁC CHIẾN LƯỢC | IELTS Arena | VPBank | Ảnh chụp sự kiện thực tế trong phòng họp/hội nghị với backdrop đỏ có logo đối tác), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 1.0,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Nghi sao chép ở ô 'headline' (trùng 3 từ liên tiếp).",
+        "Nghi sao chép ở ô 'description' (trùng 4 từ liên tiếp).",
+        "Nghi sao chép ở ô 'text_in_image[0]' (trùng 5 từ liên tiếp).",
+        "Nghi sao chép ở ô 'text_in_image[1]' (trùng 4 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "66666666",
+      "thoi_gian": "2026-12-11 20:28:42",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (Shopee | Ngành: shopping | Điểm nhấn: Ba nghệ sĩ đang biểu diễn trên sân khấu live | Sinh nhật Shopee với các chương trình Sao Live đỉnh chóp 11.12 | SAO LIVE ĐỈNH CHÓP 11.12 | MỪNG SINH NHẬT SHOPEE CÙNG LINEUP BÙNG NỔ SAO LIVE ĐỈNH CHÓP 🥳... | TRỰC TIẾP | 7,3K | chả có nhiều đó thôi đó. Dạ. Các | Nhấp để mở rộng | Ảnh chụp màn hình livestream sự kiện ca nhạc giải trí với sân khấu ánh sáng đỏ rực.), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.8854,
+      "trang_thai": "ĐẠT",
+      "cac_van_de_ghi_nhan": []
+    },
+    {
+      "id": "gggggg",
+      "thoi_gian": "2026-12-11 20:48:25",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (TH true mart | Ngành: chocolate | Điểm nhấn: Gói sản phẩm TH true CHEESE Mozzarella ở giữa ảnh | Tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella | NHẬN NGAY E-COUPON | SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút “Đăng ký” để nhận E-coupon tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella tại hệ | NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Tặng 1 Phomat tươi tự nhiên TH true CHEESE Mozzarella Khi mua hóa đơn từ 100.000 đồng có Bơ hoặc Phomat TH | TH true CHE | Poster quảng cáo sản phẩm tươi sáng, nền trắng xanh dương nhẹ, sản phẩm phomat đặt trên bục trưng bày trung tâm), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.9583,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Nghi sao chép ở ô 'primary_text' (trùng 16 từ liên tiếp).",
+        "Nghi sao chép ở ô 'headline' (trùng 4 từ liên tiếp).",
+        "Nghi sao chép ở ô 'text_in_image[0]' (trùng 3 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "rrrrrrrr",
+      "thoi_gian": "2026-12-11 20:55:36",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (TH true mart | Ngành: chocolate | Điểm nhấn: Gói sản phẩm TH true CHEESE Mozzarella và banner ưu đãi E-coupon | Tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella | NHẬN NGAY E-COUPON | SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút “Đăng ký” để nhận E-coupon tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella tại hệ | NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Tặng 1 Phomat tươi tự nhiên TH true CHEESE Mozzarella Khi mua hóa đơn từ 100.000 đồng có Bơ hoặc Phomat TH | TH true CHE | Poster quảng cáo sản phẩm với nền xanh dương và bục trưng bày màu trắng, sản phẩm phô mai quẻ đặt ở trung tâm), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.8125,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Cơ chế offer Lớp 4 chưa khớp hoàn toàn (0.5833).",
+        "Nghi sao chép ở ô 'primary_text' (trùng 17 từ liên tiếp).",
+        "Nghi sao chép ở ô 'headline' (trùng 3 từ liên tiếp).",
+        "Nghi sao chép ở ô 'text_in_image[1]' (trùng 4 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "rrrrrrrrrr",
+      "thoi_gian": "2026-12-11 20:57:55",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "kẹo dẻo",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.9583,
+      "trang_thai": "ĐẠT",
+      "cac_van_de_ghi_nhan": []
+    },
+    {
+      "id": "rrrrrrrrrrrr",
+      "thoi_gian": "2026-12-11 21:02:32",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "kẹo dẻo",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.7188,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.25).",
+        "Nghi sao chép ở ô 'text_in_image[2]' (trùng 4 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "rrrrrrrrrrrrrr",
+      "thoi_gian": "2026-12-11 21:03:12",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (đang phát trực tiếp. | Ngành: clothing | Điểm nhấn: Người dùng / sản phẩm nổi bật | VNSHPEE | MỪNG SINH NHẬT SHOPEE CÙNG LINEUP BÙNG NỔ SAO LIVE ĐỈNH CHÓP | Nhấp để mở rộng | 9 ca | TRUC TIẼP 7,3K | chả có nhiêu đó thôi đó. Da. Các | Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #D71A42, #672036, #D6B0C5), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.875,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.5)."
+      ]
+    },
+    {
+      "id": "rrrrrrrrrrrrrrrr",
+      "thoi_gian": "2026-12-11 21:04:17",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (Shopee | Ngành: shopping | Điểm nhấn: Ba nghệ sĩ đang biểu diễn cầm micro trên sân khấu | SAO LIVE ĐỈNH CHÓP 11.12 | MỪNG SINH NHẬT SHOPEE CÙNG LINEUP BÙNG NỔ SAO LIVE ĐỈNH CHÓP 🥳... | TRỰC TIẾP | 7,3K | chả có nhiều đó thôi đó. Dạ. Các | Nhấp để mở rộng | Ảnh chụp màn hình buổi biểu diễn trực tiếp trên sân khấu với ánh sáng rực rỡ), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.7083,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.0)."
+      ]
+    },
+    {
+      "id": "rrrrrrrrrrrrrrrrrr",
+      "thoi_gian": "2026-12-11 21:06:28",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (Luyện thi IELTS LangGo | Ngành: education | Điểm nhấn: Tiêu đề LỊCH KHAI GIẢNG THÁNG 12 và nhân vật ông già Noel cầm chứng chỉ IELTS | Cam kết đầu ra 7.0+, Test trình độ MIỄN PHÍ | Test trình độ MIỄN PHÍ >> ✍️ Cam kết 7.0+ IELTS | 🎄 KHAI GIẢNG IELTS THÁNG 12 – ĐÓN NOEL RỘN RÀNG, BÚT PHÁ 7.0+! Tháng cuối cùng của năm đã đến, mục tiêu IELTS vẫn còn dang dở? Muốn đạt 7.0+ nhưng vẫn loay hoay vì:... Xem thêm | LỊCH KHAI GIẢNG THÁNG 12 | Giáng sinh rộn ràng Sẵn sàng Rinh Band | ĐĂNG KÝ NGAY | CAM KẾT ĐẦU RA | LỘ TRÌNH BÁM SÁT MỤC TIÊU | GIẢNG VIÊN 8.0 IELTS+ | LỚP HỌC  | Poster đồ họa chủ đề Giáng sinh nền đỏ rực rỡ, kết hợp hình ảnh 3D hoạt hình (tuần lộc, ông già Noel) và bảng lịch khai giảng chi tiết), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.9375,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Nghi sao chép ở ô 'text_in_image[0]' (trùng 5 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "rrrrrrrrrrrrrrrrrrrrr",
+      "thoi_gian": "2026-12-11 21:07:37",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (Luyện thi IELTS LangGo | Ngành: education | Điểm nhấn: Người dùng / sản phẩm nổi bật | Sẵn sàng Rinh Band | Test trình độ MIỄN PHÍ > > Cam kết 7.0+ IELTS | KHAI GIẢNG IELTS THÁNG 12 ĐÓN NOEL RỘN RÀNG, BÚT PHÁ 7.0+! Tháng cuối cùng của năm đã đến, mục tiêu IELTS vẫn còn dang dở? Muốn đạt 7.0+ nhung vẫn loay hoay vì:. | Sẵn sàng Rinh Band | IELTS LangGo | Giáng sinhrôn ràng | CAM KÉT ĐÁU RA | ĐĂNG KÝ NGAY | TRINH [ BÁM | GIANG ViÊN 8,0 IELTS* | NHO | Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #DC2427, #EFE2E0, #BEA088), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.7562,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.4)."
+      ]
+    },
+    {
+      "id": "uuuuuu",
+      "thoi_gian": "2026-12-11 21:25:18",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (X | Ngành: shopping | Điểm nhấn: Lưới nhiều góc nhìn sản phẩm | 0 12' | Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading | Cập nhật LỊCH KHAI GIẢNG các Iớp IELTS BAO ĐỖ CHĂM SÓC 1:1 Học trực tiếp cùng thầy TÙNG ĐẶNG 9.0 VÀ THẦY CÔ TOP 1. | 0 12' | LỊCH KHAI GIẢNG LỊCH KHAI GIẢNG LỊCH KHAI GIẢNG | NHẬNSUÃTHọC THỬ MIÉN PHÍ CHÍNH SÁCHHỌC PHÍ THÁNG NÀY | KHOAHOCIELTS CHĂM SÓC 1-1 | THÁNG 3 THÁNG 3 THÁ | Bố cục chia đôi / so sánh / lưới nhiều mục với bảng màu chủ đạo #FBF7EA, #D0A872, #C07256), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.7188,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.25)."
+      ]
+    },
+    {
+      "id": "uuuuuuuuuu",
+      "thoi_gian": "2026-12-11 21:27:17",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "ca hát",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.875,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Cơ chế offer Lớp 4 chưa khớp hoàn toàn (0.5)."
+      ]
+    },
+    {
+      "id": "hhhhhh",
+      "thoi_gian": "2026-12-12 15:23:21",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (Chiến binh IELTS \" | Ngành: education | Điểm nhấn: Lưới nhiều góc nhìn sản phẩm | LỊCH KHAI GIẢNG | Tư vấn lộ trình chinh phục 7.0 IELTS | Deadline học IELTS tới nơi rồi, còn chờ gì mà chưa book lớp? Bạn đang cần 7.0+ IELTS để ra trường. săn học bổng hay du học? Hay đơn giản là muốn đi ngủ cũng mo thấy m | LỊCH KHAI GIẢNG | Basic (2.0+) 2 tháng | Pre IELTS (3.0+) 2 tháng | LỚP CẤP TỐC 7.0+ Cam kết đầu ra Foundation (5.0+) 2,5 tháng Học bổng tớ | Intensive (5.5+) 2 | Bố cục chia đôi / so sánh / lưới nhiều mục với bảng màu chủ đạo #FFFFFF, #DBDADA, #FDFFFD), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.6438,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.2).",
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.5)."
+      ]
+    },
+    {
+      "id": "hhhhhhhh",
+      "thoi_gian": "2026-12-12 15:24:38",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "bánh quy",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.5938,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.0).",
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.5)."
+      ]
+    },
+    {
+      "id": "hhhhhhhhhh",
+      "thoi_gian": "2026-12-12 15:26:52",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (Dũng English Speaking | Ngành: education | Điểm nhấn: Dòng chữ tiêu đề 'LỚP IELTS' màu vàng nổi bật ở góc trên bên phải | Chi phí tiết kiệm, có các lớp từ mất gốc đến 8.0+ | Dũng English Speaking | LỚP IELTS 100% MÌNH ĐỨNG LỚP IELTS 8.5 Overall (Speaking 9.0 – Writing 8.5)... | LỚP IELTS | NHANH (3 - 6 THÁNG) | CHI PHÍ TIẾT KIỆM | 100% MÌNH ĐỨNG LỚP IELTS 8.5 (Speaking 9.0 - Writing 8.5) | Lô trình nhanh và đảm bảo đạt target | Có các  | Poster đồ họa kết hợp ảnh chụp thực tế lớp học, tông màu tối phối vàng nổi bật), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.875,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.5)."
+      ]
+    },
+    {
+      "id": "hhhhhhhhhhhhh",
+      "thoi_gian": "2026-12-12 15:31:20",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (The IELTS Workshop | Ngành: education | Điểm nhấn: Tiêu đề học thử miễn phí và bảng học phí chi tiết | Nhận suất học thử miễn phí khóa học IELTS chăm sóc 1-1 và Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading | Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading | 🔥 Cập nhật LỊCH KHAI GIẢNG các lớp IELTS BAO ĐỖ - CHĂM SÓC 1:1 - Học trực tiếp cùng thầy TÙNG ĐẶNG 9.0 VÀ THẦY CÔ TOP 1... | NHẬN SUẤT HỌC THỬ MIỄN PHÍ KHÓA HỌC IELTS CHĂM SÓC 1-1 | CHÍNH SÁCH HỌC PHÍ THÁNG NÀY | LỊCH KHAI GIẢNG THÁNG 3 | Còn 25 lượt | ĐĂNG KÝ TƯ VẤN LỘ TRÌNH THEO MỤC | Poster đồ họa kết hợp ảnh chụp chân dung giảng viên, tông màu vàng kem ấm áp, bố cục chia lưới album 5 ảnh.), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.9375,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Nghi sao chép ở ô 'text_in_image[0]' (trùng 4 từ liên tiếp).",
+        "Nghi sao chép ở ô 'text_in_image[1]' (trùng 3 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "gggggggg",
+      "thoi_gian": "2026-12-12 15:42:46",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (X | Ngành: clothing | Điểm nhấn: Người dùng / sản phẩm nổi bật | JW Marriott Hotel Hanoi | Khi ánh đèn Giáng Sinh bừng sáng tại JW Café, một buổi tối đặc biệt mở ra với những hương vị tinh tế, những cuộc gặp gỡ và khoảnh khắc sum vầy đáng nhớ: | A Feast (Beyond Expectations | Christmas Eve Dinner Christmas Day Lunch Christmas Day Dinner | Roo | YDinonon | Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #674D2E, #89755B, #412B15), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.6875,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.25).",
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.5)."
+      ]
+    },
+    {
+      "id": "gggggggghh",
+      "thoi_gian": "2026-12-12 15:44:44",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (tiếng Đức cùng German Link | Ngành: shopping | Điểm nhấn: Lưới nhiều góc nhìn sản phẩm | ĐĂNG KÝ Đóng hònh xuyên suổt từ Việt Nam Hoc vui, có dộng luc nhờ môi trườn | Liên hệ tới German Link để được tư vấn Lộ trình học đúng | NHẬP CUỘC ĐƯỜNG ĐUA TIẾNG ĐỨC THÁNG 11, XÂY DỰNG NỀN TẢNG A1 VỮNG VÀNG CÙNG GERMAN LINK Trên hành trình chinh phục giấc mơ du học Đức, tiếng Đức chính là chìa | ĐĂNG KÝ Đóng hònh xuyên suổt từ Việt Nam Hoc vui, có dộng luc nhờ môi trườn | BỆ PHÓNG VỮNG CHẮC CHO SỰ NG | GERMAN | LINK | KHÓA HỌC LICH HOC GIỜ HOC | Tang to | Bố cục chia đôi / so sánh / lưới nhiều mục với bảng màu chủ đạo #FFFFFF, #E1DBDA, #F7F7F8), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.7188,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.25)."
+      ]
+    },
+    {
+      "id": "gggggggghhhh",
+      "thoi_gian": "2026-12-12 15:45:58",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (SAPP Academy Hoc viện đào tao hàng đầu Việt Nam | Ngành: shopping | Điểm nhấn: Lưới nhiều góc nhìn sản phẩm | THÔNG BÁO | CFA Online SAPP Academy Học viện đào tạo hàng đầu Việt Nam | #MIỄN_PHÍ: 20+ SLOTS LÀM BÀI TEST ĐẦU VÀO DÀNH CHO SINH VIÊN. | THÔNG BÁO | SAPP | ĐĂNG KÝ NGAY | MỎ BÀI TEST ĐẨU VÀO CFA | ĐÁNH GIÁ NĂNG LỰC XÁC ĐỊNH LỘ TRINH HỌC PHÙ HỢP | IA UPPER INTERMEDIATE; Tỉéng Anh ẩạt, nén tGng kỉế | Bố cục chia đôi / so sánh / lưới nhiều mục với bảng màu chủ đạo #FFFFFF, #184133, #C3CAC3), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.6979,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.3333).",
+        "Cơ chế offer Lớp 4 chưa khớp hoàn toàn (0.7083)."
+      ]
+    },
+    {
+      "id": "gggggggghhhhhh",
+      "thoi_gian": "2026-12-12 15:46:55",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (X | Ngành: shopping | Điểm nhấn: Khối tiêu đề & sản phẩm trung tâm | 7.5-8.5 | Nhanh tay nhận ngay bộ TIPS IELTS miễn phí | BỘ TIPS IELTS ĐỘC QUYỀN TỪ SUMMIT Từ chiến lược học thuật đến kết quả thực chiến 7.5 8.5. | 7.5-8.5 | BỘ TIPS IELTS | đến KẾT QUẢ THỰC CHIẾN | TừCHIẾN LƯỢC HỌC THUẬT | IE Sp IE IELTS | ĐỘC QUYÊN TỪ SUMMIT | W Reading | Bố cục chữ là chủ đạo với bảng màu chủ đạo #B7E1F5, #DDEEF6, #57698B), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.6562,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.25).",
+        "Cơ chế offer Lớp 4 chưa khớp hoàn toàn (0.625)."
+      ]
+    }
+  ]
+}

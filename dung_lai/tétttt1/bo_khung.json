@@ -1,0 +1,123 @@
+{
+  "id_goc": "tétttt1",
+  "lop1": {
+    "chu_de": "education",
+    "cam_xuc_nguoi_xem": [
+      "active",
+      "conscious",
+      "eager"
+    ],
+    "thu_phap_hinh_anh": [
+      "Human",
+      "Contrast"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Social Proof",
+      "Concreteness",
+      "Anchoring & Comparison"
+    ],
+    "theo_o": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Social Proof",
+          "Trustworthiness"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Social Proof",
+          "Anchoring & Comparison",
+          "Concreteness"
+        ]
+      }
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "ti_le_khung": "4:5 (dọc)",
+    "kieu_bo_cuc": "Ảnh chụp màn hình giao diện",
+    "phong_cach_do_hoa": "Ảnh chụp màn hình giao diện trang web khóa học kết hợp với lớp phủ khung chữ màu đỏ nổi bật phía trên.",
+    "bang_mau": [
+      "#DC2626",
+      "#FFFFFF",
+      "#1E3A8A"
+    ],
+    "diem_nhan_thi_giac": "Khung chữ màu đỏ chèn trên ảnh chụp màn hình",
+    "vi_tri": {
+      "logo": "Trên-Trái",
+      "product": "Giữa-Giữa",
+      "text_block": "Dưới-Giữa"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "thanh_phan": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "o_chu": {
+      "primary_text": {
+        "co_hien_thi": true,
+        "vai_tro": "Kể chuyện / giới thiệu",
+        "do_dai": "Trung bình (3-5 dòng)",
+        "so_tu_muc_tieu": 72,
+        "so_doan_muc_tieu": 1
+      },
+      "headline": {
+        "co_hien_thi": true,
+        "vai_tro": "Nêu offer",
+        "so_tu_muc_tieu": 7
+      },
+      "description": {
+        "co_hien_thi": true,
+        "vai_tro": "Mô tả tính năng",
+        "so_tu_muc_tieu": 22
+      },
+      "cta": {
+        "co_hien_thi": true,
+        "vai_tro": "Kêu gọi hành động",
+        "so_tu_muc_tieu": 3
+      },
+      "display_link": {
+        "co_hien_thi": true,
+        "vai_tro": "Tên miền"
+      },
+      "text_in_image": {
+        "co_hien_thi": true,
+        "so_tu_muc_tieu": 73,
+        "so_doan_muc_tieu": 11
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Giảm giá theo %",
+      "Giá đặc biệt / bảng giá"
+    ],
+    "loai_dieu_kien": [
+      "Thời gian"
+    ],
+    "kenh_nhan": [
+      "Nút CTA",
+      "Website"
+    ],
+    "du_3_phan": "Đủ"
+  }
+}

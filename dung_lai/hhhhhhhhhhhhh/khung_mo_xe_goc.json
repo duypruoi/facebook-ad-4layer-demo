@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0",
+  "id": "hhhhhhhhhhhhh",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "The IELTS Workshop",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)",
+    "kich_thuoc_anh": "777x800",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 29,
+        "so_ky_tu": 122,
+        "so_doan": 1,
+        "cac_doan": [
+          "🔥 Cập nhật LỊCH KHAI GIẢNG các lớp IELTS BAO ĐỖ - CHĂM SÓC 1:1 - Học trực tiếp cùng thầy TÙNG ĐẶNG 9.0 VÀ THẦY CÔ TOP 1..."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 11,
+        "so_ky_tu": 55,
+        "so_doan": 1,
+        "cac_doan": [
+          "Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Gửi tin nhắn"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "MESSENGER"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 45,
+        "so_ky_tu": 216,
+        "so_doan": 7,
+        "cac_doan": [
+          "NHẬN SUẤT HỌC THỬ MIỄN PHÍ KHÓA HỌC IELTS CHĂM SÓC 1-1",
+          "CHÍNH SÁCH HỌC PHÍ THÁNG NÀY",
+          "LỊCH KHAI GIẢNG THÁNG 3",
+          "Còn 25 lượt",
+          "ĐĂNG KÝ TƯ VẤN LỘ TRÌNH THEO MỤC TIÊU",
+          "XEM BẢNG HỌC PHÍ",
+          "THẦY ĐẶNG TRẦN TÙNG 9.0 IELTS"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "hhhhhhhhhhhhh.png",
+    "primary_text": "🔥 Cập nhật LỊCH KHAI GIẢNG các lớp IELTS BAO ĐỖ - CHĂM SÓC 1:1 - Học trực tiếp cùng thầy TÙNG ĐẶNG 9.0 VÀ THẦY CÔ TOP 1...",
+    "headline": "Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading",
+    "description": null,
+    "cta": "Gửi tin nhắn",
+    "display_link": "MESSENGER",
+    "text_in_image": "NHẬN SUẤT HỌC THỬ MIỄN PHÍ KHÓA HỌC IELTS CHĂM SÓC 1-1 | CHÍNH SÁCH HỌC PHÍ THÁNG NÀY | LỊCH KHAI GIẢNG THÁNG 3 | Còn 25 lượt | ĐĂNG KÝ TƯ VẤN LỘ TRÌNH THEO MỤC TIÊU | XEM BẢNG HỌC PHÍ | THẦY ĐẶNG TRẦN TÙNG 9.0 IELTS",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite | Cảnh báo kiểm tra: 1"
+  },
+  "layer1": {
+    "topic": "education",
+    "sentiments": [
+      "educated",
+      "confident"
+    ],
+    "strategies": [
+      "Process",
+      "Contrast"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Đăng ký tư vấn khóa học IELTS và nhận suất học thử miễn phí",
+      "reason": "Uy tín từ thầy Đặng Trần Tùng 9.0 IELTS cùng các chính sách học phí, lịch khai giảng chi tiết giúp học viên yên tâm lựa chọn."
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Authority",
+      "Concreteness",
+      "Guarantees"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Authority",
+          "Guarantees"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Authority",
+          "Concreteness",
+          "Guarantees"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Thầy TÙNG ĐẶNG 9.0, Bảng chính sách học phí chi tiết, Lịch khai giảng cụ thể theo cơ sở, Suất học thử miễn phí.",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Nhiều ảnh (Album)",
+    "grid_layout": "2_tren_3_duoi",
+    "so_anh_con": 5,
+    "aspect_ratio": "Khác",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        112,
+        777,
+        676
+      ],
+      "width": 777,
+      "height": 564,
+      "exact_ratio": 1.3777
+    },
+    "layout_type": "Chia đôi / so sánh / lưới nhiều mục",
+    "visual_style": "Poster đồ họa kết hợp ảnh chụp chân dung giảng viên, tông màu vàng kem ấm áp, bố cục chia lưới album 5 ảnh.",
+    "color_palette": [
+      "#FDE68A",
+      "#DC2626",
+      "#FFFFFF"
+    ],
+    "components": {
+      "logo": true,
+      "product": false,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Giữa",
+      "product": "Không có",
+      "text_block": "Toàn khung / trải đều"
+    },
+    "focal_element": "Tiêu đề học thử miễn phí và bảng học phí chi tiết",
+    "text_ratio": ">50%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Dùng thử / miễn phí",
+      "Giảm giá số tiền cố định",
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "promise_text": "Nhận suất học thử miễn phí khóa học IELTS chăm sóc 1-1 và Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading",
+    "price": null,
+    "conditions": [
+      "Số lượng",
+      "Thời gian"
+    ],
+    "conditions_text": "Còn 25 lượt cho suất học thử, áp dụng theo chính sách học phí tháng này.",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Nhắn tin"
+      ],
+      "cta_text": "Gửi tin nhắn",
+      "link": "MESSENGER"
+    },
+    "completeness": "Đủ",
+    "evidence": "NHẬN SUẤT HỌC THỬ MIỄN PHÍ KHÓA HỌC IELTS CHĂM SÓC 1-1, Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading, Còn 25 lượt.",
+    "notes": ""
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0",
+  "id": "tétttt1",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Trang Duong",
+    "language": "vi",
+    "library_id": "1055219423373010",
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)",
+    "kich_thuoc_anh": "366x636",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 72,
+        "so_ky_tu": 347,
+        "so_doan": 1,
+        "cac_doan": [
+          "❌❌ĐỪNG TỐN TIỀN ĐKI KHOÁ IELTS 6.5+ CỦA STUDY4 MẤY BẠN ƠI 👇 😂 Đúng phực mấy thánh chưa học mà phán z đó. Là 1 real user bỏ ra gần 2 củ để học full 4 kỹ năng ở đây và thi được 6.5 sau 6 tháng (base 5.0) >> Mình sẽ review chi tiết khoá cho mn tự cảm nhận và có cái nhìn rõ nhất nhé >>Link khoá: https://study4.com/lp/combo-4kn-ielts-intensive-v2/..."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 7,
+        "so_ky_tu": 34,
+        "so_doan": 1,
+        "cac_doan": [
+          "Tăng 2+ Band IELTS chỉ với 3k/ngày"
+        ]
+      },
+      "description": {
+        "co_chu": true,
+        "so_tu": 22,
+        "so_ky_tu": 89,
+        "so_doan": 1,
+        "cac_doan": [
+          "✅ Khóa học phù hợp với các bạn từ band 4.0 và đặt mục tiêu 7.0+ IELTS ✅ Sở hữu trọn bộ..."
+        ]
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 16,
+        "so_doan": 1,
+        "cac_doan": [
+          "Tìm hiểu thêm..."
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 10,
+        "so_doan": 1,
+        "cac_doan": [
+          "STUDY4.COM"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 73,
+        "so_ky_tu": 387,
+        "so_doan": 11,
+        "cac_doan": [
+          "Mình thấy khoá IELTS 6.5+ của Study4 rẻ, đông người học mà chưa biết hiệu quả và chất lượng sao 🤔??? Ai học rồi cho mình xin review thực tế về khoá này với",
+          "COMBO IELTS INTENSIVE",
+          "1.525.000đ",
+          "ĐĂNG KÝ HỌC NGAY",
+          "98,671 học viên đã đăng ký",
+          "68 chủ đề, 1.195 bài học",
+          "2,621 bài tập thực hành",
+          "Ưu đãi đặc biệt tháng 6/2025:",
+          "Giá gốc: 3.596.000đ",
+          "Tiết kiệm: 2.071.000đ (-57%)",
+          "STUDY4"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "tétttt1.png",
+    "primary_text": "❌❌ĐỪNG TỐN TIỀN ĐKI KHOÁ IELTS 6.5+ CỦA STUDY4 MẤY BẠN ƠI 👇 😂 Đúng phực mấy thánh chưa học mà phán z đó. Là 1 real user bỏ ra gần 2 củ để học full 4 kỹ năng ở đây và thi được 6.5 sau 6 tháng (base 5.0) >> Mình sẽ review chi tiết khoá cho mn tự cảm nhận và có cái nhìn rõ nhất nhé >>Link khoá: https://study4.com/lp/combo-4kn-ielts-intensive-v2/...",
+    "headline": "Tăng 2+ Band IELTS chỉ với 3k/ngày",
+    "description": "✅ Khóa học phù hợp với các bạn từ band 4.0 và đặt mục tiêu 7.0+ IELTS ✅ Sở hữu trọn bộ...",
+    "cta": "Tìm hiểu thêm...",
+    "display_link": "STUDY4.COM",
+    "text_in_image": "Mình thấy khoá IELTS 6.5+ của Study4 rẻ, đông người học mà chưa biết hiệu quả và chất lượng sao 🤔??? Ai học rồi cho mình xin review thực tế về khoá này với | COMBO IELTS INTENSIVE | 1.525.000đ | ĐĂNG KÝ HỌC NGAY | 98,671 học viên đã đăng ký | 68 chủ đề, 1.195 bài học | 2,621 bài tập thực hành | Ưu đãi đặc biệt tháng 6/2025: | Giá gốc: 3.596.000đ | Tiết kiệm: 2.071.000đ (-57%) | STUDY4",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite"
+  },
+  "layer1": {
+    "topic": "education",
+    "sentiments": [
+      "active",
+      "conscious",
+      "eager"
+    ],
+    "strategies": [
+      "Human",
+      "Contrast"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Đăng ký khóa học IELTS",
+      "reason": "Khóa học có mức giá ưu đãi lớn giảm 57% và có lượng lớn học viên đã tham gia học tập."
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Social Proof",
+      "Concreteness",
+      "Anchoring & Comparison"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Social Proof",
+          "Trustworthiness"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Social Proof",
+          "Anchoring & Comparison",
+          "Concreteness"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Bài viết dùng đánh giá từ thực tế ('Là 1 real user bỏ ra gần 2 củ... thi được 6.5'), ảnh chụp hiển thị rõ con số học viên ('98,671 học viên đã đăng ký') và mức giá gốc so với giá ưu đãi ('1.525.000đ', 'Giá gốc: 3.596.000đ', 'Tiết kiệm: 2.071.000đ (-57%)').",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "4:5 (dọc)",
+    "layout_type": "Ảnh chụp màn hình giao diện",
+    "visual_style": "Ảnh chụp màn hình giao diện trang web khóa học kết hợp với lớp phủ khung chữ màu đỏ nổi bật phía trên.",
+    "color_palette": [
+      "#DC2626",
+      "#FFFFFF",
+      "#1E3A8A"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Giữa-Giữa",
+      "text_block": "Dưới-Giữa"
+    },
+    "focal_element": "Khung chữ màu đỏ chèn trên ảnh chụp màn hình",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Trung bình (3-5 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Mô tả tính năng"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Giảm giá theo %",
+      "Giá đặc biệt / bảng giá"
+    ],
+    "promise_text": "Ưu đãi đặc biệt tháng 6/2025: Giảm giá còn 1.525.000đ (Giá gốc: 3.596.000đ, Tiết kiệm: 2.071.000đ, -57%)",
+    "price": "1.525.000đ",
+    "conditions": [
+      "Thời gian"
+    ],
+    "conditions_text": "Áp dụng trong tháng 6/2025",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Website"
+      ],
+      "cta_text": "Tìm hiểu thêm...",
+      "link": "https://study4.com/lp/combo-4kn-ielts-intensive-v2/..."
+    },
+    "completeness": "Đủ",
+    "evidence": "Hiển thị rõ mức giá ưu đãi 1.525.000đ, mức giảm 57% và điều kiện thời gian tháng 6/2025 cùng nút ĐĂNG KÝ HỌC NGAY.",
+    "notes": ""
+  }
+}

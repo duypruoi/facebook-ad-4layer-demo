@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<title>Dựng lại quảng cáo từ khung QC10</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4f6f8; color: #1c1e21; margin: 24px; }
+  h1 { font-size: 20px; margin-bottom: 4px; }
+  .sub { color: #606770; margin-bottom: 20px; }
+  .grid { display: grid; grid-template-columns: 580px 1fr; gap: 24px; align-items: start; }
+  .card { background: #fff; border: 1px solid #dcdfe6; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+  .card h2 { font-size: 15px; margin-top: 0; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #f0f0f0; vertical-align: top; }
+  th { width: 140px; color: #555; }
+  pre { background: #f7f8fa; padding: 10px; border-radius: 6px; white-space: pre-wrap; font-size: 12px; }
+  .ok { color: #137333; font-weight: bold; }
+  .err { color: #c5221f; font-weight: bold; }
+</style>
+</head>
+<body>
+  <h1>Kết quả Dựng lại quảng cáo từ bộ khung: QC10</h1>
+  <div class="sub">Sản phẩm mới: <b>Nha khoa Tâm An, tặng gói lấy cao răng và khám tổng quát 0 đồng cho khách hàng bình luận 0Đ, áp dụng cả tuần tại 2 cơ sở 120 Cầu Giấy và 45 Phố Huế, hotline 0988 112 233</b> · Chế độ: <b>rule</b></div>
+  <div class="grid">
+    <div class="card">
+      <h2>1. Mô phỏng giao diện &amp; bố cục (Wireframe SVG)</h2>
+      <svg xmlns="http://www.w3.org/2000/svg" width="560" height="696" viewBox="0 0 560 696" font-family="Arial, Helvetica, sans-serif">
+<rect width="560" height="696" fill="#f0f2f5"/><rect x="8" y="8" width="544" height="680" rx="8" fill="#fff" stroke="#ccd0d5"/>
+<circle cx="36" cy="38" r="16" fill="#dfe3e8"/><rect x="60" y="26" width="140" height="12" rx="4" fill="#dfe3e8"/><text x="60" y="52" font-size="11" fill="#65676b">Được tài trợ · Khung mẫu mới</text>
+<text x="20" y="74" font-size="13" fill="#1c1e21">Nha khoa Tâm An — chất lượng chuẩn mực. Xem chi tiết!</text>
+<rect x="30" y="100" width="500" height="500" fill="#e9ebee" stroke="#8d949e"/>
+<line x1="197" y1="100" x2="197" y2="600" stroke="#b0b3b8" stroke-dasharray="4 4"/>
+<line x1="30" y1="267" x2="530" y2="267" stroke="#b0b3b8" stroke-dasharray="4 4"/>
+<line x1="363" y1="100" x2="363" y2="600" stroke="#b0b3b8" stroke-dasharray="4 4"/>
+<line x1="30" y1="433" x2="530" y2="433" stroke="#b0b3b8" stroke-dasharray="4 4"/>
+<rect x="160" y="250" width="240" height="200" rx="6" fill="#ffe08a" fill-opacity="0.88" stroke="#444"/>
+<text x="280" y="265" font-size="11" font-weight="bold" text-anchor="middle" fill="#111">SẢN PHẨM / ĐIỂM NHẤN</text>
+<text x="30" y="616" font-size="10" fill="#65676b">Khung: Ảnh đơn · 1:1 (vuông) · Sản phẩm ở trung tâm · chữ trên ảnh: Không có chữ</text>
+<rect x="14" y="626" width="532" height="52" rx="6" fill="#f7f8fa" stroke="#e4e6eb"/>
+<text x="24" y="656" font-size="12" fill="#65676b">(Không dùng Headline / Description theo khung)</text>
+<rect x="408" y="635" width="128" height="34" rx="6" fill="#e4e6eb"/><text x="472" y="656" font-size="13" font-weight="bold" text-anchor="middle" fill="#050505">Xem chi tiết</text>
+<text x="20" y="686" font-size="10" fill="#8d949e">Khung dựng lại từ QC10 (chỉ giữ cấu trúc)</text>
+</svg>
+    </div>
+    <div>
+      <div class="card">
+        <h2>2. Nội dung 5 ô chữ &amp; chữ đè ảnh mới</h2>
+        <table><tr><th>primary_text</th><td>Nha khoa Tâm An — chất lượng chuẩn mực. Xem chi tiết!</td></tr><tr><th>headline</th><td>None</td></tr><tr><th>description</th><td>None</td></tr><tr><th>cta</th><td>Xem chi tiết</td></tr><tr><th>display_link</th><td>None</td></tr><tr><th>text_in_image</th><td>[]</td></tr></table>
+      </div>
+      <div class="card">
+        <h2>3. Kiểm định tự động 3 tầng</h2>
+        <p><b>Chống sao chép:</b> <span class="ok">ĐẠT (0% sao chép)</span></p>
+        <p><b>Tuân thủ cấu trúc khung:</b> <span class="ok">ĐẠT (Khớp 100% khung)</span></p>
+        <p><b>Kiểm tra vòng kín (mổ xẻ ngược đối chiếu khung gốc):</b></p>
+        <pre>{
+  &quot;phuong_phap&quot;: &quot;rule (offline)&quot;,
+  &quot;L2_tong_the_Jaccard&quot;: 0.0,
+  &quot;L4_co_offer_khop&quot;: true,
+  &quot;L4_loai_uu_dai_Jaccard&quot;: 1.0,
+  &quot;L4_dieu_kien_Jaccard&quot;: 1.0,
+  &quot;L4_kenh_nhan_Jaccard&quot;: 1.0,
+  &quot;vai_tro_o_chu_khop&quot;: {
+    &quot;primary_text&quot;: true,
+    &quot;headline&quot;: true,
+    &quot;description&quot;: true
+  },
+  &quot;luu_y&quot;: &quot;So sánh vòng kín trên các trường suy ra được từ nội dung chữ và nút CTA.&quot;
+}</pre>
+      </div>
+      <div class="card">
+        <h2>4. Prompt tạo ảnh mới (đưa vào công cụ sinh ảnh)</h2>
+        <pre>Ảnh quảng cáo Facebook, tỉ lệ 1:1 (vuông), kiểu bố cục: Sản phẩm ở trung tâm.
+Sản phẩm / thương hiệu mới: Nha khoa Tâm An, tặng gói lấy cao răng và khám tổng quát 0 đồng cho khách hàng bình luận 0Đ, áp dụng cả tuần tại 2 cơ sở 120 Cầu Giấy và 45 Phố Huế, hotline 0988 112 233
+Chủ thể chính: Sản phẩm Nha khoa Tâm An đặt nổi bật theo bố cục Sản phẩm ở trung tâm.
+Phong cách hình ảnh: Ảnh quảng cáo thương mại sắc nét, ánh sáng tự nhiên, hiện đại. Màu sắc: Tông màu hài hòa, tương phản rõ giữa chủ thể và nền.
+Cảm xúc chủ đạo cần truyền tải: creative, fashionable.
+Điểm nhấn / sản phẩm đặt tại vùng Giữa-Giữa trên lưới bố cục 3x3.
+Ảnh sạch, KHÔNG chèn chữ đè lên hình ảnh.
+Ghi chú bố cục bổ sung: Tỉ lệ 1:1 (vuông), sản phẩm ở Giữa-Giữa
+Yêu cầu bản quyền: Thiết kế mới hoàn toàn, không sao chép bố cục đồ họa hay nhận diện của quảng cáo khác.</pre>
+      </div>
+      <div class="card">
+        <h2>5. Bộ khung cấu trúc đã rút gọn (đã xóa sạch chữ gốc)</h2>
+        <pre>{
+  &quot;ngon_ngu_goc&quot;: &quot;en&quot;,
+  &quot;lop1&quot;: {
+    &quot;cam_xuc_nguoi_xem&quot;: [
+      &quot;creative&quot;,
+      &quot;fashionable&quot;
+    ],
+    &quot;thu_phap_hinh_anh&quot;: [
+      &quot;Literal&quot;
+    ]
+  },
+  &quot;lop2&quot;: {
+    &quot;chien_luoc_tong_the&quot;: [
+      &quot;Foot in the door&quot;,
+      &quot;Creative&quot;
+    ],
+    &quot;chien_luoc_theo_o&quot;: {
+      &quot;primary_text&quot;: [
+        &quot;Foot in the door&quot;
+      ],
+      &quot;headline&quot;: &quot;not_visible&quot;,
+      &quot;description&quot;: &quot;not_visible&quot;,
+      &quot;image&quot;: [
+        &quot;Creative&quot;
+      ]
+    }
+  },
+  &quot;lop3&quot;: {
+    &quot;dang&quot;: &quot;Ảnh đơn&quot;,
+    &quot;ti_le_khung&quot;: &quot;1:1 (vuông)&quot;,
+    &quot;kieu_bo_cuc&quot;: &quot;Sản phẩm ở trung tâm&quot;,
+    &quot;thanh_phan&quot;: {
+      &quot;logo&quot;: false,
+      &quot;product&quot;: true,
+      &quot;human&quot;: false,
+      &quot;overlay_text&quot;: false
+    },
+    &quot;vi_tri&quot;: {
+      &quot;logo&quot;: &quot;Không có&quot;,
+      &quot;product&quot;: &quot;Giữa-Giữa&quot;,
+      &quot;text_block&quot;: &quot;Không có&quot;
+    },
+    &quot;ti_le_chu_tren_anh&quot;: &quot;Không có chữ&quot;,
+    &quot;o_chu&quot;: {
+      &quot;primary_text&quot;: {
+        &quot;vai_tro&quot;: &quot;Kêu gọi hành động&quot;,
+        &quot;do_dai&quot;: &quot;Ngắn (&lt;3 dòng)&quot;
+      },
+      &quot;headline&quot;: {
+        &quot;vai_tro&quot;: &quot;Không thấy&quot;
+      },
+      &quot;description&quot;: {
+        &quot;vai_tro&quot;: &quot;Không thấy&quot;
+      }
+    }
+  },
+  &quot;lop4&quot;: {
+    &quot;co_offer&quot;: false,
+    &quot;loai_uu_dai&quot;: [
+      &quot;Không có offer&quot;
+    ],
+    &quot;loai_dieu_kien&quot;: [
+      &quot;Không áp dụng (không có offer)&quot;
+    ],
+    &quot;kenh_nhan&quot;: [
+      &quot;Nút CTA&quot;
+    ],
+    &quot;du_3_phan&quot;: &quot;Không áp dụng (không có offer)&quot;
+  }
+}</pre>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

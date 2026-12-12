@@ -1,0 +1,123 @@
+{
+  "id_goc": "hihihihihihihihiiiiiii",
+  "lop1": {
+    "chu_de": "education",
+    "cam_xuc_nguoi_xem": [
+      "proud",
+      "confident",
+      "educated"
+    ],
+    "thu_phap_hinh_anh": [
+      "Human",
+      "Literal"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Authority",
+      "Trustworthiness",
+      "Social Proof"
+    ],
+    "theo_o": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Authority",
+          "Trustworthiness"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Authority"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Authority"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Authority",
+          "Trustworthiness"
+        ]
+      }
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "kieu_luoi_anh": "1_khung",
+    "so_anh_con": 1,
+    "ti_le_khung": "4:5 (dọc)",
+    "kieu_bo_cuc": "Người cầm hoặc dùng sản phẩm",
+    "phong_cach_do_hoa": "Ảnh chụp sự kiện thực tế trong phòng họp/hội nghị với backdrop đỏ có logo đối tác",
+    "bang_mau": [
+      "#DC2626",
+      "#FFFFFF",
+      "#1E293B"
+    ],
+    "diem_nhan_thi_giac": "Hai nhân vật đại diện cầm bìa tài liệu ký kết",
+    "vi_tri": {
+      "logo": "Trên-Giữa",
+      "product": "Không có",
+      "text_block": "Trên-Giữa"
+    },
+    "ti_le_chu_tren_anh": "<20%",
+    "thanh_phan": {
+      "logo": true,
+      "product": false,
+      "human": true,
+      "overlay_text": true
+    },
+    "o_chu": {
+      "primary_text": {
+        "co_hien_thi": true,
+        "vai_tro": "Kể chuyện / giới thiệu",
+        "do_dai": "Ngắn (<3 dòng)",
+        "so_tu_muc_tieu": 33,
+        "so_doan_muc_tieu": 1
+      },
+      "headline": {
+        "co_hien_thi": true,
+        "vai_tro": "Nêu offer",
+        "so_tu_muc_tieu": 3
+      },
+      "description": {
+        "co_hien_thi": true,
+        "vai_tro": "Kể chuyện / giới thiệu",
+        "so_tu_muc_tieu": 1
+      },
+      "cta": {
+        "co_hien_thi": true,
+        "vai_tro": "Kêu gọi hành động",
+        "so_tu_muc_tieu": 3
+      },
+      "display_link": {
+        "co_hien_thi": true,
+        "vai_tro": "Tên miền"
+      },
+      "text_in_image": {
+        "co_hien_thi": true,
+        "so_tu_muc_tieu": 10,
+        "so_doan_muc_tieu": 3
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Học bổng / ưu đãi tổ chức"
+    ],
+    "loai_dieu_kien": [
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "kenh_nhan": [
+      "Nút CTA",
+      "Website"
+    ],
+    "du_3_phan": "Thiếu 1 phần"
+  }
+}

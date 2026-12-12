@@ -1,0 +1,137 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "QC_hihi",
+    "status": "draft",
+    "split": "unassigned",
+    "meta": {
+      "advertiser": "LG Global",
+      "language": "vi",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "anh_test\\QC_hihi.png",
+      "notes": "Tự nhận diện từ ảnh: primary_text, headline, cta, display_link, text_in_image",
+      "primary_text": "NÂNG CẤP KHÔNG GIAN - RINH NGÀN ƯU ĐÃI\n👍 Khám phá ngay tại LG Brand Shop: https://shopee.vn/lgbrandshop\n\n🎁 Deal giảm đến 45% + Voucher Shopee giảm đến 4.000.000đ\n🔥 Hàng ngàn ưu đãi hấp dẫn đang chờ bạn tại LG Brand Shop\n🚚 Freeship 0Đ + hỗ trợ lắp đặt tận nhà\n🛡️ Bảo hành chính hãng từ LG\n\nĐừng bỏ lỡ cơ hội sở hữu những thiết bị điện máy gia dụng với mức giá tốt nhất!\n\n(*) Lưu ý: Chương trình có thể thay đổi/kết thúc sớm tùy theo số lượng quà tặng.\n\n#LG #LGVietnam #LifesGood #ShopeeMall #LGBrandShop",
+      "headline": "Tủ lạnh ngăn đá trên 217L đen bóng T21BG",
+      "description": null,
+      "cta": "Mua ngay",
+      "display_link": "SHOPEE.VN",
+      "text_in_image": "11.11\nLG BRAND SHOP\nOperated by LG Vietnam\nTỦ LẠNH LG\nTủ lạnh ngăn đá trên 217L đen bóng T21BG\nMÀU ĐEN BÓNG\nDUY NHẤT 10 - 13/12\nĐỔI TRẢ 11 LỖI NHÀ SẢN XUẤT\n15 NGÀY\nBẢO HÀNH CHÍNH HÃNG\n100%\nMiễn Phí\nvận chuyển + công lắp đặt\nShopee\nVOUCHER GIẢM 11 TRIỆU ĐỒNG\n26.10 - 13.11\nđ7,790,000"
+    },
+    "layer1": {
+      "topic": "home_appliance",
+      "sentiments": [
+        "cheerful",
+        "eager"
+      ],
+      "strategies": [
+        "Literal"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "Mua tủ lạnh LG",
+        "reason": "Có nhiều ưu đãi giảm giá lớn và quà tặng hấp dẫn"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Concreteness",
+        "Overcoming Resistance",
+        "Guarantees"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Concreteness",
+            "Overcoming Resistance",
+            "Guarantees"
+          ]
+        },
+        "headline": {
+          "status": "labeled",
+          "strategies": [
+            "Concreteness"
+          ]
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Concreteness",
+            "Overcoming Resistance",
+            "Guarantees"
+          ]
+        }
+      },
+      "hard_pairs": null,
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": null,
+      "notes": null
+    },
+    "layer3": {
+      "format": "Ảnh đơn",
+      "aspect_ratio": "1:1 (vuông)",
+      "layout_type": "Ảnh nền toàn khung, chữ phủ lên",
+      "components": {
+        "logo": true,
+        "product": true,
+        "human": false,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Trên-Trái",
+        "product": "Giữa-Trái",
+        "text_block": "Toàn khung / trải đều"
+      },
+      "focal_element": "Tủ lạnh LG màu đen bóng và giá 7.790.000đ",
+      "text_ratio": "20-50%",
+      "text_fields": {
+        "primary": {
+          "role": "Nêu offer",
+          "length": "Dài (>5 dòng)",
+          "truncated": "Không"
+        },
+        "headline": {
+          "role": "Mô tả tính năng"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": null
+    },
+    "layer4": {
+      "has_offer": true,
+      "promise_types": [
+        "Giảm giá theo %",
+        "Miễn phí vận chuyển",
+        "Bảo hành / hoàn trả"
+      ],
+      "promise_text": "Deal giảm đến 45% + Voucher Shopee giảm đến 4.000.000đ, Freeship 0Đ + hỗ trợ lắp đặt tận nhà, Đổi trả 15 ngày, Bảo hành chính hãng 100%",
+      "price": "đ7,790,000",
+      "conditions": [
+        "Thời gian",
+        "Số lượng"
+      ],
+      "conditions_text": "Duy nhất 10 - 13/12, chương trình có thể thay đổi/kết thúc sớm tùy theo số lượng quà tặng",
+      "how_to_get": {
+        "channels": [
+          "Nút CTA",
+          "Website"
+        ],
+        "cta_text": "Mua ngay",
+        "link": "https://shopee.vn/lgbrandshop"
+      },
+      "completeness": "Đủ",
+      "evidence": null,
+      "notes": null
+    }
+  }
+]

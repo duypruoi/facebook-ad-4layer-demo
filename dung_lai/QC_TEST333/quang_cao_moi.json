@@ -1,0 +1,76 @@
+{
+  "id": "QC_TEST333_MOI",
+  "nguon": "QC_TEST333",
+  "phuong_an": 1,
+  "san_pham": "Trà sữa Mộc, mua 1 tặng 1 vào thứ 3 và thứ 4 hàng tuần khi mua size L, hotline 1900 8899, website trasuamoc.vn",
+  "creative": {
+    "primary_text": "Thứ Ba và Thứ Tư tuần này, rủ ngay cạ cứng ghé Trà sữa Mộc để tận hưởng ưu đãi Mua 1 Tặng 1 size L cực đã nhé!",
+    "headline": null,
+    "description": null,
+    "cta": "Đặt ngay",
+    "display_link": "trasuamoc.vn",
+    "text_in_image": [
+      "MUA 1 TẶNG 1",
+      "Áp dụng Thứ 3 & Thứ 4 (Size L)"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Hai ly trà sữa size L đầy ắp topping trân châu và lớp kem cheese béo ngậy.",
+    "phong_cach": "Tươi sáng, năng động, hấp dẫn trực giác.",
+    "mau_sac": "Tông màu trà sữa ấm áp, kết hợp sắc xanh thương hiệu nổi bật.",
+    "ghi_chu_bo_cuc": "Logo Trà sữa Mộc đặt ở Trên-Giữa, khối chữ ưu đãi ở Trên-Giữa, hình ảnh sản phẩm ly trà sữa nằm ở Dưới-Giữa."
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Mua 1 tặng 1",
+    "dieu_kien": "Áp dụng khi mua size L vào thứ 3 và thứ 4 hàng tuần",
+    "cach_nhan": "Đặt hàng qua nút CTA hoặc website trasuamoc.vn, hotline 1900 8899",
+    "gia_dinh": false
+  },
+  "bang_chung": {
+    "Reciprocity": "Mua 1 Tặng 1",
+    "Eager": "cực đã nhé"
+  },
+  "kiem_dinh": {
+    "quang_cao_goc": "QC_TEST333",
+    "phuong_an": 1,
+    "che_do": "api",
+    "chong_sao_chep": {
+      "primary_text": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[0]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[1]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      },
+      "display_link": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      }
+    },
+    "loi_cau_truc": [],
+    "vong_kin": {
+      "phuong_phap": "AI",
+      "L2_tong_the_Jaccard": 0.25,
+      "L4_co_offer_khop": true,
+      "L4_loai_uu_dai_Jaccard": 0.5,
+      "L4_dieu_kien_Jaccard": 0.0,
+      "L4_kenh_nhan_Jaccard": 0.5,
+      "vai_tro_o_chu_khop": {
+        "primary_text": false,
+        "headline": true,
+        "description": true
+      },
+      "luu_y": "So sánh vòng kín trên các trường suy ra được từ nội dung chữ và nút CTA."
+    },
+    "diem_chat_luong": 112.5
+  }
+}

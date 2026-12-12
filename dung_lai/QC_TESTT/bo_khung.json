@@ -1,0 +1,75 @@
+{
+  "ngon_ngu_goc": "vi",
+  "lop1": {
+    "cam_xuc_nguoi_xem": [
+      "cheerful",
+      "loving"
+    ],
+    "thu_phap_hinh_anh": [
+      "Human",
+      "Culture"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Cheerful",
+      "Social Identity"
+    ],
+    "chien_luoc_theo_o": {
+      "primary_text": [
+        "Cheerful"
+      ],
+      "headline": [
+        "Concreteness"
+      ],
+      "description": "not_visible",
+      "image": [
+        "Cheerful",
+        "Social Identity"
+      ]
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "ti_le_khung": "1:1 (vuông)",
+    "kieu_bo_cuc": "Người cầm hoặc dùng sản phẩm",
+    "thanh_phan": {
+      "logo": true,
+      "product": false,
+      "human": true,
+      "overlay_text": false
+    },
+    "vi_tri": {
+      "logo": "Trên-Trái",
+      "product": "Không có",
+      "text_block": "Không có"
+    },
+    "ti_le_chu_tren_anh": "Không có chữ",
+    "o_chu": {
+      "primary_text": {
+        "vai_tro": "Kể chuyện / giới thiệu",
+        "do_dai": "Ngắn (<3 dòng)"
+      },
+      "headline": {
+        "vai_tro": "Nêu offer"
+      },
+      "description": {
+        "vai_tro": "Khác"
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": false,
+    "loai_uu_dai": [
+      "Không có offer"
+    ],
+    "loai_dieu_kien": [
+      "Không áp dụng (không có offer)"
+    ],
+    "kenh_nhan": [
+      "Nút CTA",
+      "Website"
+    ],
+    "du_3_phan": "Không áp dụng (không có offer)"
+  }
+}

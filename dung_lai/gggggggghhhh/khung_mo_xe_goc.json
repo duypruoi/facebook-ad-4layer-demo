@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0",
+  "id": "gggggggghhhh",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "SAPP Academy Hoc viện đào tao hàng đầu Việt Nam",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "692x793",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 12,
+        "so_ky_tu": 61,
+        "so_doan": 1,
+        "cac_doan": [
+          "#MIỄN_PHÍ: 20+ SLOTS LÀM BÀI TEST ĐẦU VÀO DÀNH CHO SINH VIÊN."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 12,
+        "so_ky_tu": 58,
+        "so_doan": 1,
+        "cac_doan": [
+          "CFA Online SAPP Academy Học viện đào tạo hàng đầu Việt Nam"
+        ]
+      },
+      "description": {
+        "co_chu": true,
+        "so_tu": 5,
+        "so_ky_tu": 20,
+        "so_doan": 1,
+        "cac_doan": [
+          "Tư vấn viên giáo dục"
+        ]
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Xem Chi Tiết"
+        ]
+      },
+      "display_link": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 142,
+        "so_ky_tu": 698,
+        "so_doan": 16,
+        "cac_doan": [
+          "THÔNG BÁO",
+          "SAPP",
+          "ĐĂNG KÝ NGAY",
+          "MỎ BÀI TEST ĐẨU VÀO CFA",
+          "ĐÁNH GIÁ NĂNG LỰC XÁC ĐỊNH LỘ TRINH HỌC PHÙ HỢP",
+          "IA UPPER INTERMEDIATE; Tỉéng Anh ẩạt, nén tGng kỉến thửc ẩọt",
+          "JIA INTERMEDIATE: Tiếng Anh cán cải thien, nén tảng kỉén thửc đạt",
+          "IB ELEMENTARY: Tiếng Anh dạt, nén táng klến thúc cán cảl thlện",
+          "118 BEGINNER: Tiéng Anh cán cải thiện, nén tảng kién thửc cán cải thiện",
+          "Nhn diện điểm mạnh € khoảng trõng kién thức cán bổ sung",
+          "Bỉết minh cán chuân bị gỉ trưởc CFA Level 1",
+          "Có co sỏ dé lua chon lo trinh hoc phù hợp với nắng luc hlẹn tạỉ",
+          "1. ĐỖI TƯỢNG: Sinh viên chuẩn bị học CFA",
+          "2. HỈNH THÚC: ONLINE MIỄN PHÍ",
+          "4. KẾT QUẢ NHẬN ĐƯỢC:",
+          "Xác dịnh trỉnh dộ hlện taỉ theo 4 cẩp dộ nắng luc"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "gggggggghhhh.png",
+    "primary_text": "#MIỄN_PHÍ: 20+ SLOTS LÀM BÀI TEST ĐẦU VÀO DÀNH CHO SINH VIÊN.",
+    "headline": "CFA Online SAPP Academy Học viện đào tạo hàng đầu Việt Nam",
+    "description": "Tư vấn viên giáo dục",
+    "cta": "Xem Chi Tiết",
+    "display_link": null,
+    "text_in_image": "THÔNG BÁO | SAPP | ĐĂNG KÝ NGAY | MỎ BÀI TEST ĐẨU VÀO CFA | ĐÁNH GIÁ NĂNG LỰC XÁC ĐỊNH LỘ TRINH HỌC PHÙ HỢP | IA UPPER INTERMEDIATE; Tỉéng Anh ẩạt, nén tGng kỉến thửc ẩọt | JIA INTERMEDIATE: Tiếng Anh cán cải thien, nén tảng kỉén thửc đạt | IB ELEMENTARY: Tiếng Anh dạt, nén táng klến thúc cán cảl thlện | 118 BEGINNER: Tiéng Anh cán cải thiện, nén tảng kién thửc cán cải thiện | Nhn diện điểm mạnh € khoảng trõng kién thức cán bổ sung | Bỉết minh cán chuân bị gỉ trưởc CFA Level 1 | Có co sỏ dé lua chon lo trinh hoc phù hợp với nắng luc hlẹn tạỉ | 1. ĐỖI TƯỢNG: Sinh viên chuẩn bị học CFA | 2. HỈNH THÚC: ONLINE MIỄN PHÍ | 4. KẾT QUẢ NHẬN ĐƯỢC: | Xác dịnh trỉnh dộ hlện taỉ theo 4 cẩp dộ nắng luc",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en) | Cảnh báo schema: 1"
+  },
+  "layer1": {
+    "topic": "shopping",
+    "sentiments": [
+      "loving",
+      "cheerful"
+    ],
+    "strategies": [
+      "Contrast",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Xem Chi Tiết",
+      "reason": "THÔNG BÁO"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Reciprocity",
+      "Authority"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "THÔNG BÁO | SAPP | ĐĂNG KÝ NGAY | MỎ BÀI TEST ĐẨU VÀO CFA | ĐÁNH GIÁ NĂNG LỰC XÁC ĐỊNH LỘ TRINH HỌC PHÙ HỢP | IA UPPER INTERMEDIATE; Tỉéng Anh ẩạt, nén tGng kỉế",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Nhiều ảnh (Album)",
+    "grid_layout": "luoi_19x3",
+    "so_anh_con": 57,
+    "aspect_ratio": "1:1 (vuông)",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        84,
+        692,
+        679
+      ],
+      "width": 692,
+      "height": 595,
+      "exact_ratio": 1.163
+    },
+    "layout_type": "Chia đôi / so sánh / lưới nhiều mục",
+    "visual_style": "Bố cục chia đôi / so sánh / lưới nhiều mục với bảng màu chủ đạo #FFFFFF, #184133, #C3CAC3",
+    "color_palette": [
+      "#FFFFFF",
+      "#184133",
+      "#C3CAC3"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Dưới-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Lưới nhiều góc nhìn sản phẩm",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Mô tả tính năng"
+      }
+    },
+    "notes": "Tỷ lệ khung 1:1, trọng tâm Dưới-Giữa"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Mua 1 tặng 1 / tặng kèm",
+      "Dùng thử / miễn phí"
+    ],
+    "promise_text": "THÔNG BÁO",
+    "price": null,
+    "conditions": [
+      "Thời gian",
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "conditions_text": "Áp dụng theo điều kiện nêu trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA"
+      ],
+      "cta_text": "Xem Chi Tiết",
+      "link": null
+    },
+    "completeness": "Đủ",
+    "evidence": "CFA Online SAPP Academy Học viện đào tạo hàng đầu Việt Nam",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

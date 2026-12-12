@@ -1,0 +1,74 @@
+{
+  "ngon_ngu_goc": "en",
+  "lop1": {
+    "cam_xuc_nguoi_xem": [
+      "inspired",
+      "educated"
+    ],
+    "thu_phap_hinh_anh": [
+      "Literal",
+      "Human"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Authority",
+      "Trustworthiness",
+      "Cheerful"
+    ],
+    "chien_luoc_theo_o": {
+      "primary_text": "none",
+      "headline": "none",
+      "description": [
+        "Authority",
+        "Trustworthiness"
+      ],
+      "image": [
+        "Authority",
+        "Cheerful"
+      ]
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "ti_le_khung": "1:1 (vuông)",
+    "kieu_bo_cuc": "Chữ là chủ đạo",
+    "thanh_phan": {
+      "logo": true,
+      "product": false,
+      "human": true,
+      "overlay_text": true
+    },
+    "vi_tri": {
+      "logo": "Trên-Trái",
+      "product": "Không có",
+      "text_block": "Trên-Trái"
+    },
+    "ti_le_chu_tren_anh": ">50%",
+    "o_chu": {
+      "primary_text": {
+        "vai_tro": "Kêu gọi hành động",
+        "do_dai": "Ngắn (<3 dòng)"
+      },
+      "headline": {
+        "vai_tro": "Kêu gọi hành động"
+      },
+      "description": {
+        "vai_tro": "Kể chuyện / giới thiệu"
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": false,
+    "loai_uu_dai": [
+      "Không có offer"
+    ],
+    "loai_dieu_kien": [
+      "Không áp dụng (không có offer)"
+    ],
+    "kenh_nhan": [
+      "Website"
+    ],
+    "du_3_phan": "Không áp dụng (không có offer)"
+  }
+}

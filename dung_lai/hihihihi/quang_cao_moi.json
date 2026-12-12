@@ -1,0 +1,91 @@
+{
+  "id": "hihihihi_MOI",
+  "nguon": "hihihihi",
+  "phuong_an": 1,
+  "san_pham": "Trà Sữa Mixue",
+  "creative": {
+    "primary_text": "Chung tay tài trợ 500 suất trà sữa Mixue cho quỹ học bổng sinh viên vượt khó trong học kỳ này.",
+    "headline": "Đồng hành quỹ học bổng Mixue",
+    "description": "Góp phần hỗ trợ cộng đồng cùng chuỗi chương trình ý nghĩa.",
+    "cta": "Tìm hiểu thêm",
+    "display_link": "mixue.com.vn",
+    "text_in_image": [
+      "Học bổng Mixue cộng đồng",
+      "Chung tay vì thế hệ trẻ",
+      "Đăng ký ngay hôm nay"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Các biểu tượng học tập và ly trà sữa Mixue kết hợp hài hòa",
+    "phong_cach": "Hiện đại, ý nghĩa, mang tính cộng đồng",
+    "mau_sac": "Đỏ và trắng đặc trưng",
+    "ghi_chu_bo_cuc": "Bố cục chữ là chủ đạo, phủ đều trên nền hình ảnh minh họa tác động xã hội"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Tài trợ 500 suất trà sữa vào quỹ học bổng tổ chức",
+    "dieu_kien": "Chỉ áp dụng trong tháng này và số lượng có hạn",
+    "cach_nhan": "Nhấn nút Tìm hiểu thêm hoặc truy cập Website",
+    "gia_dinh": false
+  },
+  "bang_chung": {
+    "Social Impact": "Chung tay tài trợ 500 suất trà sữa Mixue cho quỹ học bổng sinh viên vượt khó trong học kỳ này."
+  },
+  "kiem_dinh": {
+    "quang_cao_goc": "hihihihi",
+    "phuong_an": 1,
+    "che_do": "api",
+    "chong_sao_chep": {
+      "primary_text": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "headline": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "description": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[0]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[1]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[2]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "display_link": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      }
+    },
+    "loi_cau_truc": [],
+    "vong_kin": {
+      "phuong_phap": "AI",
+      "L2_tong_the_Jaccard": 0.33,
+      "L4_co_offer_khop": true,
+      "L4_loai_uu_dai_Jaccard": 1.0,
+      "L4_dieu_kien_Jaccard": 0.0,
+      "L4_kenh_nhan_Jaccard": 1.0,
+      "vai_tro_o_chu_khop": {
+        "primary_text": false,
+        "headline": false,
+        "description": false
+      },
+      "luu_y": "So sánh vòng kín trên các trường suy ra được từ nội dung chữ và nút CTA."
+    },
+    "diem_chat_luong": 123.3
+  }
+}

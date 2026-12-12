@@ -1,0 +1,34 @@
+{
+  "id": "tétttt1_moi",
+  "nguon_goc": "tétttt1",
+  "meta": {
+    "advertiser": "Trang Duong"
+  },
+  "creative": {
+    "primary_text": "Nhiều bạn cứ hoài nghi không biết ôn luyện tiếng Anh trên nền tảng này có thực sự đạt kết quả tốt không hay chỉ quảng cáo suông. Thú thật mình từng xuất phát điểm khá thấp nhưng sau bốn tháng kiên trì tự học toàn diện các kỹ năng tại đây đã chạm mốc điểm số mơ ước. Hôm nay mình chia sẻ lại trải nghiệm thực tế để những ai đang phân vân có thêm góc nhìn khách quan trước khi quyết định đầu tư.",
+    "headline": "Ưu đãi sốc tháng 6/2025 chỉ 1.525.000đ",
+    "description": "Tiết kiệm ngay 2.071.000đ so với giá gốc 3.596.000đ, tương đương giảm 57% toàn bộ khóa học.",
+    "cta": "Đăng ký ngay",
+    "display_link": "study4.com/ielts",
+    "text_in_image": [
+      "BỨT PHÁ 2+ BAND IELTS",
+      "CHỈ 3K MỖI NGÀY"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Ảnh chụp màn hình giao diện trang web khóa học trực tuyến với các danh mục bài học rõ ràng.",
+    "boi_canh": "Lớp phủ khung chữ màu đỏ rực rỡ nổi bật ở nửa trên ảnh chụp màn hình, kết hợp phối màu chủ đạo trắng và xanh dương đậm theo đúng chuẩn nhận diện thương hiệu.",
+    "bang_mau": "#DC2626, #FFFFFF, #1E3A8A"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Giảm giá đặc biệt khóa học IELTS xuống còn 1.525.000đ (Giá gốc 3.596.000đ, tiết kiệm 2.071.000đ, -57%)",
+    "dieu_kien": "Áp dụng duy nhất trong tháng 6/2025",
+    "cach_nhan": "Nhấn nút CTA hoặc truy cập trực tiếp website"
+  },
+  "bang_chung": {
+    "Social Proof": "Thú thật mình từng xuất phát điểm khá thấp nhưng sau bốn tháng kiên trì tự học toàn diện các kỹ năng tại đây đã chạm mốc điểm số mơ ước.",
+    "Concreteness": "tiết kiệm ngay 2.071.000đ so với giá gốc 3.596.000đ",
+    "Anchoring & Comparison": "Giảm giá sâu 57% chỉ còn 1.525.000đ"
+  },
+  "prompt_anh": "Vertical 4:5 screenshot of an online learning platform interface with a bold vibrant red rectangular text overlay box on the top section. The interface features clean typography and educational layout elements. Color palette strictly uses #DC2626 for the overlay box, #FFFFFF for text, and #1E3A8A for UI accents. High contrast, professional digital graphic style, sharp details."
+}

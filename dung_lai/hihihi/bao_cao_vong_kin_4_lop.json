@@ -1,0 +1,73 @@
+{
+  "thoi_gian_kiem_tra": "2026-12-05 15:42:22",
+  "diem_nhat_quan_tong_the": 0.6375,
+  "ket_luan": "Giữ cấu trúc ở mức khá",
+  "lop1": {
+    "goc_cam_xuc": [
+      "educated",
+      "confident"
+    ],
+    "moi_cam_xuc": [
+      "eager",
+      "confident",
+      "curious"
+    ],
+    "goc_thu_phap": [
+      "Literal"
+    ],
+    "moi_thu_phap": [
+      "Literal",
+      "Minimalist"
+    ],
+    "jaccard": 0.375
+  },
+  "lop2": {
+    "goc": [
+      "Authority",
+      "Social Impact",
+      "Scarcity"
+    ],
+    "moi": [
+      "Authority",
+      "Scarcity",
+      "Concreteness"
+    ],
+    "jaccard": 0.5
+  },
+  "lop3": {
+    "ti_le_khung_khop": true,
+    "kieu_bo_cuc_khop": true,
+    "vi_tri_khop": {
+      "logo": true,
+      "product": true,
+      "text_block": false
+    },
+    "o_chu_khop": {
+      "primary_text": true,
+      "headline": true,
+      "description": false,
+      "cta": true,
+      "text_in_image": true
+    },
+    "ti_le_dat": 0.8
+  },
+  "lop4": {
+    "goc_uu_dai": [
+      "Học bổng / ưu đãi tổ chức"
+    ],
+    "moi_uu_dai": [
+      "Giảm giá theo %",
+      "Học bổng / ưu đãi tổ chức"
+    ],
+    "goc_dieu_kien": [
+      "Số lượng",
+      "Thời gian"
+    ],
+    "moi_dieu_kien": [
+      "Số lượng",
+      "Thời gian"
+    ],
+    "diem_trung_binh_lop4": 0.875
+  },
+  "nguon_doi_chieu": "Gemini Multimodal (Ảnh mới + 5 ô chữ mới)"
+}

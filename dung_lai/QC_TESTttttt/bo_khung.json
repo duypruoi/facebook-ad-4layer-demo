@@ -1,0 +1,72 @@
+{
+  "ngon_ngu_goc": "vi",
+  "lop1": {
+    "cam_xuc_nguoi_xem": [
+      "amazed",
+      "emotional"
+    ],
+    "thu_phap_hinh_anh": [
+      "Literal",
+      "Human"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Reciprocity",
+      "Scarcity"
+    ],
+    "chien_luoc_theo_o": {
+      "primary_text": [
+        "Reciprocity",
+        "Scarcity"
+      ],
+      "headline": "duplicate",
+      "description": "not_visible",
+      "image": "none"
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "ti_le_khung": "1:1 (vuông)",
+    "kieu_bo_cuc": "Ảnh nền toàn khung, chữ phủ lên",
+    "thanh_phan": {
+      "logo": true,
+      "product": false,
+      "human": true,
+      "overlay_text": true
+    },
+    "vi_tri": {
+      "logo": "Trên-Trái",
+      "product": "Không có",
+      "text_block": "Toàn khung / trải đều"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "o_chu": {
+      "primary_text": {
+        "vai_tro": "Nêu offer",
+        "do_dai": "Ngắn (<3 dòng)"
+      },
+      "headline": {
+        "vai_tro": "Nêu offer"
+      },
+      "description": {
+        "vai_tro": "Không thấy"
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Giảm giá theo %"
+    ],
+    "loai_dieu_kien": [
+      "Số lượng",
+      "Thời gian"
+    ],
+    "kenh_nhan": [
+      "Website",
+      "Hotline"
+    ],
+    "du_3_phan": "Đủ"
+  }
+}

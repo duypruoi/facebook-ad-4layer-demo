@@ -1,0 +1,73 @@
+{
+  "ngon_ngu_goc": "vi",
+  "lop1": {
+    "cam_xuc_nguoi_xem": [
+      "feminine",
+      "fashionable",
+      "loving"
+    ],
+    "thu_phap_hinh_anh": [
+      "Literal"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Fashionable",
+      "Feminine"
+    ],
+    "chien_luoc_theo_o": {
+      "primary_text": [
+        "Fashionable"
+      ],
+      "headline": "none",
+      "description": "none",
+      "image": [
+        "Feminine",
+        "Fashionable"
+      ]
+    }
+  },
+  "lop3": {
+    "dang": "Carousel",
+    "ti_le_khung": "1:1 (vuông)",
+    "kieu_bo_cuc": "Chia đôi / so sánh / lưới nhiều mục",
+    "thanh_phan": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "vi_tri": {
+      "logo": "Trên-Trái",
+      "product": "Toàn khung / trải đều",
+      "text_block": "Giữa-Phải"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "o_chu": {
+      "primary_text": {
+        "vai_tro": "Kể chuyện / giới thiệu",
+        "do_dai": "Ngắn (<3 dòng)"
+      },
+      "headline": {
+        "vai_tro": "Khác"
+      },
+      "description": {
+        "vai_tro": "Khác"
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": false,
+    "loai_uu_dai": [
+      "Không có offer"
+    ],
+    "loai_dieu_kien": [
+      "Không áp dụng (không có offer)"
+    ],
+    "kenh_nhan": [
+      "Website",
+      "Nút CTA"
+    ],
+    "du_3_phan": "Không áp dụng (không có offer)"
+  }
+}

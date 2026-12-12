@@ -1,0 +1,33 @@
+{
+  "id": "tttttt_moi",
+  "nguon_goc": "tttttt",
+  "meta": {
+    "advertiser": "TH true mart"
+  },
+  "creative": {
+    "primary_text": "Bật mí bí quyết cho món tráng miệng thơm ngon đỉnh chóp cùng TH true CHEESE Mozzarella! Tận hưởng hương vị béo ngậy chuẩn Âu tuyệt hảo, mang đến những trải nghiệm ẩm thực thăng hoa và trọn vẹn từng khoảnh khắc bên gia đình. Đặc biệt hôm nay, khi quý khách mua hóa đơn từ 100.000 đồng có chứa Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella, bạn sẽ ngay lập tức nhận thêm 01 phần quà tặng kèm là Phomat tươi tự nhiên TH true CHEESE Mozzarella cực kỳ hấp dẫn. Nhanh tay sở hữu ngay mã E-coupon ưu đãi giới hạn bằng cách bấm vào nút Đăng ký phía dưới để không bỏ lỡ cơ hội vàng này nhé!",
+    "headline": "NHẬN NGAY E-COUPON",
+    "description": null,
+    "cta": "Đăng ký",
+    "display_link": "thtruemart.vn",
+    "text_in_image": [
+      "NHẬN NGAY E-COUPON TH TRUE CHEESE",
+      "QUÀ TẶNG HẤP DẪN TỪ TH TRUE MART"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Gói sản phẩm Phomat tươi tự nhiên TH true CHEESE Mozzarella thiết kế mới sắc nét được đặt ở trung tâm bục trưng bày studio",
+    "boi_canh": "Poster quảng cáo đồ họa sạch sẽ, nền chuyển sắc xanh dương và trắng hiện đại, ánh sáng studio làm nổi bật sản phẩm chính",
+    "bang_mau": "#004B87, #00A0E3, #FFFFFF"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella",
+    "dieu_kien": "Mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella",
+    "cach_nhan": "Bấm vào nút Đăng ký để nhận E-coupon"
+  },
+  "bang_chung": {
+    "Guarantees": "cam kết tặng ngay phần quà khi đạt đủ giá trị hóa đơn tối thiểu",
+    "Concreteness": "cung cấp đầy đủ thông tin mã E-coupon, điều kiện hóa đơn 100.000đ và tên sản phẩm cụ thể"
+  },
+  "prompt_anh": "Clean graphic advertising poster, product photography style. A fresh pack of TH true CHEESE Mozzarella placed prominently at the exact center on a minimalist studio display podium. Clean solid and gradient background of deep blue #004B87 and bright sky blue #00A0E3 with crisp white #FFFFFF accents. Studio lighting with soft drop shadows, modern graphic design, high resolution, commercial food photography."
+}

@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0",
+  "id": "gggggggghhhhhh",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "X",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "683x805",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 19,
+        "so_ky_tu": 89,
+        "so_doan": 1,
+        "cac_doan": [
+          "BỘ TIPS IELTS ĐỘC QUYỀN TỪ SUMMIT Từ chiến lược học thuật đến kết quả thực chiến 7.5 8.5."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 9,
+        "so_ky_tu": 42,
+        "so_doan": 1,
+        "cac_doan": [
+          "Nhanh tay nhận ngay bộ TIPS IELTS miễn phí"
+        ]
+      },
+      "description": {
+        "co_chu": true,
+        "so_tu": 16,
+        "so_ky_tu": 72,
+        "so_doan": 1,
+        "cac_doan": [
+          "Hành trình đat điểm IELTS cao chưa bao aiờ dễ dàna; ban khôna chỉ cần n."
+        ]
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Xem Chi Tiết"
+        ]
+      },
+      "display_link": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 23,
+        "so_ky_tu": 124,
+        "so_doan": 7,
+        "cac_doan": [
+          "7.5-8.5",
+          "BỘ TIPS IELTS",
+          "đến KẾT QUẢ THỰC CHIẾN",
+          "TừCHIẾN LƯỢC HỌC THUẬT",
+          "IE Sp IE IELTS",
+          "ĐỘC QUYÊN TỪ SUMMIT",
+          "W Reading"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "gggggggghhhhhh.png",
+    "primary_text": "BỘ TIPS IELTS ĐỘC QUYỀN TỪ SUMMIT Từ chiến lược học thuật đến kết quả thực chiến 7.5 8.5.",
+    "headline": "Nhanh tay nhận ngay bộ TIPS IELTS miễn phí",
+    "description": "Hành trình đat điểm IELTS cao chưa bao aiờ dễ dàna; ban khôna chỉ cần n.",
+    "cta": "Xem Chi Tiết",
+    "display_link": null,
+    "text_in_image": "7.5-8.5 | BỘ TIPS IELTS | đến KẾT QUẢ THỰC CHIẾN | TừCHIẾN LƯỢC HỌC THUẬT | IE Sp IE IELTS | ĐỘC QUYÊN TỪ SUMMIT | W Reading",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en) | Cảnh báo schema: 1"
+  },
+  "layer1": {
+    "topic": "shopping",
+    "sentiments": [
+      "loving",
+      "cheerful"
+    ],
+    "strategies": [
+      "Contrast",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Xem Chi Tiết",
+      "reason": "7.5-8.5"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Reciprocity",
+      "Authority"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "7.5-8.5 | BỘ TIPS IELTS | đến KẾT QUẢ THỰC CHIẾN | TừCHIẾN LƯỢC HỌC THUẬT | IE Sp IE IELTS | ĐỘC QUYÊN TỪ SUMMIT | W Reading",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "grid_layout": "1_khung",
+    "so_anh_con": 1,
+    "aspect_ratio": "1:1 (vuông)",
+    "kich_thuoc_media": {
+      "bbox": [
+        45,
+        100,
+        632,
+        684
+      ],
+      "width": 587,
+      "height": 584,
+      "exact_ratio": 1.0051
+    },
+    "layout_type": "Chữ là chủ đạo",
+    "visual_style": "Bố cục chữ là chủ đạo với bảng màu chủ đạo #B7E1F5, #DDEEF6, #57698B",
+    "color_palette": [
+      "#B7E1F5",
+      "#DDEEF6",
+      "#57698B"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Dưới-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Khối tiêu đề & sản phẩm trung tâm",
+    "text_ratio": ">50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Mô tả tính năng"
+      }
+    },
+    "notes": "Tỷ lệ khung 1:1, trọng tâm Dưới-Giữa"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Dùng thử / miễn phí"
+    ],
+    "promise_text": "7.5-8.5",
+    "price": null,
+    "conditions": [
+      "Thời gian"
+    ],
+    "conditions_text": "Áp dụng theo điều kiện nêu trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA"
+      ],
+      "cta_text": "Xem Chi Tiết",
+      "link": null
+    },
+    "completeness": "Đủ",
+    "evidence": "Nhanh tay nhận ngay bộ TIPS IELTS miễn phí",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

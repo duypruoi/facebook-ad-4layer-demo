@@ -1,0 +1,42 @@
+{
+  "quang_cao_goc": "rrrrrrrrrrrrrrrrrrrrr",
+  "che_do": "rule",
+  "chong_sao_chep": {
+    "primary_text": {
+      "ti_le_cum_3_tu_trung": 0.0,
+      "doan_trung_dai_nhat_tu": 2,
+      "nghi_sao_chep": false
+    },
+    "headline": {
+      "ti_le_cum_3_tu_trung": 0.0,
+      "doan_trung_dai_nhat_tu": 0,
+      "nghi_sao_chep": false
+    },
+    "text_in_image[0]": {
+      "ti_le_cum_3_tu_trung": 0.0,
+      "doan_trung_dai_nhat_tu": 0,
+      "nghi_sao_chep": false
+    },
+    "text_in_image[1]": {
+      "ti_le_cum_3_tu_trung": 0.0,
+      "doan_trung_dai_nhat_tu": 0,
+      "nghi_sao_chep": false
+    },
+    "text_in_image[2]": {
+      "ti_le_cum_3_tu_trung": 0.0,
+      "doan_trung_dai_nhat_tu": 0,
+      "nghi_sao_chep": false
+    },
+    "text_in_image[3]": {
+      "ti_le_cum_3_tu_trung": 0.0,
+      "doan_trung_dai_nhat_tu": 0,
+      "nghi_sao_chep": false
+    },
+    "display_link": {
+      "ti_le_cum_3_tu_trung": 0.0,
+      "doan_trung_dai_nhat_tu": 0,
+      "nghi_sao_chep": false
+    }
+  },
+  "loi_cau_truc": []
+}

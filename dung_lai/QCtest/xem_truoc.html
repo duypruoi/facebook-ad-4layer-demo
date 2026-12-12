@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<title>Dựng lại quảng cáo từ khung QCtest</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4f6f8; color: #1c1e21; margin: 24px; }
+  h1 { font-size: 20px; margin-bottom: 4px; }
+  .sub { color: #606770; margin-bottom: 20px; }
+  .grid { display: grid; grid-template-columns: 580px 1fr; gap: 24px; align-items: start; }
+  .card { background: #fff; border: 1px solid #dcdfe6; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+  .card h2 { font-size: 15px; margin-top: 0; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #f0f0f0; vertical-align: top; }
+  th { width: 140px; color: #555; }
+  pre { background: #f7f8fa; padding: 10px; border-radius: 6px; white-space: pre-wrap; font-size: 12px; }
+  .ok { color: #137333; font-weight: bold; }
+  .err { color: #c5221f; font-weight: bold; }
+</style>
+</head>
+<body>
+  <h1>Kết quả Dựng lại quảng cáo từ bộ khung: QCtest</h1>
+  <div class="sub">Sản phẩm mới: <b>Ponnie</b> · Chế độ: <b>api</b></div>
+  <div class="grid">
+    <div class="card">
+      <h2>1. Mô phỏng giao diện &amp; bố cục (Wireframe SVG)</h2>
+      <svg xmlns="http://www.w3.org/2000/svg" width="560" height="714" viewBox="0 0 560 714" font-family="Arial, Helvetica, sans-serif">
+<rect width="560" height="714" fill="#f0f2f5"/><rect x="8" y="8" width="544" height="698" rx="8" fill="#fff" stroke="#ccd0d5"/>
+<circle cx="36" cy="38" r="16" fill="#dfe3e8"/><rect x="60" y="26" width="140" height="12" rx="4" fill="#dfe3e8"/><text x="60" y="52" font-size="11" fill="#65676b">Được tài trợ · Khung mẫu mới</text>
+<text x="20" y="74" font-size="13" fill="#1c1e21">Tã bỉm Ponnie siêu mềm mại, khô thoáng suốt cả ngày. Nhận ngay</text>
+<text x="20" y="92" font-size="13" fill="#1c1e21">ưu đãi đặc biệt và quà tặng hấp dẫn khi đặt mua hôm nay!</text>
+<rect x="30" y="118" width="500" height="500" fill="#e9ebee" stroke="#8d949e"/>
+<line x1="197" y1="118" x2="197" y2="618" stroke="#b0b3b8" stroke-dasharray="4 4"/>
+<line x1="30" y1="285" x2="530" y2="285" stroke="#b0b3b8" stroke-dasharray="4 4"/>
+<line x1="363" y1="118" x2="363" y2="618" stroke="#b0b3b8" stroke-dasharray="4 4"/>
+<line x1="30" y1="451" x2="530" y2="451" stroke="#b0b3b8" stroke-dasharray="4 4"/>
+<rect x="138" y="414" width="240" height="200" rx="6" fill="#ffe08a" fill-opacity="0.88" stroke="#444"/>
+<text x="258" y="429" font-size="11" font-weight="bold" text-anchor="middle" fill="#111">SẢN PHẨM / ĐIỂM NHẤN</text>
+<rect x="253" y="444" width="130" height="170" rx="6" fill="#c9e4ff" fill-opacity="0.88" stroke="#444"/>
+<text x="318" y="459" font-size="11" font-weight="bold" text-anchor="middle" fill="#111">NGƯỜI</text>
+<rect x="225" y="176" width="110" height="50" rx="6" fill="#d4f1c5" fill-opacity="0.88" stroke="#444"/>
+<text x="280" y="205" font-size="11" font-weight="bold" text-anchor="middle" fill="#111">LOGO MỚI</text>
+<rect x="75" y="136" width="410" height="130" rx="6" fill="#ffd1dc" fill-opacity="0.88" stroke="#444"/>
+<text x="280" y="205" font-size="11" font-weight="bold" text-anchor="middle" fill="#111">CHỮ: Ponnie - Êm ái cho bé, thảnh </text>
+<text x="30" y="634" font-size="10" fill="#65676b">Khung: Ảnh đơn · 1:1 (vuông) · Ảnh nền toàn khung, chữ phủ lên · chữ trên ảnh: 20-50%</text>
+<rect x="14" y="644" width="532" height="52" rx="6" fill="#f7f8fa" stroke="#e4e6eb"/>
+<text x="24" y="660" font-size="10" fill="#65676b">PONNIE.VN</text>
+<text x="24" y="674" font-size="12" fill="#65676b">(Không dùng Headline / Description theo khung)</text>
+<rect x="408" y="653" width="128" height="34" rx="6" fill="#e4e6eb"/><text x="472" y="674" font-size="13" font-weight="bold" text-anchor="middle" fill="#050505">Mua ngay</text>
+<text x="20" y="704" font-size="10" fill="#8d949e">Khung dựng lại từ QCtest (chỉ giữ cấu trúc)</text>
+</svg>
+    </div>
+    <div>
+      <div class="card">
+        <h2>2. Nội dung 5 ô chữ &amp; chữ đè ảnh mới</h2>
+        <table><tr><th>primary_text</th><td>Tã bỉm Ponnie siêu mềm mại, khô thoáng suốt cả ngày. Nhận ngay ưu đãi đặc biệt và quà tặng hấp dẫn khi đặt mua hôm nay!</td></tr><tr><th>headline</th><td>None</td></tr><tr><th>description</th><td>None</td></tr><tr><th>cta</th><td>Mua ngay</td></tr><tr><th>display_link</th><td>ponnie.vn</td></tr><tr><th>text_in_image</th><td>[&quot;Ponnie - Êm ái cho bé, thảnh thơi cho mẹ&quot;, &quot;Mua 1 Tặng 1 + Giảm ngay 20%&quot;]</td></tr></table>
+      </div>
+      <div class="card">
+        <h2>3. Kiểm định tự động 3 tầng</h2>
+        <p><b>Chống sao chép:</b> <span class="ok">ĐẠT (0% sao chép)</span></p>
+        <p><b>Tuân thủ cấu trúc khung:</b> <span class="ok">ĐẠT (Khớp 100% khung)</span></p>
+        <p><b>Kiểm tra vòng kín (mổ xẻ ngược đối chiếu khung gốc):</b></p>
+        <pre>{
+  &quot;phuong_phap&quot;: &quot;AI&quot;,
+  &quot;L2_tong_the_Jaccard&quot;: 0.33,
+  &quot;L4_co_offer_khop&quot;: true,
+  &quot;L4_loai_uu_dai_Jaccard&quot;: 0.33,
+  &quot;L4_dieu_kien_Jaccard&quot;: 0.0,
+  &quot;L4_kenh_nhan_Jaccard&quot;: 0.5,
+  &quot;vai_tro_o_chu_khop&quot;: {
+    &quot;primary_text&quot;: false,
+    &quot;headline&quot;: true,
+    &quot;description&quot;: true
+  },
+  &quot;luu_y&quot;: &quot;So sánh vòng kín trên các trường suy ra được từ nội dung chữ và nút CTA.&quot;
+}</pre>
+      </div>
+      <div class="card">
+        <h2>4. Prompt tạo ảnh mới (đưa vào công cụ sinh ảnh)</h2>
+        <pre>Ảnh quảng cáo Facebook, tỉ lệ 1:1 (vuông), kiểu bố cục: Ảnh nền toàn khung, chữ phủ lên.
+Sản phẩm / thương hiệu mới: Ponnie
+Chủ thể chính: Bé sơ sinh vui cười mặc tã Ponnie, bên cạnh là hộp sản phẩm và quà tặng.
+Phong cách hình ảnh: Ảnh chụp thực tế, sáng sủa, tươi vui và đáng yêu. Màu sắc: Gam màu pastel nhẹ nhàng, tươi sáng.
+Cảm xúc chủ đạo cần truyền tải: cheerful, eager.
+Điểm nhấn / sản phẩm đặt tại vùng Dưới-Giữa trên lưới bố cục 3x3.
+Có người mẫu / khách hàng xuất hiện tự nhiên trong khung hình.
+Logo của thương hiệu MỚI đặt gọn ở vùng Trên-Giữa.
+Khối chữ đè ảnh đặt ở vùng Trên-Giữa, chiếm khoảng 20-50% diện tích ảnh, nội dung: Ponnie - Êm ái cho bé, thảnh thơi cho mẹ | Mua 1 Tặng 1 + Giảm ngay 20%
+Ghi chú bố cục bổ sung: Logo Ponnie ở trên-giữa, chữ phủ lên trên-giữa, sản phẩm đặt ở dưới-giữa khung hình vuông 1:1
+Yêu cầu bản quyền: Thiết kế mới hoàn toàn, không sao chép bố cục đồ họa hay nhận diện của quảng cáo khác.</pre>
+      </div>
+      <div class="card">
+        <h2>5. Bộ khung cấu trúc đã rút gọn (đã xóa sạch chữ gốc)</h2>
+        <pre>{
+  &quot;ngon_ngu_goc&quot;: &quot;vi&quot;,
+  &quot;lop1&quot;: {
+    &quot;cam_xuc_nguoi_xem&quot;: [
+      &quot;cheerful&quot;,
+      &quot;eager&quot;
+    ],
+    &quot;thu_phap_hinh_anh&quot;: [
+      &quot;Literal&quot;,
+      &quot;Surprise&quot;
+    ]
+  },
+  &quot;lop2&quot;: {
+    &quot;chien_luoc_tong_the&quot;: [
+      &quot;Reciprocity&quot;,
+      &quot;Eager&quot;
+    ],
+    &quot;chien_luoc_theo_o&quot;: {
+      &quot;primary_text&quot;: [
+        &quot;Cheerful&quot;
+      ],
+      &quot;headline&quot;: &quot;not_visible&quot;,
+      &quot;description&quot;: &quot;not_visible&quot;,
+      &quot;image&quot;: [
+        &quot;Reciprocity&quot;,
+        &quot;Eager&quot;
+      ]
+    }
+  },
+  &quot;lop3&quot;: {
+    &quot;dang&quot;: &quot;Ảnh đơn&quot;,
+    &quot;ti_le_khung&quot;: &quot;1:1 (vuông)&quot;,
+    &quot;kieu_bo_cuc&quot;: &quot;Ảnh nền toàn khung, chữ phủ lên&quot;,
+    &quot;thanh_phan&quot;: {
+      &quot;logo&quot;: true,
+      &quot;product&quot;: true,
+      &quot;human&quot;: true,
+      &quot;overlay_text&quot;: true
+    },
+    &quot;vi_tri&quot;: {
+      &quot;logo&quot;: &quot;Trên-Giữa&quot;,
+      &quot;product&quot;: &quot;Dưới-Giữa&quot;,
+      &quot;text_block&quot;: &quot;Trên-Giữa&quot;
+    },
+    &quot;ti_le_chu_tren_anh&quot;: &quot;20-50%&quot;,
+    &quot;o_chu&quot;: {
+      &quot;primary_text&quot;: {
+        &quot;vai_tro&quot;: &quot;Kể chuyện / giới thiệu&quot;,
+        &quot;do_dai&quot;: &quot;Ngắn (&lt;3 dòng)&quot;
+      },
+      &quot;headline&quot;: {
+        &quot;vai_tro&quot;: &quot;Không thấy&quot;
+      },
+      &quot;description&quot;: {
+        &quot;vai_tro&quot;: &quot;Không thấy&quot;
+      }
+    }
+  },
+  &quot;lop4&quot;: {
+    &quot;co_offer&quot;: true,
+    &quot;loai_uu_dai&quot;: [
+      &quot;Giá đặc biệt / bảng giá&quot;,
+      &quot;Mua 1 tặng 1 / tặng kèm&quot;
+    ],
+    &quot;loai_dieu_kien&quot;: [
+      &quot;Không thấy điều kiện&quot;
+    ],
+    &quot;kenh_nhan&quot;: [
+      &quot;Nút CTA&quot;
+    ],
+    &quot;du_3_phan&quot;: &quot;Thiếu 1 phần&quot;
+  }
+}</pre>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

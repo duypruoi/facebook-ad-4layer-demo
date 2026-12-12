@@ -1,0 +1,34 @@
+{
+  "id": "gggggg_moi",
+  "nguon_goc": "gggggg",
+  "meta": {
+    "advertiser": "TH true mart"
+  },
+  "creative": {
+    "primary_text": "Thưởng thức hương vị chocolate ngọt ngào chuẩn mực và trải nghiệm ngay cơ hội nhận quà tặng đặc biệt từ TH true mart trong hôm nay! Khi quý khách hàng ghé hệ thống cửa hàng và mua sắm hóa đơn từ 100.000 đồng có kèm theo sản phẩm Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella, bạn sẽ ngay lập tức được tặng liền tay 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella cực kỳ thơm ngon và bổ dưỡng. Chương trình ưu đãi hấp dẫn áp dụng với số lượng quà tặng có hạn, nhanh tay nhấp ngay vào nút Đăng ký bên dưới để nhận ngay E-coupon và không bỏ lỡ phần quà giá trị này nhé!",
+    "headline": "NHẬN NGAY E-COUPON",
+    "description": null,
+    "cta": "Đăng ký",
+    "display_link": "thtruemart.vn",
+    "text_in_image": [
+      "QUÀ TẶNG TH TRUE CHEESE",
+      "ĐƠN TỪ 100K NHẬN NGAY"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Gói sản phẩm Phomat tươi tự nhiên TH true CHEESE Mozzarella nổi bật được đặt ngay ngắn trên bục trưng bày trung tâm",
+    "boi_canh": "Poster quảng cáo sản phẩm tươi sáng, nền trắng kết hợp sắc xanh dương nhẹ nhàng, không gian hiện đại và thanh lịch",
+    "bang_mau": "#FFFFFF, #005A9C, #FBBF24"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella",
+    "dieu_kien": "Hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella",
+    "cach_nhan": "Bấm vào nút Đăng ký để nhận E-coupon"
+  },
+  "bang_chung": {
+    "Guarantees": "Đảm bảo nhận ngay quà tặng giá trị khi đạt đủ điều kiện hóa đơn",
+    "Concreteness": "Cam kết rõ mức hóa đơn tối thiểu 100.000 đồng và sản phẩm tặng kèm cụ thể",
+    "Scarcity": "Nhấn mạnh số lượng quà tặng có hạn thúc đẩy hành động ngay"
+  },
+  "prompt_anh": "A bright commercial poster for chocolate and dairy products with a clean minimalist aesthetic, white and soft blue background (#FFFFFF and #005A9C), featuring the TH true CHEESE Mozzarella product package placed prominently on a central display podium with warm accent touches (#FBBF24), professional studio lighting, high resolution, vector-style product photography."
+}

@@ -1,0 +1,75 @@
+{
+  "thoi_gian_kiem_tra": "2026-12-06 12:10:22",
+  "diem_nhat_quan_tong_the": 0.6979,
+  "ket_luan": "Giữ cấu trúc ở mức khá",
+  "lop1": {
+    "cam_xuc_goc": [
+      "eager",
+      "amazed",
+      "excited"
+    ],
+    "cam_xuc_mo_xe_nguoc": [
+      "eager",
+      "excited",
+      "amazed"
+    ],
+    "goc_thu_phap": [
+      "Literal",
+      "Social Proof",
+      "Storytelling"
+    ],
+    "moi_thu_phap": [
+      "Literal",
+      "Contrast"
+    ],
+    "jaccard": 0.625
+  },
+  "lop2": {
+    "chien_luoc_goc": [
+      "Emotional Appeal",
+      "Problem-Solution",
+      "Eager"
+    ],
+    "chien_luoc_mo_xe_nguoc": [
+      "Emotional Appeal",
+      "Urgency",
+      "Scarcity",
+      "Concreteness"
+    ],
+    "jaccard": 0.1667
+  },
+  "lop3": {
+    "ti_le_khung_khop": true,
+    "kieu_bo_cuc_khop": true,
+    "vi_tri_khop": {
+      "logo": false,
+      "product": false,
+      "text_block": false
+    },
+    "o_chu_khop": {
+      "primary_text": true,
+      "headline": true,
+      "description": true,
+      "cta": true,
+      "text_in_image": true
+    },
+    "ti_le_dat": 1.0
+  },
+  "lop4": {
+    "co_offer_khop": true,
+    "uu_dai_goc": [
+      "Trúng thưởng"
+    ],
+    "uu_dai_mo_xe_nguoc": [
+      "Trúng thưởng"
+    ],
+    "dieu_kien_goc": [
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "dieu_kien_mo_xe_nguoc": [
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "diem_trung_binh_lop4": 1.0
+  },
+  "nguon_doi_chieu": "Gemini Multimodal (Ảnh mới + 5 ô chữ mới)"
+}

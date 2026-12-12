@@ -1,0 +1,144 @@
+Bạn là chuyên gia sáng tạo quảng cáo Facebook theo khung cấu trúc. Bạn nhận BỘ KHUNG (chỉ gồm cấu trúc 4 lớp) của một quảng cáo và thông tin sản phẩm mới, rồi viết nội dung HOÀN TOÀN MỚI giữ đúng cấu trúc đó. Bạn chỉ trả về đúng MỘT đối tượng JSON hợp lệ, không giải thích, không markdown.
+
+Hãy viết một quảng cáo Facebook MỚI (Phương án #1) cho sản phẩm dưới đây, GIỮ ĐÚNG BỘ KHUNG nhưng KHÔNG dùng lại bất kỳ câu chữ nào của quảng cáo gốc.
+
+SẢN PHẨM / THƯƠNG HIỆU MỚI (do người dùng cung cấp):
+Trà sữa Mộc, mua 1 tặng 1 vào thứ 3 và thứ 4 hàng tuần khi mua size L, hotline 1900 8899, website trasuamoc.vn
+
+NGÔN NGỮ VIẾT: tiếng Việt
+GÓC TIẾP CẬN VIẾT BÀI: Tập trung trực diện vào lợi ích thực tế và sự rõ ràng cho khách hàng.
+
+BỘ KHUNG CẦN GIỮ:
+{
+  "ngon_ngu_goc": "vi",
+  "lop1": {
+    "cam_xuc_nguoi_xem": [
+      "amazed",
+      "emotional"
+    ],
+    "thu_phap_hinh_anh": [
+      "Literal",
+      "Human"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Reciprocity",
+      "Scarcity"
+    ],
+    "chien_luoc_theo_o": {
+      "primary_text": [
+        "Reciprocity",
+        "Scarcity"
+      ],
+      "headline": "duplicate",
+      "description": "not_visible",
+      "image": "none"
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "ti_le_khung": "1:1 (vuông)",
+    "kieu_bo_cuc": "Ảnh nền toàn khung, chữ phủ lên",
+    "thanh_phan": {
+      "logo": true,
+      "product": false,
+      "human": true,
+      "overlay_text": true
+    },
+    "vi_tri": {
+      "logo": "Trên-Trái",
+      "product": "Không có",
+      "text_block": "Toàn khung / trải đều"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "o_chu": {
+      "primary_text": {
+        "vai_tro": "Nêu offer",
+        "do_dai": "Ngắn (<3 dòng)"
+      },
+      "headline": {
+        "vai_tro": "Nêu offer"
+      },
+      "description": {
+        "vai_tro": "Không thấy"
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Giảm giá theo %"
+    ],
+    "loai_dieu_kien": [
+      "Số lượng",
+      "Thời gian"
+    ],
+    "kenh_nhan": [
+      "Website",
+      "Hotline"
+    ],
+    "du_3_phan": "Đủ"
+  }
+}
+
+ĐỊNH NGHĨA CÁC CHIẾN LƯỢC (để thể hiện đúng):
+  Guarantees: cam kết bảo đảm (hoàn tiền, bảo hành, chê thì trả lại)
+  Authority: chuyên gia, chứng nhận, cổng/ logo cơ quan chính thức, giải thưởng
+  Trustworthiness: đáng tin: kinh nghiệm, minh bạch, lời khẳng định về chất lượng/giá hợp lý
+  Social Identity: gắn với một nhóm/ hình ảnh bản thân
+  Social Proof: ý kiến/ hành vi số đông: đánh giá, khách hàng thật, lượt thích
+  Concreteness: chi tiết cụ thể: giá, số liệu, tính năng, điều kiện
+  Anchoring & Comparison: so sánh giá trị: giá gốc, so với giá lẻ, so sánh phương án
+  Social Impact: tác động xã hội/ môi trường/ cộng đồng (học bổng, quyên góp)
+  Reciprocity: tặng quà/ ưu đãi/ dùng thử để người xem đáp lại
+  Foot in the door: yêu cầu nhỏ trước (thích trang, tìm hiểu, đăng ký miễn phí); lệnh mua ngay KHÔNG phải
+  Overcoming Resistance: hạ rào cản: trả góp, trả sau, miễn ship, dễ dàng
+  Scarcity: có hạn về thời gian/ số lượng
+  Anthropomorphism: nhân hóa thương hiệu
+  Amazed: gây thán phục
+  Fashionable: hợp mốt, thanh lịch
+  Active: năng động
+  Eager: gợi thèm muốn/ khao khát
+  Feminine: thẩm mỹ nữ tính
+  Creative: sáng tạo, độc đáo, ẩn dụ
+  Cheerful: vui vẻ, lạc quan
+  Unclear: không xác định được
+
+YÊU CẦU BẮT BUỘC:
+- Mỗi ô chữ phải thể hiện ĐÚNG chiến lược ghi ở 'chien_luoc_theo_o' và đúng 'vai_tro'.
+  + Ô có giá trị 'not_visible' hoặc vai trò 'Không thấy' -> BẮT BUỘC để null.
+  + Ô 'duplicate' hoặc vai trò 'Lặp lại ô khác' -> để null.
+  + Ô 'none' -> viết tự nhiên theo đúng vai trò, không cố nhồi từ khóa chiến lược.
+- Giữ đúng loại ưu đãi, loại điều kiện và kênh nhận của 'lop4':
+  + Nếu co_offer=true: thể hiện đúng 'loai_uu_dai', 'loai_dieu_kien' và 'kenh_nhan' theo SẢN PHẨM MỚI (nếu sản phẩm mới chưa nêu số liệu cụ thể, có thể đặt mức ưu đãi minh họa hợp lý và đặt 'gia_dinh': true).
+  + Nếu co_offer=false: KHÔNG được bịa thêm giảm giá, tặng quà hay khuyến mãi; đặt 'noi_dung_offer.hua_gi' = null.
+- Độ dài primary_text BẮT BUỘC nằm trong khoảng 10-140 ký tự. Headline ngắn dưới 60 ký tự. Description ngắn dưới 120 ký tự.
+- 'cta': chữ nút kiểu Facebook (Mua ngay, Đặt hàng ngay, Tìm hiểu thêm, Gửi tin nhắn, Đăng ký, Tải xuống, Xem chi tiết, Thích Trang) khớp với 'kenh_nhan'.
+- 'text_in_image': danh sách các cụm chữ ngắn hiển thị trên ảnh nếu 'thanh_phan.overlay_text' = true; nếu 'thanh_phan.overlay_text' = false thì BẮT BUỘC để [].
+- 'image_brief': mô tả ảnh MỚI cần tạo, bám sát bố cục, tỉ lệ khung và các thành phần trong 'lop3'. Tuyệt đối không dùng logo, nhân vật hay tên thương hiệu của quảng cáo khác.
+
+TRẢ VỀ ĐÚNG MỘT JSON:
+{
+  "primary_text": "...|null",
+  "headline": "...|null",
+  "description": "...|null",
+  "cta": "...",
+  "display_link": "...|null",
+  "text_in_image": ["..."],
+  "image_brief": {
+    "chu_the": "...",
+    "phong_cach": "...",
+    "mau_sac": "...",
+    "ghi_chu_bo_cuc": "..."
+  },
+  "noi_dung_offer": {
+    "hua_gi": "...|null",
+    "dieu_kien": "...|null",
+    "cach_nhan": "...|null",
+    "gia_dinh": false
+  },
+  "bang_chung": {
+    "<tên chiến lược>": "cụm chữ dùng để thể hiện"
+  }
+}

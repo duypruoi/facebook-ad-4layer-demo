@@ -1,0 +1,130 @@
+{
+  "id": "ccccc_moi",
+  "nguon_goc": "ccccc",
+  "che_do": "rule_offline",
+  "creative": {
+    "primary_text": "Cùng DAntr Dân trí X tôn vinh dấu ấn riêng với uo — đường nét chế tác tinh xảo, thanh lịch và giàu cảm xúc cho từng khoảnh khắc đáng nhớ. Khám phá ngay bộ sưu tập mới nhất!",
+    "headline": null,
+    "description": null,
+    "cta": null,
+    "display_link": null,
+    "text_in_image": [
+      "DANTR DÂN TRÍ X • THIẾT KẾ MỚI",
+      "UO"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "uo",
+    "boi_canh": "Thiết kế quảng cáo Facebook (Người cầm hoặc dùng sản phẩm), giữ nguyên cấu trúc 4 lớp",
+    "bang_mau": "#1e3a8a, #0f172a, #f59e0b"
+  },
+  "bang_chung": {
+    "Concreteness": "Khớp theo bộ khung 4 lớp",
+    "Scarcity": "Khớp theo bộ khung 4 lớp"
+  },
+  "layer1": {
+    "topic": "jewelry",
+    "sentiments": [
+      "romantic",
+      "cheerful"
+    ],
+    "strategies": [
+      "Human",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Khám phá sản phẩm / ưu đãi từ DAntr Dân trí X",
+      "reason": "uo | DANTRI | THAM GIA NGAY | TÌM HIỂU PHÁP LUẬT VỂ | NAM 2026 | CƠ HỘl NHẬN | IPHONE 18 PRO MAX"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Scarcity"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Scarcity"
+        ]
+      },
+      "headline": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Scarcity"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "uo | DANTRI | THAM GIA NGAY | TÌM HIỂU PHÁP LUẬT VỂ | NAM 2026 | CƠ HỘl NHẬN | IPHONE 18 PRO MAX",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "4:5 (dọc)",
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Giữa-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Người dùng / sản phẩm nổi bật",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Không thấy"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": "Tỷ lệ khung 4:5, trọng tâm Giữa-Giữa"
+  },
+  "layer4": {
+    "has_offer": false,
+    "promise_types": [
+      "Không có offer"
+    ],
+    "promise_text": null,
+    "price": null,
+    "conditions": [
+      "Số lượng"
+    ],
+    "conditions_text": null,
+    "how_to_get": {
+      "channels": [
+        "Không thấy"
+      ],
+      "cta_text": null,
+      "link": null
+    },
+    "completeness": "Không áp dụng (không có offer)",
+    "evidence": "Trả lời đúng Trúng iPhone 18 Pro Max. Xem thêm",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

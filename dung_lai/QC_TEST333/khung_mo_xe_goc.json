@@ -1,0 +1,132 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "QC_TEST333",
+    "status": "draft",
+    "split": "unassigned",
+    "meta": {
+      "advertiser": "Ponnie Vietnam",
+      "language": "vi",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "anh_test\\QC_TEST333.png",
+      "notes": "Tự nhận diện từ ảnh: primary_text, cta, text_in_image",
+      "primary_text": "Ai nói đứa trẻ hiểu chuyện mới có kẹo, còn đứa trẻ hư chẳng thể có quà? ... Xem thêm",
+      "headline": null,
+      "description": null,
+      "cta": "Mua ngay",
+      "display_link": null,
+      "text_in_image": "PONNIE Ready to eat. Biểu tượng của chất lượng. NGON NGẬP THỊT Christmas DEAL NGẬP TRÀN. PONNIE Ready to eat. NGONN NGẬP THITTT"
+    },
+    "layer1": {
+      "topic": "seasoning",
+      "sentiments": [
+        "cheerful",
+        "eager"
+      ],
+      "strategies": [
+        "Literal",
+        "Culture"
+      ],
+      "symbolism": [
+        "Giáng sinh",
+        "Hộp quà",
+        "Ông già Noel"
+      ],
+      "action_reason": {
+        "action": "Mua hàng",
+        "reason": "Ưu đãi Giáng sinh và món quà hấp dẫn từ Ponnie"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Reciprocity",
+        "Eager"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Eager"
+          ]
+        },
+        "headline": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Reciprocity"
+          ]
+        }
+      },
+      "hard_pairs": null,
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "Quảng cáo mang không khí Giáng sinh với các deal ngập tràn và quà tặng kèm",
+      "notes": null
+    },
+    "layer3": {
+      "format": "Ảnh đơn",
+      "aspect_ratio": "1:1 (vuông)",
+      "layout_type": "Ảnh nền toàn khung, chữ phủ lên",
+      "components": {
+        "logo": true,
+        "product": true,
+        "human": false,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Trên-Giữa",
+        "product": "Dưới-Giữa",
+        "text_block": "Trên-Giữa"
+      },
+      "focal_element": "Hộp quà Giáng sinh với deal ngập tràn",
+      "text_ratio": "20-50%",
+      "text_fields": {
+        "primary": {
+          "role": "Kể chuyện / giới thiệu",
+          "length": "Ngắn (<3 dòng)",
+          "truncated": "Có"
+        },
+        "headline": {
+          "role": "Không thấy"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": null
+    },
+    "layer4": {
+      "has_offer": true,
+      "promise_types": [
+        "Mua 1 tặng 1 / tặng kèm",
+        "Giá đặc biệt / bảng giá"
+      ],
+      "promise_text": "Christmas DEAL NGẬP TRÀN",
+      "price": null,
+      "conditions": [
+        "Không thấy điều kiện"
+      ],
+      "conditions_text": null,
+      "how_to_get": {
+        "channels": [
+          "Nút CTA"
+        ],
+        "cta_text": "Mua ngay",
+        "link": null
+      },
+      "completeness": "Thiếu 1 phần",
+      "evidence": "Christmas DEAL NGẬP TRÀN",
+      "notes": null
+    }
+  }
+]

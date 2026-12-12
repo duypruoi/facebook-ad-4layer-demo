@@ -1,0 +1,35 @@
+{
+  "id": "hihiihihihii_moi",
+  "nguon_goc": "hihiihihihii",
+  "che_do": "rule_offline",
+  "meta": {
+    "advertiser": "Thương Hiệu Mới"
+  },
+  "creative": {
+    "primary_text": "Khám phá ưu đãi mới từ Thương Hiệu Mới: Bộ sưu tập & giải pháp thế hệ mới.",
+    "headline": null,
+    "description": null,
+    "cta": null,
+    "display_link": null,
+    "text_in_image": [
+      "THƯƠNG HIỆU MỚI",
+      "ƯU ĐÃI ĐẶC BIỆT",
+      "SỐ LƯỢNG CÓ HẠN",
+      "KHÁM PHÁ NGAY"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Sản phẩm & bộ nhận diện mới của Thương Hiệu Mới",
+    "boi_canh": "Thiết kế ảnh quảng cáo hoàn toàn mới theo đúng bố cục 'Người cầm hoặc dùng sản phẩm', trọng tâm tại Giữa-Giữa, giữ nguyên cấu trúc 4 lớp gốc",
+    "bang_mau": "#FDDF9C, #FAF1D8, #7C6364"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Bộ sưu tập & giải pháp thế hệ mới thiết kế tối ưu cho trải nghiệm thực tế",
+    "dieu_kien": "Áp dụng trong thời gian mở bán giới hạn",
+    "cach_nhan": "Không thấy"
+  },
+  "bang_chung": {
+    "Reciprocity": "Thể hiện theo đúng bộ khung 4 lớp gốc",
+    "Scarcity": "Thể hiện theo đúng bộ khung 4 lớp gốc"
+  }
+}

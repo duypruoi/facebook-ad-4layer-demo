@@ -1,0 +1,125 @@
+{
+  "id_goc": "rrrrrrrrrrrrrrrrrr",
+  "lop1": {
+    "chu_de": "education",
+    "cam_xuc_nguoi_xem": [
+      "cheerful",
+      "eager",
+      "inspired"
+    ],
+    "thu_phap_hinh_anh": [
+      "Culture",
+      "Symbol"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Concreteness",
+      "Guarantees",
+      "Social Proof"
+    ],
+    "theo_o": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees",
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees",
+          "Concreteness",
+          "Cheerful"
+        ]
+      }
+    }
+  },
+  "lop3": {
+    "dang": "Nhiều ảnh (Album)",
+    "kieu_luoi_anh": "1_tren_2_duoi",
+    "so_anh_con": 4,
+    "ti_le_khung": "1:1 (vuông)",
+    "kieu_bo_cuc": "Chia đôi / so sánh / lưới nhiều mục",
+    "phong_cach_do_hoa": "Poster đồ họa chủ đề Giáng sinh nền đỏ rực rỡ, kết hợp hình ảnh 3D hoạt hình (tuần lộc, ông già Noel) và bảng lịch khai giảng chi tiết",
+    "bang_mau": [
+      "#DC2626",
+      "#FFFFFF",
+      "#F59E0B"
+    ],
+    "diem_nhan_thi_giac": "Tiêu đề LỊCH KHAI GIẢNG THÁNG 12 và nhân vật ông già Noel cầm chứng chỉ IELTS",
+    "vi_tri": {
+      "logo": "Trên-Giữa",
+      "product": "Giữa-Giữa",
+      "text_block": "Toàn khung / trải đều"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "thanh_phan": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "o_chu": {
+      "primary_text": {
+        "co_hien_thi": true,
+        "vai_tro": "Kể chuyện / giới thiệu",
+        "do_dai": "Ngắn (<3 dòng)",
+        "so_tu_muc_tieu": 38,
+        "so_doan_muc_tieu": 1
+      },
+      "headline": {
+        "co_hien_thi": true,
+        "vai_tro": "Nêu offer",
+        "so_tu_muc_tieu": 11
+      },
+      "description": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy",
+        "so_tu_muc_tieu": 0
+      },
+      "cta": {
+        "co_hien_thi": true,
+        "vai_tro": "Kêu gọi hành động",
+        "so_tu_muc_tieu": 3
+      },
+      "display_link": {
+        "co_hien_thi": true,
+        "vai_tro": "Tên miền"
+      },
+      "text_in_image": {
+        "co_hien_thi": true,
+        "so_tu_muc_tieu": 37,
+        "so_doan_muc_tieu": 8
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Giá đặc biệt / bảng giá",
+      "Dùng thử / miễn phí",
+      "Bảo hành / hoàn trả"
+    ],
+    "loai_dieu_kien": [
+      "Thời gian",
+      "Số lượng"
+    ],
+    "kenh_nhan": [
+      "Nút CTA",
+      "Nhắn tin"
+    ],
+    "du_3_phan": "Đủ"
+  }
+}

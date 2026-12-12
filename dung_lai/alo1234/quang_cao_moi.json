@@ -1,0 +1,36 @@
+{
+  "id": "alo1234_moi",
+  "nguon_goc": "alo1234",
+  "che_do": "rule_offline",
+  "meta": {
+    "advertiser": "NHẬN NGAY E-COUPON Studio"
+  },
+  "creative": {
+    "primary_text": null,
+    "headline": null,
+    "description": null,
+    "cta": null,
+    "display_link": null,
+    "text_in_image": [
+      "NHẬN NGAY E-COUPON STUDI",
+      "ƯU ĐÃI ĐẶC BIỆT",
+      "SỐ LƯỢNG CÓ HẠN",
+      "KHÁM PHÁ NGAY"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Sản phẩm & bộ nhận diện mới của NHẬN NGAY E-COUPON Studio",
+    "boi_canh": "Thiết kế ảnh quảng cáo hoàn toàn mới theo đúng bố cục 'Chữ là chủ đạo', trọng tâm tại Giữa-Giữa, giữ nguyên cấu trúc 4 lớp gốc",
+    "bang_mau": "#F5F6F6, #B9D6E7, #C0E3F8"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Bộ sưu tập & giải pháp thế hệ mới thiết kế tối ưu cho trải nghiệm thực tế",
+    "dieu_kien": "Áp dụng trong thời gian mở bán giới hạn",
+    "cach_nhan": "Website, Nhắn tin"
+  },
+  "bang_chung": {
+    "Concreteness": "Thể hiện theo đúng bộ khung 4 lớp gốc",
+    "Reciprocity": "Thể hiện theo đúng bộ khung 4 lớp gốc",
+    "Scarcity": "Thể hiện theo đúng bộ khung 4 lớp gốc"
+  }
+}

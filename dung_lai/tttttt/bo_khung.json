@@ -1,0 +1,119 @@
+{
+  "id_goc": "tttttt",
+  "lop1": {
+    "chu_de": "chocolate",
+    "cam_xuc_nguoi_xem": [
+      "active",
+      "cheerful",
+      "eager"
+    ],
+    "thu_phap_hinh_anh": [
+      "Process",
+      "Literal"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Guarantees",
+      "Concreteness",
+      "Reciprocity"
+    ],
+    "theo_o": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees",
+          "Concreteness"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Reciprocity"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      }
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "ti_le_khung": "4:5 (dọc)",
+    "kieu_bo_cuc": "Sản phẩm ở trung tâm",
+    "phong_cach_do_hoa": "Poster quảng cáo đồ họa với sản phẩm đặt giữa bục trưng bày, tông màu trắng và xanh dương nhạt chủ đạo",
+    "bang_mau": [
+      "#FFFFFF",
+      "#005A9C",
+      "#FDE047"
+    ],
+    "diem_nhan_thi_giac": "Gói sản phẩm TH true CHEESE Mozzarella",
+    "vi_tri": {
+      "logo": "Trên-Giữa",
+      "product": "Giữa-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "thanh_phan": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "o_chu": {
+      "primary_text": {
+        "co_hien_thi": true,
+        "vai_tro": "Nêu offer",
+        "do_dai": "Dài (>5 dòng)",
+        "so_tu_muc_tieu": 160,
+        "so_doan_muc_tieu": 1
+      },
+      "headline": {
+        "co_hien_thi": true,
+        "vai_tro": "Kêu gọi hành động",
+        "so_tu_muc_tieu": 3
+      },
+      "description": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy",
+        "so_tu_muc_tieu": 0
+      },
+      "cta": {
+        "co_hien_thi": true,
+        "vai_tro": "Kêu gọi hành động",
+        "so_tu_muc_tieu": 3
+      },
+      "display_link": {
+        "co_hien_thi": true,
+        "vai_tro": "Tên miền"
+      },
+      "text_in_image": {
+        "co_hien_thi": true,
+        "so_tu_muc_tieu": 100,
+        "so_doan_muc_tieu": 9
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "loai_dieu_kien": [
+      "Mức tối thiểu mua",
+      "Kênh đặt hàng bắt buộc"
+    ],
+    "kenh_nhan": [
+      "Nút CTA",
+      "Nhắn tin"
+    ],
+    "du_3_phan": "Đủ"
+  }
+}

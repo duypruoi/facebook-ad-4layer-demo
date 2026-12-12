@@ -1,0 +1,123 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "QC_TEST",
+    "status": "draft",
+    "split": "unassigned",
+    "meta": {
+      "advertiser": null,
+      "language": "vi",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "anh_test\\QC_TEST.png",
+      "notes": "Tự nhận diện từ ảnh: text_in_image",
+      "primary_text": null,
+      "headline": null,
+      "description": null,
+      "cta": null,
+      "display_link": null,
+      "text_in_image": "Công cụ Mổ xẻ & Dựng lại Quảng cáo Facebook (Cấu trúc 4 Lớp)"
+    },
+    "layer1": {
+      "topic": "software",
+      "sentiments": [
+        "educated",
+        "confident"
+      ],
+      "strategies": [
+        "Literal",
+        "Process"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": null,
+        "reason": null
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Authority",
+        "Concreteness"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "none",
+          "strategies": []
+        },
+        "headline": {
+          "status": "none",
+          "strategies": []
+        },
+        "description": {
+          "status": "none",
+          "strategies": []
+        },
+        "image": {
+          "status": "none",
+          "strategies": []
+        }
+      },
+      "hard_pairs": null,
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": null,
+      "notes": null
+    },
+    "layer3": {
+      "format": "Ảnh đơn",
+      "aspect_ratio": "1.91:1 (ngang)",
+      "layout_type": "Ảnh chụp màn hình giao diện",
+      "components": {
+        "logo": false,
+        "product": false,
+        "human": false,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Không có",
+        "product": "Không có",
+        "text_block": "Trên-Trái"
+      },
+      "focal_element": "Giao diện công cụ mổ xẻ quảng cáo",
+      "text_ratio": "20-50%",
+      "text_fields": {
+        "primary": {
+          "role": "Khác",
+          "length": "Ngắn (<3 dòng)",
+          "truncated": "Không"
+        },
+        "headline": {
+          "role": "Khác"
+        },
+        "description": {
+          "role": "Khác"
+        }
+      },
+      "notes": null
+    },
+    "layer4": {
+      "has_offer": false,
+      "promise_types": [
+        "Không có offer"
+      ],
+      "promise_text": null,
+      "price": null,
+      "conditions": [
+        "Không áp dụng (không có offer)"
+      ],
+      "conditions_text": null,
+      "how_to_get": {
+        "channels": [
+          "Không thấy"
+        ],
+        "cta_text": null,
+        "link": null
+      },
+      "completeness": "Không áp dụng (không có offer)",
+      "evidence": null,
+      "notes": null
+    }
+  }
+]

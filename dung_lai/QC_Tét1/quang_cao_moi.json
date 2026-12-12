@@ -1,0 +1,76 @@
+{
+  "id": "QC_Tét1_MOI",
+  "nguon": "QC_Tét1",
+  "phuong_an": 1,
+  "san_pham": "Giữ đúng sản phẩm, thương hiệu và cơ chế ưu đãi của mẫu gốc (Ponnie Vietnam | Christmas Deal Ngập Tràn | Ai nói đứa trẻ hiểu chuyện mới có kẹo, còn đứa trẻ hư chẳng thể có quà? ... Xem thêm), nhưng viết lại toàn bộ câu chữ và ý tưởng hình ảnh mới 100%, không lặp lại câu từ cũ.",
+  "creative": {
+    "primary_text": "Mùa lễ hội rộn ràng cùng Ponnie! Sắm ngay bỉm tã chất lượng cao với ưu đãi Mua 1 tặng 1 cực khủng, nhanh tay chốt đơn nào mẹ ơi!",
+    "headline": null,
+    "description": null,
+    "cta": "Mua ngay",
+    "display_link": "m.ponnie.vn/christmas-deal",
+    "text_in_image": [
+      "Ponnie Vietnam",
+      "Đại tiệc Giáng sinh - Mua 1 tặng 1"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Logo Ponnie Vietnam đặt ở trên giữa, bé yêu vui cười cùng hộp quà Giáng sinh và sản phẩm bỉm tã đặt ở dưới giữa.",
+    "phong_cach": "Ảnh chụp sản phẩm kết hợp đồ họa lễ hội rực rỡ, tươi vui, phù hợp trẻ nhỏ.",
+    "mau_sac": "Đỏ, trắng và xanh lá đặc trưng mùa Giáng sinh.",
+    "ghi_chu_bo_cuc": "Bố cục ảnh vuông 1:1, chữ phủ lên trên nổi bật, logo trên-giữa, sản phẩm dưới-giữa."
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Mua 1 tặng 1 / tặng kèm và giá đặc biệt / bảng giá",
+    "dieu_kien": "Không thấy điều kiện",
+    "cach_nhan": "Nút CTA",
+    "gia_dinh": false
+  },
+  "bang_chung": {
+    "Reciprocity": "Sắm ngay bỉm tã chất lượng cao với ưu đãi Mua 1 tặng 1 cực khủng",
+    "Eager": "nhanh tay chốt đơn nào mẹ ơi!"
+  },
+  "kiem_dinh": {
+    "quang_cao_goc": "QC_Tét1",
+    "phuong_an": 1,
+    "che_do": "api",
+    "chong_sao_chep": {
+      "primary_text": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[0]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[1]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      },
+      "display_link": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      }
+    },
+    "loi_cau_truc": [],
+    "vong_kin": {
+      "phuong_phap": "AI",
+      "L2_tong_the_Jaccard": 0.33,
+      "L4_co_offer_khop": true,
+      "L4_loai_uu_dai_Jaccard": 0.5,
+      "L4_dieu_kien_Jaccard": 1.0,
+      "L4_kenh_nhan_Jaccard": 0.5,
+      "vai_tro_o_chu_khop": {
+        "primary_text": false,
+        "headline": true,
+        "description": true
+      },
+      "luu_y": "So sánh vòng kín trên các trường suy ra được từ nội dung chữ và nút CTA."
+    },
+    "diem_chat_luong": 123.3
+  }
+}

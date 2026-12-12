@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "id": "r1234",
+  "status": "parsed",
+  "split": "test",
+  "meta": {
+    "advertiser": "Ponnie Vietnam",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)"
+  },
+  "creative": {
+    "image_file": "r1234.png",
+    "primary_text": "Ai nói đứa trẻ hiểu chuyện mới có kẹo, còn đứa trẻ hư chẳng thể có quà? ...",
+    "headline": "Sản phẩm/Dịch vụ",
+    "description": null,
+    "cta": "Mua ngay",
+    "display_link": null,
+    "text_in_image": "PONNIE Biểu tượng của chất lượng | NGON NGẬP THỊT Christmas DEAL NGẬP TRÀN | Naturehike | PONNIE NGONNG NGẬP THITTT",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite"
+  },
+  "layer1": {
+    "topic": "food_beverage",
+    "sentiments": [
+      "cheerful",
+      "eager",
+      "urgent"
+    ],
+    "strategies": [
+      "Human",
+      "Contrast",
+      "Storytelling"
+    ],
+    "symbolism": [
+      "Hộp quà Giáng sinh",
+      "Ông già Noel"
+    ],
+    "action_reason": {
+      "action": "Mua ngay sản phẩm để nhận ưu đãi Giáng sinh",
+      "reason": "Deal ngập tràn và không khí lễ hội hấp dẫn"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Emotional Appeal",
+      "Problem-Solution",
+      "Scarcity"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Emotional Appeal"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Emotional Appeal",
+          "Problem-Solution"
+        ]
+      },
+      " description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Human",
+          "Contrast"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Primary text nhắc đến quà và trẻ hư/ngoan tạo cảm xúc; Hình ảnh có ông già Noel và thông điệp Christmas DEAL NGẬP TRÀN",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "1:1 (vuông)",
+    "layout_type": "Sản phẩm ở trung tâm",
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Giữa",
+      "product": "Giữa-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Hộp quà và bếp nướng Naturehike cùng chữ Christmas DEAL NGẬP TRÀN",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer",
+        "length": null,
+        "truncated": null
+      },
+      "description": {
+        "role": "Không thấy",
+        "length": null,
+        "truncated": null
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Giảm giá / Ưu đãi đặc biệt"
+    ],
+    "promise_text": "Christmas DEAL NGẬP TRÀN, Ngon ngập thịt",
+    "price": null,
+    "conditions": [
+      "Không có điều kiện"
+    ],
+    "conditions_text": null,
+    "how_to_get": {
+      "channels": [
+        "Nút CTA"
+      ],
+      "cta_text": "Mua ngay",
+      "link": null
+    },
+    "completeness": "Thiếu 1 phần",
+    "evidence": "Banner ghi 'Christmas DEAL NGẬP TRÀN' và nút CTA 'Mua ngay'",
+    "notes": ""
+  }
+}

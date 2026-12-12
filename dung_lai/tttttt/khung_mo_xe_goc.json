@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0",
+  "id": "tttttt",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "TH true mart",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)",
+    "kich_thuoc_anh": "578x866",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 160,
+        "so_ky_tu": 753,
+        "so_doan": 1,
+        "cac_doan": [
+          "SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút “Đăng ký” để nhận E-coupon tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella tại hệ thống cửa hàng TH true mart! Lưu ý: - Chương trình chỉ áp dụng cho các khách hàng nhìn thấy và bấm nút “Đăng ký ngay” trên bài quảng cáo. Chương trình không áp dụng cho khách hàng click vào link share bài viết phát mã hoặc inbox trực tiếp Fanpage để nhận mã. - Mỗi khách hàng được nhận và sử dụng tối đa 01 mã quà tặng trong suốt thời gian diễn ra chương trình. Mỗi mã có giá trị sử dụng 01 lần duy nhất. - E-coupon cần được sử dụng trong thời gian hiệu lực tại hệ thống cửa hàng của TH true mart trên toàn quốc."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 18,
+        "so_doan": 1,
+        "cac_doan": [
+          "NHẬN NGAY E-COUPON"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Đăng ký ngay"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "MESSENGER"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 100,
+        "so_ky_tu": 500,
+        "so_doan": 9,
+        "cac_doan": [
+          "NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ",
+          "Tặng 1 Phomat tươi tự nhiên TH true CHEESE Mozzarella Khi mua hoá đơn từ 100.000 đồng có Bơ hoặc Phomat TH",
+          "TH true mart",
+          "TH true CHEESE Phomat Tươi Tự Nhiên Hoàn Toàn Từ Sữa Tươi Trong Trạch, Sách, Nguyên Chất Theo Chuẩn Của Trang Trại TH",
+          "MOZZARELLA PHOMAT QUE STRING CHEESE",
+          "Natural Cheese Khối lượng tịnh: 100 g (5 g x qua x 25g)",
+          "1 kg Phomat Lược Tương 10 Lít Sữa Tươi DINH DƯỠNG TỰ NHIÊN",
+          "~5X Hăng lượng so với sữa tươi",
+          "~6X Can xi so với sữa tươi"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "tttttt.png",
+    "primary_text": "SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút “Đăng ký” để nhận E-coupon tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella tại hệ thống cửa hàng TH true mart! Lưu ý: - Chương trình chỉ áp dụng cho các khách hàng nhìn thấy và bấm nút “Đăng ký ngay” trên bài quảng cáo. Chương trình không áp dụng cho khách hàng click vào link share bài viết phát mã hoặc inbox trực tiếp Fanpage để nhận mã. - Mỗi khách hàng được nhận và sử dụng tối đa 01 mã quà tặng trong suốt thời gian diễn ra chương trình. Mỗi mã có giá trị sử dụng 01 lần duy nhất. - E-coupon cần được sử dụng trong thời gian hiệu lực tại hệ thống cửa hàng của TH true mart trên toàn quốc.",
+    "headline": "NHẬN NGAY E-COUPON",
+    "description": null,
+    "cta": "Đăng ký ngay",
+    "display_link": "MESSENGER",
+    "text_in_image": "NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Tặng 1 Phomat tươi tự nhiên TH true CHEESE Mozzarella Khi mua hoá đơn từ 100.000 đồng có Bơ hoặc Phomat TH | TH true mart | TH true CHEESE Phomat Tươi Tự Nhiên Hoàn Toàn Từ Sữa Tươi Trong Trạch, Sách, Nguyên Chất Theo Chuẩn Của Trang Trại TH | MOZZARELLA PHOMAT QUE STRING CHEESE | Natural Cheese Khối lượng tịnh: 100 g (5 g x qua x 25g) | 1 kg Phomat Lược Tương 10 Lít Sữa Tươi DINH DƯỠNG TỰ NHIÊN | ~5X Hăng lượng so với sữa tươi | ~6X Can xi so với sữa tươi",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite"
+  },
+  "layer1": {
+    "topic": "chocolate",
+    "sentiments": [
+      "active",
+      "cheerful",
+      "eager"
+    ],
+    "strategies": [
+      "Process",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Bấm nút Đăng ký ngay để nhận E-coupon",
+      "reason": "Nhận ưu đãi tặng sản phẩm phomat miễn phí khi mua hàng đạt hoá đơn tối thiểu"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Guarantees",
+      "Concreteness",
+      "Reciprocity"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees",
+          "Concreteness"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Reciprocity"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Nội dung bài viết nêu rõ thể lệ nhận E-coupon tặng 01 Phomat tươi tự nhiên với hóa đơn từ 100.000đ.",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "4:5 (dọc)",
+    "layout_type": "Sản phẩm ở trung tâm",
+    "visual_style": "Poster quảng cáo đồ họa với sản phẩm đặt giữa bục trưng bày, tông màu trắng và xanh dương nhạt chủ đạo",
+    "color_palette": [
+      "#FFFFFF",
+      "#005A9C",
+      "#FDE047"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Giữa",
+      "product": "Giữa-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Gói sản phẩm TH true CHEESE Mozzarella",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Dài (>5 dòng)",
+        "truncated": "Không"
+      },
+      "headline": {
+        "role": "Kêu gọi hành động"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "promise_text": "Tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella",
+    "price": "Hóa đơn từ 100.000 đồng",
+    "conditions": [
+      "Mức tối thiểu mua",
+      "Kênh đặt hàng bắt buộc"
+    ],
+    "conditions_text": "Áp dụng khi mua hóa đơn từ 100.000 đồng có sản phẩm bơ hoặc phomat, bấm nút Đăng ký ngay trên bài quảng cáo, số lượng có hạn, mỗi khách hàng tối đa 01 mã.",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Nhắn tin"
+      ],
+      "cta_text": "Đăng ký ngay",
+      "link": "MESSENGER"
+    },
+    "completeness": "Đủ",
+    "evidence": "Bài viết ghi rõ điều kiện hóa đơn từ 100.000đ, quà tặng phomat và hướng dẫn bấm nút Đăng ký để nhận E-coupon qua Messenger.",
+    "notes": ""
+  }
+}

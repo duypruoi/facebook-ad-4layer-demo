@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "id": "ffffff",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "The IELTS Workshop",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)",
+    "kich_thuoc_anh": "576x742",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 29,
+        "so_ky_tu": 122,
+        "so_doan": 1,
+        "cac_doan": [
+          "🔥 Cập nhật LỊCH KHAI GIẢNG các lớp IELTS BAO ĐỖ - CHĂM SÓC 1:1 - Học trực tiếp cùng thầy TÙNG ĐẶNG 9.0 VÀ THẦY CÔ TOP 1..."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 11,
+        "so_ky_tu": 55,
+        "so_doan": 1,
+        "cac_doan": [
+          "Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Gửi tin nhắn"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "MESSENGER"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 51,
+        "so_ky_tu": 239,
+        "so_doan": 9,
+        "cac_doan": [
+          "LỊCH KHAI GIẢNG THÁNG 3",
+          "NHẬN SUẤT HỌC THỬ MIỄN PHÍ KHÓA HỌC IELTS CHĂM SÓC 1-1",
+          "CHÍNH SÁCH HỌC PHÍ THÁNG NÀY",
+          "Cơ sở Thanh Xuân",
+          "Cơ sở Linh Đàm",
+          "Cơ sở Times City",
+          "ĐĂNG KÝ TƯ VẤN LỘ TRÌNH THEO MỤC TIÊU",
+          "XEM BẢNG HỌC PHÍ",
+          "Còn 25 lượt"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "ffffff.png",
+    "primary_text": "🔥 Cập nhật LỊCH KHAI GIẢNG các lớp IELTS BAO ĐỖ - CHĂM SÓC 1:1 - Học trực tiếp cùng thầy TÙNG ĐẶNG 9.0 VÀ THẦY CÔ TOP 1...",
+    "headline": "Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading",
+    "description": null,
+    "cta": "Gửi tin nhắn",
+    "display_link": "MESSENGER",
+    "text_in_image": "LỊCH KHAI GIẢNG THÁNG 3 | NHẬN SUẤT HỌC THỬ MIỄN PHÍ KHÓA HỌC IELTS CHĂM SÓC 1-1 | CHÍNH SÁCH HỌC PHÍ THÁNG NÀY | Cơ sở Thanh Xuân | Cơ sở Linh Đàm | Cơ sở Times City | ĐĂNG KÝ TƯ VẤN LỘ TRÌNH THEO MỤC TIÊU | XEM BẢNG HỌC PHÍ | Còn 25 lượt",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite"
+  },
+  "layer1": {
+    "topic": "education",
+    "sentiments": [
+      "eager",
+      "confident",
+      "educated"
+    ],
+    "strategies": [
+      "Process",
+      "Contrast"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Đăng ký tư vấn lộ trình học IELTS hoặc nhận suất học thử",
+      "reason": "Cung cấp lịch khai giảng chi tiết, chính sách học phí rõ ràng cùng cam kết đầu ra và quà tặng hấp dẫn."
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Guarantees",
+      "Concreteness",
+      "Social Proof"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees",
+          "Active"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Guarantees",
+          "Anchoring & Comparison"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Bài viết nhấn mạnh 'IELTS BAO ĐỖ - CHĂM SÓC 1:1', hình ảnh hiển thị rõ ràng chính sách học phí, bảng lịch khai giảng chi tiết theo từng cơ sở và các khóa học tặng kèm.",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "4:5 (dọc)",
+    "layout_type": "Chia đôi / so sánh / lưới nhiều mục",
+    "visual_style": "Ảnh thiết kế tổng hợp dạng poster lưới (grid) gồm nhiều khung nhỏ hiển thị ưu đãi, bảng học phí và lịch khai giảng tại các cơ sở, tone màu vàng đỏ chủ đạo.",
+    "color_palette": [
+      "#FBBF24",
+      "#DC2626",
+      "#FFFFFF"
+    ],
+    "components": {
+      "logo": true,
+      "product": false,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Giữa",
+      "product": "Không có",
+      "text_block": "Toàn khung / trải đều"
+    },
+    "focal_element": "Các tiêu đề lịch khai giảng và bảng chính sách học phí",
+    "text_ratio": ">50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Dùng thử / miễn phí",
+      "Giảm giá số tiền cố định",
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "promise_text": "Nhận suất học thử miễn phí khóa học IELTS chăm sóc 1-1 và đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading cùng nhiều quà tặng bổ trợ chuyên sâu.",
+    "price": null,
+    "conditions": [
+      "Số lượng",
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "conditions_text": "Còn 25 lượt, áp dụng cho học sinh cấp 2-3 xuất phát sớm hoặc theo từng trình độ lớp học cụ thể.",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Nhắn tin"
+      ],
+      "cta_text": "Gửi tin nhắn",
+      "link": "MESSENGER"
+    },
+    "completeness": "Đủ",
+    "evidence": "Hiển thị rõ thông tin 'NHẬN SUẤT HỌC THỬ MIỄN PHÍ', 'Còn 25 lượt', chính sách học phí giảm giá và các quà tặng kèm theo.",
+    "notes": ""
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "id": "hhhhhhhh",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Chiến binh IELTS \"",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "777x832",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 35,
+        "so_ky_tu": 159,
+        "so_doan": 1,
+        "cac_doan": [
+          "Lớp nào cũng có _ Trình độ nào cũng cân Học phí siêu tiết kiệm Bạn đang tìm kiếm khóa học IELTS phù hợp? IELTS Fighter đã sẵn sàng với lịch khai giảng mới nhất"
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 9,
+        "so_ky_tu": 35,
+        "so_doan": 1,
+        "cac_doan": [
+          "Tư vấn lộ trình và giữ chỗ học bổng"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Gửi Tin Nhắn"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "MESSENGER"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 20,
+        "so_ky_tu": 99,
+        "so_doan": 3,
+        "cac_doan": [
+          "LỊCH KHAI GIẢNG",
+          "KHÓA HỌC IELTS CẤP TỐC",
+          "IELTS FiGHTER Dản đầu sõ lượng học viên điểm cao tai IDP"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "hhhhhhhh.png",
+    "primary_text": "Lớp nào cũng có _ Trình độ nào cũng cân Học phí siêu tiết kiệm Bạn đang tìm kiếm khóa học IELTS phù hợp? IELTS Fighter đã sẵn sàng với lịch khai giảng mới nhất",
+    "headline": "Tư vấn lộ trình và giữ chỗ học bổng",
+    "description": null,
+    "cta": "Gửi Tin Nhắn",
+    "display_link": "MESSENGER",
+    "text_in_image": "LỊCH KHAI GIẢNG | KHÓA HỌC IELTS CẤP TỐC | IELTS FiGHTER Dản đầu sõ lượng học viên điểm cao tai IDP",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en) | Cảnh báo schema: 1"
+  },
+  "layer1": {
+    "topic": "clothing",
+    "sentiments": [
+      "calm",
+      "confident"
+    ],
+    "strategies": [
+      "Contrast",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Gửi Tin Nhắn",
+      "reason": "LỊCH KHAI GIẢNG"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Authority"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Authority"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Authority"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "LỊCH KHAI GIẢNG | KHÓA HỌC IELTS CẤP TỐC | IELTS FiGHTER Dản đầu sõ lượng học viên điểm cao tai IDP",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Nhiều ảnh (Album)",
+    "grid_layout": "luoi_3x3",
+    "so_anh_con": 9,
+    "aspect_ratio": "1.91:1 (ngang)",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        145,
+        777,
+        312
+      ],
+      "width": 777,
+      "height": 167,
+      "exact_ratio": 4.6527
+    },
+    "layout_type": "Chia đôi / so sánh / lưới nhiều mục",
+    "visual_style": "Bố cục chia đôi / so sánh / lưới nhiều mục với bảng màu chủ đạo #FDFEFF, #CDD1D8, #E8EDF1",
+    "color_palette": [
+      "#FDFEFF",
+      "#CDD1D8",
+      "#E8EDF1"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Giữa-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Lưới nhiều góc nhìn sản phẩm",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Trung bình (3-5 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": "Tỷ lệ khung 1.91:1, trọng tâm Giữa-Giữa"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Học bổng / ưu đãi tổ chức"
+    ],
+    "promise_text": "LỊCH KHAI GIẢNG",
+    "price": null,
+    "conditions": [
+      "Số lượng"
+    ],
+    "conditions_text": "Áp dụng theo điều kiện nêu trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Website"
+      ],
+      "cta_text": "Gửi Tin Nhắn",
+      "link": "MESSENGER"
+    },
+    "completeness": "Đủ",
+    "evidence": "Tư vấn lộ trình và giữ chỗ học bổng",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rrrrrrrrrrrrrrrrrr_moi",
+  "nguon_goc": "rrrrrrrrrrrrrrrrrr",
+  "meta": {
+    "advertiser": "IELTS LangGo - Đào tạo Ngoại ngữ Chất lượng cao"
+  },
+  "creative": {
+    "primary_text": "Cơ hội cuối cùng trong năm để bạn chinh phục band điểm mơ ước! Khóa học IELTS chuyên sâu tại LangGo với cam kết đầu ra bằng văn bản, giúp bạn xóa sạch mọi điểm yếu ngữ pháp và tự tin bứt phá điểm số.",
+    "headline": "Cam kết chuẩn đầu ra 7.0+ - Tặng ngay buổi đánh giá năng lực hoàn toàn miễn phí cho học viên đăng ký sớm",
+    "description": null,
+    "cta": "ĐĂNG KÝ NGAY",
+    "display_link": "ieltslanggo.edu.vn",
+    "text_in_image": [
+      "LỊCH KHAI GIẢNG THÁNG 12",
+      "Sẵn sàng bứt phá band 7.0+"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Nhân vật ông già Noel hoạt hình 3D vui nhộn đang cầm trên tay tấm chứng chỉ IELTS đạt điểm số cao, đứng ở trung tâm poster.",
+    "boi_canh": "Nền poster đồ họa mang sắc đỏ rực rỡ đặc trưng của Giáng sinh, trang trí thêm các hình ảnh 3D tuần lộc và hộp quà, kết hợp bảng lịch khai giảng chi tiết được bố trí gọn gàng, bắt mắt.",
+    "bang_mau": "#DC2626, #FFFFFF, #F59E0B"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Cam kết đầu ra 7.0+ IELTS",
+    "dieu_kien": "Test trình độ miễn phí",
+    "cach_nhan": "Đăng ký qua nút CTA hoặc nhắn tin trực tiếp"
+  },
+  "bang_chung": {
+    "Concreteness": "Cam kết chuẩn đầu ra 7.0+ - Tặng ngay buổi đánh giá năng lực hoàn toàn miễn phí",
+    "Guarantees": "Cam kết đầu ra bằng văn bản, giúp bạn xóa sạch mọi điểm yếu",
+    "Cheerful": "Nhân vật ông già Noel hoạt hình 3D vui nhộn, không khí Giáng sinh rộn ràng"
+  },
+  "prompt_anh": "Poster đồ họa Facebook phong cách Giáng sinh với nền đỏ rực rỡ #DC2626 kết hợp điểm nhấn trắng #FFFFFF và vàng #F59E0B. Ở trung tâm là nhân vật 3D hoạt hình ông già Noel đang hào hứng cầm chứng chỉ IELTS. Xung quanh có thêm hình ảnh tuần lộc 3D dễ thương và một bảng thông tin lịch khai giảng tháng 12 được thiết kế hiện đại, rõ nét. Bố cục cân đối, màu sắc tươi sáng, chất lượng cao."
+}

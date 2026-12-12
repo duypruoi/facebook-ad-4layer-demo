@@ -1,0 +1,100 @@
+{
+  "id": "QC01_MOI",
+  "nguon": "QC01",
+  "phuong_an": 1,
+  "san_pham": "Trà sữa Mộc, mua 1 tặng 1 vào thứ 3 và thứ 4 hàng tuần khi mua size L, hotline 1900 8899, website trasuamoc.vn",
+  "creative": {
+    "primary_text": "Tặng kèm 01 ly Trà sữa Mộc size L khi đặt từ 01 ly size L vào Thứ Ba và Thứ Tư hàng tuần! 🧋 Thưởng thức hương vị trà ô long thơm ngon đậm đà quyện sữa tươi béo mịn cùng trân châu dẻo bùi. Ưu đãi giới hạn mỗi tuần — gọi hotline 1900 8899 hoặc bấm nút bên dưới để đặt ngay!",
+    "headline": "TẶNG KÈM 01 LY SIZE L VÀO THỨ BA, THỨ TƯ",
+    "description": null,
+    "cta": "Đặt hàng ngay",
+    "display_link": "TRASUAMOC.VN",
+    "text_in_image": [
+      "TRÀ SỮA MỘC",
+      "ĐẬM VỊ TRÀ THƠM NGON",
+      "MUA 1 LY TẶNG KÈM 1 LY SIZE L",
+      "ƯU ĐÃI VÀO THỨ BA VÀ THỨ TƯ",
+      "HOTLINE 1900 8899"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Những ly Trà sữa Mộc size L đầy ắp trân châu đường đen óng ánh và lớp kem sữa mịn màng được bày trải đều trên toàn khung hình vuông 1:1, không có người trong ảnh.",
+    "phong_cach": "Ảnh chụp quảng cáo đồ uống thương mại sắc nét, chân thực (Literal), ánh sáng tự nhiên tươi sáng gợi cảm giác thèm muốn và vui vẻ.",
+    "mau_sac": "Tông nâu trà caramel ấm áp kết hợp màu kem sữa tươi sáng và điểm nhấn chữ nổi bật có độ tương phản cao.",
+    "ghi_chu_bo_cuc": "Tỉ lệ khung hình 1:1 (vuông), bố cục chữ là chủ đạo (chiếm 20-50% diện tích ảnh). Đặt logo Trà sữa Mộc ở góc Trên-Trái, sản phẩm ly trà sữa trải đều toàn khung làm nền, và khối chữ ưu đãi đặt ngay chính giữa ảnh (Giữa-Giữa)."
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Mua 01 ly Trà sữa Mộc size L tặng kèm 01 ly size L miễn phí",
+    "dieu_kien": "Đặt tối thiểu 01 ly Trà sữa Mộc size L, chỉ áp dụng vào Thứ Ba và Thứ Tư hàng tuần",
+    "cach_nhan": "Bấm nút Đặt hàng ngay trên bài viết hoặc gọi trực tiếp hotline 1900 8899",
+    "gia_dinh": false
+  },
+  "bang_chung": {
+    "Concreteness": "Tặng kèm 01 ly Trà sữa Mộc size L khi đặt từ 01 ly size L; hotline 1900 8899",
+    "Scarcity": "vào Thứ Ba và Thứ Tư hàng tuần; Ưu đãi giới hạn mỗi tuần; CHỈ THỨ BA, THỨ TƯ",
+    "Eager": "hương vị trà ô long thơm ngon đậm đà quyện sữa tươi béo mịn cùng trân châu dẻo bùi"
+  },
+  "kiem_dinh": {
+    "quang_cao_goc": "QC01",
+    "phuong_an": 1,
+    "che_do": "ingest",
+    "chong_sao_chep": {
+      "primary_text": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "headline": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[0]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[1]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[2]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[3]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[4]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      },
+      "display_link": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      }
+    },
+    "loi_cau_truc": [],
+    "vong_kin": {
+      "phuong_phap": "rule (offline)",
+      "L2_tong_the_Jaccard": 0.5,
+      "L4_co_offer_khop": true,
+      "L4_loai_uu_dai_Jaccard": 1.0,
+      "L4_dieu_kien_Jaccard": 1.0,
+      "L4_kenh_nhan_Jaccard": 1.0,
+      "vai_tro_o_chu_khop": {
+        "primary_text": true,
+        "headline": true,
+        "description": false
+      },
+      "luu_y": "So sánh vòng kín trên các trường suy ra được từ nội dung chữ và nút CTA."
+    },
+    "diem_chat_luong": 135.0
+  }
+}

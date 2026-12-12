@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "id": "hihihuhuhuhuhu",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "TH true mart",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "578x866",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 156,
+        "so_ky_tu": 745,
+        "so_doan": 1,
+        "cac_doan": [
+          "SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút 'Đăng ký\" để nhận E-coupon tặng 01 Phomat tuơi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tuoi tự nhiên TH true CHEESE Mozzarella tại hệ thống của hàng TH true mart! Lưu ý: Chuơng trình chỉ áp dụng cho các khách hàng nhìn thấy và bấm nút \"Đăng ký ngay\" trên bài quảng cáo. Chương trình không áp dụng cho khách hàng click vào link share bài viết phát mã hoặc inbox trực tiếp Fanpage để nhận mã. Mỗi khách hàng được nhận và sử dụng tối đa 01 mã quà tặng trong suốt thời gian diễn ra chuơng trình: Mỗi mã có giá trịsử dụng 01 lần duy nhất. E-coupon cần được sử dụng trong thỡi gian hiệu lực tại hệ thống cửa hàng của TH true mart trên toàn quốc"
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 4,
+        "so_ky_tu": 28,
+        "so_doan": 1,
+        "cac_doan": [
+          "NHẬN NGAY E-COUPON MESSENGER"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Đăng Ký Ngay"
+        ]
+      },
+      "display_link": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 22,
+        "so_ky_tu": 115,
+        "so_doan": 4,
+        "cac_doan": [
+          "TH truemart",
+          "NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ",
+          "Khi mua hóa đơn từ 100.000 đổng có Bơ hoặc Phomat TH",
+          "CHEESE"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "hihihuhuhuhuhu.png",
+    "primary_text": "SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút 'Đăng ký\" để nhận E-coupon tặng 01 Phomat tuơi tự nhiên TH true CHEESE Mozzarella khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tuoi tự nhiên TH true CHEESE Mozzarella tại hệ thống của hàng TH true mart! Lưu ý: Chuơng trình chỉ áp dụng cho các khách hàng nhìn thấy và bấm nút \"Đăng ký ngay\" trên bài quảng cáo. Chương trình không áp dụng cho khách hàng click vào link share bài viết phát mã hoặc inbox trực tiếp Fanpage để nhận mã. Mỗi khách hàng được nhận và sử dụng tối đa 01 mã quà tặng trong suốt thời gian diễn ra chuơng trình: Mỗi mã có giá trịsử dụng 01 lần duy nhất. E-coupon cần được sử dụng trong thỡi gian hiệu lực tại hệ thống cửa hàng của TH true mart trên toàn quốc",
+    "headline": "NHẬN NGAY E-COUPON MESSENGER",
+    "description": null,
+    "cta": "Đăng Ký Ngay",
+    "display_link": null,
+    "text_in_image": "TH truemart | NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Khi mua hóa đơn từ 100.000 đổng có Bơ hoặc Phomat TH | CHEESE",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en)"
+  },
+  "layer1": {
+    "topic": "shopping",
+    "sentiments": [
+      "loving",
+      "cheerful"
+    ],
+    "strategies": [
+      "Contrast",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Đăng Ký Ngay",
+      "reason": "TH truemart"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Reciprocity",
+      "Scarcity"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "TH truemart | NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Khi mua hóa đơn từ 100.000 đổng có Bơ hoặc Phomat TH | CHEESE",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "1:1 (vuông)",
+    "layout_type": "Ảnh nền toàn khung, chữ phủ lên",
+    "visual_style": "Bố cục ảnh nền toàn khung, chữ phủ lên với bảng màu chủ đạo #B0DFFD, #68A4CC, #D1E9F5",
+    "color_palette": [
+      "#B0DFFD",
+      "#68A4CC",
+      "#D1E9F5"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Trên-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Khối tiêu đề & sản phẩm trung tâm",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Dài (>5 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": "Tỷ lệ khung 1:1, trọng tâm Trên-Giữa"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "promise_text": "TH truemart",
+    "price": "100.000 dong",
+    "conditions": [
+      "Thời gian",
+      "Số lượng"
+    ],
+    "conditions_text": "Áp dụng theo điều kiện nêu trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Website"
+      ],
+      "cta_text": "Đăng Ký Ngay",
+      "link": null
+    },
+    "completeness": "Đủ",
+    "evidence": "NHẬN NGAY E-COUPON MESSENGER",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

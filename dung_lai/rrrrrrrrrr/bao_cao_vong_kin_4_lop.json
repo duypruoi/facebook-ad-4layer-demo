@@ -1,0 +1,83 @@
+{
+  "thoi_gian_kiem_tra": "2026-12-11 20:58:06",
+  "nguon_doi_chieu": "Gemini Multimodal (Ảnh mới + 5 ô chữ mới)",
+  "diem_nhat_quan_tong_the": 0.9271,
+  "ket_luan": "ĐẠT (Nhất quán cao)",
+  "lop1": {
+    "cam_xuc_goc": [
+      "cheerful",
+      "eager"
+    ],
+    "cam_xuc_mo_xe_nguoc": [
+      "cheerful",
+      "eager"
+    ],
+    "goc_thu_phap": [
+      "Process",
+      "Literal"
+    ],
+    "moi_thu_phap": [
+      "Literal",
+      "Process"
+    ],
+    "jaccard": 1.0
+  },
+  "lop2": {
+    "chien_luoc_goc": [
+      "Guarantees",
+      "Concreteness",
+      "Scarcity"
+    ],
+    "chien_luoc_mo_xe_nguoc": [
+      "Guarantees",
+      "Concreteness",
+      "Scarcity"
+    ],
+    "jaccard": 1.0
+  },
+  "lop3": {
+    "ti_le_khung_khop": true,
+    "kieu_bo_cuc_khop": true,
+    "vi_tri_khop": {
+      "logo": true,
+      "product": true,
+      "text_block": true
+    },
+    "o_chu_khop": {
+      "primary_text": true,
+      "headline": true,
+      "description": true,
+      "cta": true,
+      "display_link": true,
+      "text_in_image": true
+    },
+    "ti_le_dat": 1.0
+  },
+  "lop4": {
+    "co_offer_khop": true,
+    "uu_dai_goc": [
+      "Mua 1 tặng 1 / tặng kèm",
+      "Giá đặc biệt / bảng giá"
+    ],
+    "uu_dai_mo_xe_nguoc": [
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "dieu_kien_goc": [
+      "Số lượng",
+      "Mức tối thiểu mua"
+    ],
+    "dieu_kien_mo_xe_nguoc": [
+      "Thời gian",
+      "Số lượng"
+    ],
+    "kenh_nhan_goc": [
+      "Nút CTA",
+      "Nhắn tin"
+    ],
+    "kenh_nhan_mo_xe_nguoc": [
+      "Nút CTA",
+      "Nhắn tin"
+    ],
+    "diem_trung_binh_lop4": 0.7083
+  }
+}

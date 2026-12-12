@@ -1,0 +1,120 @@
+{
+  "id_goc": "hihihihihihihihiiiii",
+  "lop1": {
+    "chu_de": "clothing",
+    "cam_xuc_nguoi_xem": [
+      "cheerful",
+      "eager"
+    ],
+    "thu_phap_hinh_anh": [
+      "Human",
+      "Literal"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Concreteness",
+      "Authority"
+    ],
+    "theo_o": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Authority"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Authority"
+        ]
+      }
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "kieu_luoi_anh": "1_khung",
+    "so_anh_con": 1,
+    "ti_le_khung": "1:1 (vuông)",
+    "kieu_bo_cuc": "Người cầm hoặc dùng sản phẩm",
+    "phong_cach_do_hoa": "Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #B8535B, #D6263C, #661D28",
+    "bang_mau": [
+      "#B8535B",
+      "#D6263C",
+      "#661D28"
+    ],
+    "diem_nhan_thi_giac": "Người dùng / sản phẩm nổi bật",
+    "vi_tri": {
+      "logo": "Trên-Trái",
+      "product": "Giữa-Phải",
+      "text_block": "Trên-Giữa"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "thanh_phan": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "o_chu": {
+      "primary_text": {
+        "co_hien_thi": true,
+        "vai_tro": "Nêu offer",
+        "do_dai": "Trung bình (3-5 dòng)",
+        "so_tu_muc_tieu": 33,
+        "so_doan_muc_tieu": 1
+      },
+      "headline": {
+        "co_hien_thi": true,
+        "vai_tro": "Nêu offer",
+        "so_tu_muc_tieu": 3
+      },
+      "description": {
+        "co_hien_thi": true,
+        "vai_tro": "Mô tả tính năng",
+        "so_tu_muc_tieu": 1
+      },
+      "cta": {
+        "co_hien_thi": true,
+        "vai_tro": "Kêu gọi hành động",
+        "so_tu_muc_tieu": 3
+      },
+      "display_link": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy"
+      },
+      "text_in_image": {
+        "co_hien_thi": true,
+        "so_tu_muc_tieu": 5,
+        "so_doan_muc_tieu": 2
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Học bổng / ưu đãi tổ chức"
+    ],
+    "loai_dieu_kien": [
+      "Không thấy điều kiện"
+    ],
+    "kenh_nhan": [
+      "Nút CTA"
+    ],
+    "du_3_phan": "Thiếu 1 phần"
+  }
+}

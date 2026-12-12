@@ -1,0 +1,245 @@
+{
+  "schema_version": "1.0",
+  "id": "uuuuuuuuuu",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "The IELTS Workshop",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)",
+    "kich_thuoc_anh": "576x742",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 29,
+        "so_ky_tu": 122,
+        "so_doan": 1,
+        "cac_doan": [
+          "🔥 Cập nhật LỊCH KHAI GIẢNG các lớp IELTS BAO ĐỖ - CHĂM SÓC 1:1 - Học trực tiếp cùng thầy TÙNG ĐẶNG 9.0 VÀ THẦY CÔ TOP 1..."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 11,
+        "so_ky_tu": 55,
+        "so_doan": 1,
+        "cac_doan": [
+          "Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Gửi tin nhắn"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "MESSENGER"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 239,
+        "so_ky_tu": 1194,
+        "so_doan": 34,
+        "cac_doan": [
+          "NHẬN SUẤT HỌC THỬ MIỄN PHÍ KHÓA HỌC IELTS CHĂM SÓC 1-1",
+          "Còn 25 lượt",
+          "Dành cho học sinh cấp 2 - 3 xuất phát sớm, luyện thi theo ma trận đề thi IELTS mới nhất 2026, kết hợp điều chỉnh theo chương trình tiếng Anh phổ thông",
+          "Bao đỗ 7.5+ IELTS và cá nhân hóa theo năng lực học tập",
+          "Thay thế học thêm riêng lẻ IELTS - tiếng Anh, giảm tải áp lực học tập & thi cử cuối cấp",
+          "ĐĂNG KÝ TƯ VẤN LỘ TRÌNH THEO MỤC TIÊU",
+          "CHÍNH SÁCH HỌC PHÍ THÁNG NÀY",
+          "Cam kết đầu ra",
+          "Mức giảm giá",
+          "Quà tặng",
+          "SOPHOMORE 2.5 -> 3.5 IELTS",
+          "28 buổi",
+          "845.000 VNĐ (giá gốc: 800.000VNĐ)",
+          "3 - 12 BUỔI BỔ TRỢ CHUYÊN SÂU KỸ NĂNG YÊU (giá gốc: 5.000.000VNĐ)",
+          "JUNIOR 3.5 -> 4.5+ IELTS",
+          "28 buổi",
+          "2.680.000 VNĐ",
+          "KHOÁ LUYỆN ĐỀ NGHE - ĐỌC (giá gốc: 5.000.000VNĐ)",
+          "PR E-SENIOR 4.5 -> 5.5+ IELTS",
+          "30 buổi",
+          "5.820.000 VNĐ",
+          "EBOOK BÀI MẪU BIÊN SOẠN BỞI THẦY TÙNG VÀ GV 9.0 IELTS (giá gốc: 1.500.000VNĐ)",
+          "SENIOR 5.5 -> 6.0+ IELTS 6.0 -> 6.5+ IELTS",
+          "32 buổi",
+          "7.920.000 VNĐ",
+          "MASTER 6.0 -> 7.0+ IELTS 6.5 -> 7.5+ IELTS",
+          "43 buổi",
+          "11.655.000 VNĐ",
+          "XEM BẢNG HỌC PHÍ",
+          "THẦY ĐẶNG TRẦN TÙNG 9.0 IELTS",
+          "LỊCH KHAI GIẢNG THÁNG 3 Cơ sở Thanh Xuân",
+          "LỊCH KHAI GIẢNG THÁNG 3 Cơ sở Linh Đàm",
+          "LỊCH KHAI GIẢNG THÁNG 3 Cơ sở TimesCity",
+          "+ 12"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "uuuuuuuuuu.png",
+    "primary_text": "🔥 Cập nhật LỊCH KHAI GIẢNG các lớp IELTS BAO ĐỖ - CHĂM SÓC 1:1 - Học trực tiếp cùng thầy TÙNG ĐẶNG 9.0 VÀ THẦY CÔ TOP 1...",
+    "headline": "Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading",
+    "description": null,
+    "cta": "Gửi tin nhắn",
+    "display_link": "MESSENGER",
+    "text_in_image": "NHẬN SUẤT HỌC THỬ MIỄN PHÍ KHÓA HỌC IELTS CHĂM SÓC 1-1 | Còn 25 lượt | Dành cho học sinh cấp 2 - 3 xuất phát sớm, luyện thi theo ma trận đề thi IELTS mới nhất 2026, kết hợp điều chỉnh theo chương trình tiếng Anh phổ thông | Bao đỗ 7.5+ IELTS và cá nhân hóa theo năng lực học tập | Thay thế học thêm riêng lẻ IELTS - tiếng Anh, giảm tải áp lực học tập & thi cử cuối cấp | ĐĂNG KÝ TƯ VẤN LỘ TRÌNH THEO MỤC TIÊU | CHÍNH SÁCH HỌC PHÍ THÁNG NÀY | Cam kết đầu ra | Mức giảm giá | Quà tặng | SOPHOMORE 2.5 -> 3.5 IELTS | 28 buổi | 845.000 VNĐ (giá gốc: 800.000VNĐ) | 3 - 12 BUỔI BỔ TRỢ CHUYÊN SÂU KỸ NĂNG YÊU (giá gốc: 5.000.000VNĐ) | JUNIOR 3.5 -> 4.5+ IELTS | 28 buổi | 2.680.000 VNĐ | KHOÁ LUYỆN ĐỀ NGHE - ĐỌC (giá gốc: 5.000.000VNĐ) | PR E-SENIOR 4.5 -> 5.5+ IELTS | 30 buổi | 5.820.000 VNĐ | EBOOK BÀI MẪU BIÊN SOẠN BỞI THẦY TÙNG VÀ GV 9.0 IELTS (giá gốc: 1.500.000VNĐ) | SENIOR 5.5 -> 6.0+ IELTS 6.0 -> 6.5+ IELTS | 32 buổi | 7.920.000 VNĐ | MASTER 6.0 -> 7.0+ IELTS 6.5 -> 7.5+ IELTS | 43 buổi | 11.655.000 VNĐ | XEM BẢNG HỌC PHÍ | THẦY ĐẶNG TRẦN TÙNG 9.0 IELTS | LỊCH KHAI GIẢNG THÁNG 3 Cơ sở Thanh Xuân | LỊCH KHAI GIẢNG THÁNG 3 Cơ sở Linh Đàm | LỊCH KHAI GIẢNG THÁNG 3 Cơ sở TimesCity | + 12",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite | Cảnh báo kiểm tra: 1"
+  },
+  "layer1": {
+    "topic": "education",
+    "sentiments": [
+      "confident",
+      "educated",
+      "eager"
+    ],
+    "strategies": [
+      "Process",
+      "Contrast"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Đăng ký tư vấn lộ trình hoặc nhận học thử miễn phí",
+      "reason": "Khóa học cam kết đầu ra 7.5+, lộ trình chăm sóc 1:1 và nhiều ưu đãi học phí hấp dẫn"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Guarantees",
+      "Authority",
+      "Concreteness"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees",
+          "Authority"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees",
+          "Authority",
+          "Concreteness"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Cam kết đầu ra, Thầy Đặng Trần Tùng 9.0 IELTS, Bảng chi tiết học phí và số buổi cụ thể",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Nhiều ảnh (Album)",
+    "grid_layout": "2_tren_3_duoi",
+    "so_anh_con": 5,
+    "aspect_ratio": "Khác",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        85,
+        576,
+        604
+      ],
+      "width": 576,
+      "height": 519,
+      "exact_ratio": 1.1098
+    },
+    "layout_type": "Chia đôi / so sánh / lưới nhiều mục",
+    "visual_style": "Album ảnh ghép gồm 5 khung poster thông tin khóa học, lịch khai giảng và hình ảnh giảng viên",
+    "color_palette": [
+      "#FFD700",
+      "#800000",
+      "#FFFFFF"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Giữa",
+      "product": "Toàn khung / trải đều",
+      "text_block": "Toàn khung / trải đều"
+    },
+    "focal_element": "Các chương trình ưu đãi học phí và lịch khai giảng tháng 3",
+    "text_ratio": ">50%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Học bổng / ưu đãi tổ chức",
+      "Giảm giá số tiền cố định",
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "promise_text": "Nhận suất học thử miễn phí khóa học IELTS chăm sóc 1-1, giảm giá học phí và tặng kèm bộ quà tặng khóa luyện đề, ebook, buổi bổ trợ chuyên sâu.",
+    "price": null,
+    "conditions": [
+      "Đối tượng / điều kiện tham gia",
+      "Kênh đặt hàng bắt buộc"
+    ],
+    "conditions_text": "Dành cho học sinh cấp 2 - 3 xuất phát sớm, đăng ký qua nút Gửi tin nhắn.",
+    "how_to_get": {
+      "channels": [
+        "Nhắn tin",
+        "Nút CTA"
+      ],
+      "cta_text": "Gửi tin nhắn",
+      "link": "MESSENGER"
+    },
+    "completeness": "Đủ",
+    "evidence": "Nội dung học thử miễn phí, chính sách học phí tháng này và quà tặng kèm theo lớp học.",
+    "notes": ""
+  }
+}

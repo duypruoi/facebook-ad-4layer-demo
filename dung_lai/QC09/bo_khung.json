@@ -1,0 +1,71 @@
+{
+  "ngon_ngu_goc": "km",
+  "lop1": {
+    "cam_xuc_nguoi_xem": [
+      "educated",
+      "thrifty"
+    ],
+    "thu_phap_hinh_anh": [
+      "Literal"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Concreteness",
+      "Anchoring & Comparison"
+    ],
+    "chien_luoc_theo_o": {
+      "primary_text": [
+        "Unclear"
+      ],
+      "headline": "not_visible",
+      "description": "not_visible",
+      "image": [
+        "Concreteness",
+        "Anchoring & Comparison"
+      ]
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "ti_le_khung": "4:5 (dọc)",
+    "kieu_bo_cuc": "Chia đôi / so sánh / lưới nhiều mục",
+    "thanh_phan": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "vi_tri": {
+      "logo": "Trên-Trái",
+      "product": "Toàn khung / trải đều",
+      "text_block": "Trên-Giữa"
+    },
+    "ti_le_chu_tren_anh": ">50%",
+    "o_chu": {
+      "primary_text": {
+        "vai_tro": "Khác",
+        "do_dai": "Trung bình (3-5 dòng)"
+      },
+      "headline": {
+        "vai_tro": "Không thấy"
+      },
+      "description": {
+        "vai_tro": "Không thấy"
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": false,
+    "loai_uu_dai": [
+      "Không có offer"
+    ],
+    "loai_dieu_kien": [
+      "Không áp dụng (không có offer)"
+    ],
+    "kenh_nhan": [
+      "Ứng dụng"
+    ],
+    "du_3_phan": "Không áp dụng (không có offer)"
+  }
+}

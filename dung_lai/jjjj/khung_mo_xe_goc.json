@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "id": "jjjj",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Ponnie Vietnam",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "RapidOCR đa vùng + Chuẩn hóa tiếng Việt",
+    "kich_thuoc_anh": "723x806"
+  },
+  "creative": {
+    "image_file": "jjjj.png",
+    "primary_text": "Dudctaitrg· Ai noi đứa trẻ hiểu chuyện mới co keo, con dta tre hu chẳng thể có quà? ... Xem thêm",
+    "headline": "Ponnie Vietnam",
+    "description": "Sån phäm/Dịch vụ",
+    "cta": "Mua ngay",
+    "display_link": null,
+    "text_in_image": "PONNIE | NGON NGAP THIT | DEAL NGAP TRAN | Naturehike | PONNIE | NGONN | NGAP THITTT",
+    "notes": "Trích xuất offline bằng RapidOCR đa vùng + Chuẩn hóa tiếng Việt"
+  },
+  "layer1": {
+    "topic": "food_beverage",
+    "sentiments": [
+      "cheerful",
+      "eager"
+    ],
+    "strategies": [
+      "Human",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Khám phá sản phẩm / bộ sưu tập từ Ponnie Vietnam",
+      "reason": "PONNIE | NGON NGAP THIT | DEAL NGAP TRAN | Naturehike | PONNIE | NGONN | NGAP THITTT"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Emotional Appeal"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Emotional Appeal"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Emotional Appeal"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "PONNIE | NGON NGAP THIT | DEAL NGAP TRAN | Naturehike | PONNIE | NGONN | NGAP THITTT",
+    "notes": "Phân tích rule offline (RapidOCR đa vùng + Chuẩn hóa tiếng Việt)"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "4:5 (dọc)",
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Trên-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Người dùng / sản phẩm nổi bật",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Mô tả tính năng"
+      }
+    },
+    "notes": "Tỷ lệ khung 4:5, trọng tâm Trên-Giữa"
+  },
+  "layer4": {
+    "has_offer": false,
+    "promise_types": [
+      "Không có offer"
+    ],
+    "promise_text": null,
+    "price": null,
+    "conditions": [
+      "Số lượng"
+    ],
+    "conditions_text": null,
+    "how_to_get": {
+      "channels": [
+        "Nút CTA"
+      ],
+      "cta_text": "Mua ngay",
+      "link": null
+    },
+    "completeness": "Không áp dụng (không có offer)",
+    "evidence": "Ponnie Vietnam",
+    "notes": "Trích xuất tự động từ OCR đa vùng + hình học"
+  }
+}

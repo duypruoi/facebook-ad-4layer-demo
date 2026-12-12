@@ -1,0 +1,74 @@
+{
+  "ngon_ngu_goc": "vi",
+  "lop1": {
+    "cam_xuc_nguoi_xem": [
+      "inspired",
+      "proud"
+    ],
+    "thu_phap_hinh_anh": [
+      "Literal",
+      "Human"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Authority",
+      "Social Impact",
+      "Concreteness"
+    ],
+    "chien_luoc_theo_o": {
+      "primary_text": [
+        "Authority",
+        "Social Impact",
+        "Concreteness"
+      ],
+      "headline": "not_visible",
+      "description": "not_visible",
+      "image": [
+        "Authority"
+      ]
+    }
+  },
+  "lop3": {
+    "dang": "Carousel",
+    "ti_le_khung": "Khác",
+    "kieu_bo_cuc": "Ảnh địa điểm / phong cảnh / sự kiện",
+    "thanh_phan": {
+      "logo": true,
+      "product": false,
+      "human": true,
+      "overlay_text": true
+    },
+    "vi_tri": {
+      "logo": "Không rõ",
+      "product": "Không có",
+      "text_block": "Trên-Giữa"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "o_chu": {
+      "primary_text": {
+        "vai_tro": "Kể chuyện / giới thiệu",
+        "do_dai": "Trung bình (3-5 dòng)"
+      },
+      "headline": {
+        "vai_tro": "Không thấy"
+      },
+      "description": {
+        "vai_tro": "Không thấy"
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": false,
+    "loai_uu_dai": [
+      "Học bổng / ưu đãi tổ chức"
+    ],
+    "loai_dieu_kien": [
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "kenh_nhan": [
+      "Không thấy"
+    ],
+    "du_3_phan": "Thiếu nhiều"
+  }
+}

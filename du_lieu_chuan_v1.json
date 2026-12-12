@@ -1,0 +1,1908 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "QC01",
+    "status": "reviewed",
+    "split": "tune",
+    "meta": {
+      "advertiser": "The Pizza Company Vietnam",
+      "language": "vi",
+      "library_id": "2329019197502964",
+      "start_date": "2026-10-10"
+    },
+    "creative": {
+      "image_file": "images/QC01.png",
+      "primary_text": "MUA 1 TẶNG 1 PIZZA - THỨ 3 & THỨ 4 HÀNG TUẦN! 🥳 Menu đủ vị từ Pizza Đặc Sản, Pizza Di Sản, Pizza Hải Sản, Pizza Truyền Thống rồi Pizza cho hội ăn chay luôn nè mấy \"Cốt\". 🍕 Thứ 3 & Thứ 4 hàng tuần: Mua 01 Pizza size M bất kỳ trở lên, TẶNG NGAY 01 Pizza Classic cùng cỡ (đế dày hoặc mỏng). 🔥 ĐẶC BIỆT: Nâng cấp Pizza tặng lên loại cao cấp hơn CHỈ TỪ 20.000VNĐ!...",
+      "headline": "MUA 1 TẶNG 1 PIZZA.ĐẶT HÀNG NGAY!",
+      "description": "MUA 1 TẶNG 1 PIZZA - THỨ 3 & THỨ 4 HÀNG TUẦN! (emoji) Đầy đủ topping cho mấy Cốt lựa chọ… (bị cắt)",
+      "cta": "Đặt hàng ng… (bị cắt)",
+      "display_link": "THEPIZZACOMPANY.VN",
+      "text_in_image": "THE PIZZA COMPANY; THỨ 3 - THỨ 4 VUI VẺ; MUA 1 TẶNG 1 X2 LỰA CHỌN; GIAO HÀNG NHANH 1900 6066 | THEPIZZACOMPANY.VN",
+      "notes": "Có nhiều phiên bản; headline và display link lấy từ phiên bản có display link THEPIZZACOMPANY.VN."
+    },
+    "layer1": {
+      "topic": "restaurant",
+      "sentiments": [
+        "eager",
+        "cheerful",
+        "thrifty"
+      ],
+      "strategies": [
+        "Literal"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "order a Pizza Company pizza on a Tuesday or Wednesday",
+        "reason": "you get a free Classic pizza of the same size"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Concreteness",
+        "Scarcity",
+        "Eager"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Concreteness",
+            "Scarcity"
+          ]
+        },
+        "headline": {
+          "status": "labeled",
+          "strategies": [
+            "Concreteness",
+            "Scarcity"
+          ]
+        },
+        "description": {
+          "status": "duplicate",
+          "strategies": []
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Scarcity",
+            "Eager"
+          ]
+        }
+      },
+      "hard_pairs": "Reciprocity / Concreteness (\"mua 1 tặng 1\" có điều kiện mua); Concreteness / Scarcity",
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "[PT] \"Mua 01 Pizza size M bất kỳ trở lên, tặng ngay 01 Pizza Classic cùng cỡ\"; \"THỨ 3 & THỨ 4 hàng tuần\"; \"CHỈ TỪ 20.000VNĐ\". [HL] \"MUA 1 TẶNG 1 PIZZA\". [ẢNH] nhãn \"THỨ 3 - THỨ 4 VUI VẺ\", ảnh pizza đầy topping.",
+      "notes": "Description lặp lại Primary Text/Headline nên không tính. Có phiên bản khác của quảng cáo (display link khác)."
+    },
+    "layer3": {
+      "format": "Ảnh đơn",
+      "aspect_ratio": "1:1 (vuông)",
+      "layout_type": "Chữ là chủ đạo",
+      "components": {
+        "logo": true,
+        "product": true,
+        "human": false,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Trên-Trái",
+        "product": "Toàn khung / trải đều",
+        "text_block": "Giữa-Giữa"
+      },
+      "focal_element": "Chữ lớn \"MUA 1 TẶNG 1\" ở giữa khung",
+      "text_ratio": "20-50%",
+      "text_fields": {
+        "primary": {
+          "role": "Nêu offer",
+          "length": "Trung bình (3-5 dòng)",
+          "truncated": "Có"
+        },
+        "headline": {
+          "role": "Nêu offer"
+        },
+        "description": {
+          "role": "Lặp lại ô khác"
+        }
+      },
+      "notes": "Kèm theo điều kiện mức tối thiểu mua (Pizza size M)."
+    },
+    "layer4": {
+      "has_offer": true,
+      "promise_types": [
+        "Mua 1 tặng 1 / tặng kèm"
+      ],
+      "promise_text": "Tặng 01 Pizza Classic cùng cỡ (đế dày hoặc mỏng); nâng cấp pizza tặng lên loại cao cấp",
+      "price": "Nâng cấp từ 20.000 VNĐ",
+      "conditions": [
+        "Mức tối thiểu mua",
+        "Thời gian"
+      ],
+      "conditions_text": "Mua 01 Pizza size M trở lên; Thứ 3 và Thứ 4 hàng tuần",
+      "how_to_get": {
+        "channels": [
+          "Nút CTA",
+          "Hotline"
+        ],
+        "cta_text": "Đặt hàng ng… (có thể là Đặt hàng ngay)",
+        "link": "1900 6066; thepizzacompany.vn"
+      },
+      "completeness": "Đủ",
+      "evidence": "[PT] \"Mua 01 Pizza size M bất kỳ trở lên, TẶNG NGAY 01 Pizza Classic cùng cỡ\"; \"Thứ 3 & Thứ 4 hàng tuần\"; \"CHỈ TỪ 20.000VNĐ\". [ẢNH] \"GIAO HÀNG NHANH 1900 6066 | THEPIZZACOMPANY.VN\".",
+      "notes": "Có phiên bản khác của quảng cáo (display link xanhsmngon.onelink.me)."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "QC02",
+    "status": "reviewed",
+    "split": "test",
+    "meta": {
+      "advertiser": "Burger King (suy từ logo)",
+      "language": "vi",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "images/QC02.png",
+      "primary_text": "Tự thưởng sau buổi tập hăng say... lại còn giao ngay tận cửa chỉ với 99.000Đ (Giá gốc 148.000Đ) cho 2 người:",
+      "headline": null,
+      "description": null,
+      "cta": null,
+      "display_link": null,
+      "text_in_image": "Tập cực căng? Nạp năng lượng cực đã!; King Delivery Combo 4 món 99.000đ; Combo gồm: 02 Burger tuỳ chọn & 02 Đồ uống (Burger Gà Phô Mai Xốt BBQ / Burger Bò Nướng Phô Mai / Burger Cá); Áp dụng khi đặt hàng qua Zalo Mini App Burger King / Hotline 1900 6960; Không áp dụng đồng thời với các chương trình khuyến mãi khác; Giá đã bao gồm VAT",
+      "notes": "Primary text là đoạn trích, chưa đủ; chưa thấy headline, description, CTA, display link."
+    },
+    "layer1": {
+      "topic": "restaurant",
+      "sentiments": [
+        "eager",
+        "active",
+        "thrifty"
+      ],
+      "strategies": [
+        "Literal",
+        "Human"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "order the 99,000đ Burger King delivery combo",
+        "reason": "it is cheaper than the original 148,000đ price and is delivered to your door"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Concreteness",
+        "Anchoring & Comparison",
+        "Active"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Anchoring & Comparison",
+            "Concreteness"
+          ]
+        },
+        "headline": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Active",
+            "Eager"
+          ]
+        }
+      },
+      "hard_pairs": "Active / Eager (ảnh)",
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "[PT] \"giao ngay tận cửa chỉ với 99.000Đ (Giá gốc 148.000Đ) cho 2 người\". [ẢNH] \"Tập cực căng? Nạp năng lượng cực đã!\", tạ tay; badge \"Combo 4 món 99.000đ\", ảnh burger cận cảnh.",
+      "notes": "HL, DS giữ theo ghi nhận None của bạn; nếu ảnh không có các ô này thì đổi thành Không thấy."
+    },
+    "layer3": {
+      "format": "Ảnh đơn",
+      "aspect_ratio": "4:5 (dọc)",
+      "layout_type": "Người cầm hoặc dùng sản phẩm",
+      "components": {
+        "logo": true,
+        "product": true,
+        "human": true,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Dưới-Trái",
+        "product": "Giữa-Giữa",
+        "text_block": "Trên-Giữa"
+      },
+      "focal_element": "Hai chiếc burger và ly nước ở giữa khung",
+      "text_ratio": "20-50%",
+      "text_fields": {
+        "primary": {
+          "role": "Nêu offer",
+          "length": "Trung bình (3-5 dòng)",
+          "truncated": "Không rõ"
+        },
+        "headline": {
+          "role": "Không thấy"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": null
+    },
+    "layer4": {
+      "has_offer": true,
+      "promise_types": [
+        "Giảm giá số tiền cố định"
+      ],
+      "promise_text": "Combo 4 món (02 burger tùy chọn và 02 đồ uống), giao tận nơi",
+      "price": "99.000đ (giá gốc 148.000đ)",
+      "conditions": [
+        "Kênh đặt hàng bắt buộc",
+        "Loại trừ khuyến mãi khác"
+      ],
+      "conditions_text": "Chỉ áp dụng khi đặt qua Zalo Mini App Burger King hoặc hotline; không áp dụng đồng thời với chương trình khuyến mãi khác; giá đã gồm VAT",
+      "how_to_get": {
+        "channels": [
+          "Ứng dụng",
+          "Hotline"
+        ],
+        "cta_text": null,
+        "link": "Zalo Mini App Burger King; 1900 6960"
+      },
+      "completeness": "Đủ",
+      "evidence": "[PT] \"99.000Đ (Giá gốc 148.000Đ) cho 2 người\". [ẢNH] \"Combo gồm: 02 Burger tuỳ chọn & 02 Đồ uống\"; \"Áp dụng khi đặt hàng qua Zalo Mini App Burger King / Hotline 1900 6960\"; \"Không áp dụng đồng thời với các chương trình khuyến mãi khác\".",
+      "notes": "Chữ nhỏ cuối ảnh đọc ước lượng; chữ nút CTA không thấy."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "QC03",
+    "status": "reviewed",
+    "split": "tune",
+    "meta": {
+      "advertiser": "The Choco",
+      "language": "vi",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "images/QC03.png",
+      "primary_text": "Ngày thu mơ màng tại cửa hàng Sô-cô-la ngọt ngào - The Choco Nguyễn Văn Trỗi! Cửa hàng sô-cô-la nhỏ xinh, nép mình tại \"con phố một chiều\" nổi bật với hương thơm từ những viên sô-cô-la tươi thủ công được tạo nên từ nguồn nguyên liệu hảo hạng. Chỉ một miếng thôi, bạn sẽ cảm nhận được sự khác biệt – từ độ mềm mịn đến hương vị bùng nổ, tan chảy ngay trong miệng.…",
+      "headline": null,
+      "description": null,
+      "cta": "Gửi tin nhắn (màu xám)",
+      "display_link": null,
+      "text_in_image": "The Choco; Vietnamese Chocolate Handmade (biển cửa hàng ở thẻ carousel)",
+      "notes": null
+    },
+    "layer1": {
+      "topic": "chocolate",
+      "sentiments": [
+        "eager",
+        "calm"
+      ],
+      "strategies": [
+        "Literal",
+        "Human"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "visit The Choco chocolate shop",
+        "reason": "its handmade chocolate melts in the mouth"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Eager",
+        "Trustworthiness"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Eager",
+            "Trustworthiness"
+          ]
+        },
+        "headline": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "none",
+          "strategies": []
+        }
+      },
+      "hard_pairs": "Trustworthiness / Concreteness",
+      "missing_label": true,
+      "wanted_label": "Kể chuyện / bối cảnh địa điểm (storytelling)",
+      "evidence": "[PT] \"hương vị bùng nổ, tan chảy ngay trong miệng\", \"độ mềm mịn\" (Eager); \"sô-cô-la tươi thủ công\", \"nguyên liệu hảo hạng\" (Trustworthiness).",
+      "notes": "Nhãn Empathy trong bản cũ không có trong bộ gốc nên đã quy về Eager. Quảng cáo chủ yếu kể về không khí và vị trí cửa hàng, không nhãn nào mô tả tốt phần này."
+    },
+    "layer3": {
+      "format": "Carousel",
+      "aspect_ratio": "4:5 (dọc)",
+      "layout_type": "Ảnh địa điểm / phong cảnh / sự kiện",
+      "components": {
+        "logo": true,
+        "product": false,
+        "human": true,
+        "overlay_text": false
+      },
+      "positions": {
+        "logo": "Không rõ",
+        "product": "Không có",
+        "text_block": "Không có"
+      },
+      "focal_element": "Mặt tiền cửa hàng ở thẻ đầu",
+      "text_ratio": "Không có chữ",
+      "text_fields": {
+        "primary": {
+          "role": "Kể chuyện / giới thiệu",
+          "length": "Dài (>5 dòng)",
+          "truncated": "Có"
+        },
+        "headline": {
+          "role": "Không thấy"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": "Carousel: chỉ mô tả thẻ đầu. Hình ảnh mang tính lifestyle/branding."
+    },
+    "layer4": {
+      "has_offer": false,
+      "promise_types": [
+        "Không có offer"
+      ],
+      "promise_text": "Giới thiệu cửa hàng sô-cô-la thủ công",
+      "price": null,
+      "conditions": [
+        "Không áp dụng (không có offer)"
+      ],
+      "conditions_text": null,
+      "how_to_get": {
+        "channels": [
+          "Nhắn tin"
+        ],
+        "cta_text": "Gửi tin nhắn (nút xám)",
+        "link": null
+      },
+      "completeness": "Không áp dụng (không có offer)",
+      "evidence": "[PT] giới thiệu cửa hàng, không nêu ưu đãi trong phần chữ thấy được.",
+      "notes": "Primary text bị cắt nên có thể còn thông tin."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "QC04",
+    "status": "reviewed",
+    "split": "tune",
+    "meta": {
+      "advertiser": "Eric coffee",
+      "language": "vi",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "images/QC04.png",
+      "primary_text": "Sỉ giảm 20k/1kg so với giá bán lẻ. Đi đơn từ 2kg (miễn ship) *Bảng giá lẻ* - Mã ĐẶC SẢN: (giống cà phê sẻ) : giá bán 205k/1kg. Đậm đà. Hậu ngọt lịm hương mê ly. Phù hợp cho cả pha phin và pha máy - Mã 1 ( đậm vị (emoji) đậm đà , đắng , thơm nhẹ . Giá bán 180/kg… (bị cắt)",
+      "headline": null,
+      "description": null,
+      "cta": "Gửi tin nhắn (màu xám)",
+      "display_link": null,
+      "text_in_image": null,
+      "notes": "Chữ trong ảnh: chữ nhỏ trên ly: không đọc rõ"
+    },
+    "layer1": {
+      "topic": "coffee",
+      "sentiments": [
+        "thrifty",
+        "eager"
+      ],
+      "strategies": [
+        "Literal",
+        "Human"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "buy coffee in bulk from Eric coffee (2kg or more)",
+        "reason": "wholesale price is 20k/kg cheaper and shipping is free"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Concreteness",
+        "Anchoring & Comparison",
+        "Overcoming Resistance"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Anchoring & Comparison",
+            "Concreteness",
+            "Overcoming Resistance"
+          ]
+        },
+        "headline": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "none",
+          "strategies": []
+        }
+      },
+      "hard_pairs": "Overcoming Resistance / Reciprocity (miễn ship)",
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "[PT] \"Sỉ giảm 20k/1kg so với giá bán lẻ\" (so sánh); \"giá bán 205k/1kg\", \"Đi đơn từ 2kg\" (cụ thể); \"(miễn ship)\" (hạ rào cản).",
+      "notes": "Ảnh (ly cà phê, hạt cà phê, cây sen đá) không thấy chiến lược rõ."
+    },
+    "layer3": {
+      "format": "Carousel",
+      "aspect_ratio": "4:5 (dọc)",
+      "layout_type": "Sản phẩm ở trung tâm",
+      "components": {
+        "logo": true,
+        "product": true,
+        "human": true,
+        "overlay_text": false
+      },
+      "positions": {
+        "logo": "Không rõ",
+        "product": "Giữa-Giữa",
+        "text_block": "Không có"
+      },
+      "focal_element": "Ly cà phê đá ở thẻ đầu",
+      "text_ratio": "Không có chữ",
+      "text_fields": {
+        "primary": {
+          "role": "Nêu offer",
+          "length": "Dài (>5 dòng)",
+          "truncated": "Có"
+        },
+        "headline": {
+          "role": "Không thấy"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": "Carousel: chỉ mô tả thẻ đầu. Có cả giảm tiền mặt và Freeship."
+    },
+    "layer4": {
+      "has_offer": true,
+      "promise_types": [
+        "Giảm giá số tiền cố định",
+        "Miễn phí vận chuyển"
+      ],
+      "promise_text": "Giá sỉ giảm 20k/1kg so với giá lẻ; miễn ship",
+      "price": "Đặc sản 205k/kg; Mã 1 180k/kg (giá lẻ)",
+      "conditions": [
+        "Mức tối thiểu mua"
+      ],
+      "conditions_text": "Đơn từ 2kg",
+      "how_to_get": {
+        "channels": [
+          "Nhắn tin"
+        ],
+        "cta_text": "Gửi tin nhắn",
+        "link": null
+      },
+      "completeness": "Đủ",
+      "evidence": "[PT] \"Sỉ giảm 20k/1kg so với giá bán lẻ. Đi đơn từ 2kg (miễn ship)\"; bảng giá lẻ.",
+      "notes": "Primary text bị cắt."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "QC05",
+    "status": "reviewed",
+    "split": "test",
+    "meta": {
+      "advertiser": "David Archy Clothing",
+      "language": "en",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "images/QC05.png",
+      "primary_text": "Longer leg length ensures no riding up, while the 3D Ultra U-pouch provides ample room without constraint. Embrace relaxation with one-piece clean-cut design, for 24/7 comfort. (emoji giỏ hàng) https://amzn.to/3PR174O #DavidArchy #davidarchyunderwear #comfortable #fashion #ootd #foryou #sa… (bị cắt)",
+      "headline": null,
+      "description": null,
+      "cta": "Mua ngay",
+      "display_link": "David Archy Clothing (dòng gạch chân; có thể là tên trang)",
+      "text_in_image": null,
+      "notes": "Chữ trong ảnh: không có chữ trong ảnh"
+    },
+    "layer1": {
+      "topic": "clothing",
+      "sentiments": [
+        "cheerful",
+        "fashionable",
+        "confident"
+      ],
+      "strategies": [
+        "Literal",
+        "Human"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "buy David Archy boxer briefs",
+        "reason": "they stay in place and feel comfortable all day"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Concreteness",
+        "Fashionable",
+        "Cheerful"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Concreteness",
+            "Fashionable"
+          ]
+        },
+        "headline": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Cheerful"
+          ]
+        }
+      },
+      "hard_pairs": "Cheerful / Active (ảnh)",
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "[PT] \"Longer leg length ensures no riding up\", \"3D Ultra U-pouch\", \"24/7 comfort\" (Concreteness); \"#fashion #ootd\" (Fashionable). [ẢNH] người mẫu tươi cười.",
+      "notes": "CTA \"Mua ngay\" là lệnh mua, không phải Foot in the door."
+    },
+    "layer3": {
+      "format": "Ảnh đơn",
+      "aspect_ratio": "4:5 (dọc)",
+      "layout_type": "Người cầm hoặc dùng sản phẩm",
+      "components": {
+        "logo": false,
+        "product": true,
+        "human": true,
+        "overlay_text": false
+      },
+      "positions": {
+        "logo": "Không có",
+        "product": "Giữa-Giữa",
+        "text_block": "Không có"
+      },
+      "focal_element": "Người mẫu nam ở giữa khung",
+      "text_ratio": "Không có chữ",
+      "text_fields": {
+        "primary": {
+          "role": "Mô tả tính năng",
+          "length": "Trung bình (3-5 dòng)",
+          "truncated": "Có"
+        },
+        "headline": {
+          "role": "Không thấy"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": "Có Link Website tích hợp trong text."
+    },
+    "layer4": {
+      "has_offer": false,
+      "promise_types": [
+        "Không có offer"
+      ],
+      "promise_text": "Giới thiệu sản phẩm",
+      "price": null,
+      "conditions": [
+        "Không áp dụng (không có offer)"
+      ],
+      "conditions_text": null,
+      "how_to_get": {
+        "channels": [
+          "Website"
+        ],
+        "cta_text": "Mua ngay",
+        "link": "amzn.to/… (link Amazon rút gọn trong primary text)"
+      },
+      "completeness": "Không áp dụng (không có offer)",
+      "evidence": "[PT] link \"amzn.to/…\"; nút \"Mua ngay\".",
+      "notes": "Ký tự cuối của link đọc chưa chắc."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "QC06",
+    "status": "reviewed",
+    "split": "tune",
+    "meta": {
+      "advertiser": "Shop Mộc Clothing",
+      "language": "vi",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "images/QC06.png",
+      "primary_text": "(emoji) Giá rẻ như cho #75K_1Quần / Mặc Là Mê - Chê Thì Trả Lại / (emoji) Mẫu quần Baggy siêu xinh / (emoji) Đủ size từ [ 30-90 kg ] / #quầndài #baggy #quầnnữ",
+      "headline": "Giảm 70% chỉ còn 75k/1Quần (dòng dưới video)",
+      "description": null,
+      "cta": "Gửi tin nhắn (màu xám)",
+      "display_link": null,
+      "text_in_image": null,
+      "notes": "Chữ trong ảnh: video; không đọc được chữ trong khung hình"
+    },
+    "layer1": {
+      "topic": "clothing",
+      "sentiments": [
+        "thrifty",
+        "feminine"
+      ],
+      "strategies": [
+        "Literal",
+        "Human"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "buy the baggy pants",
+        "reason": "they cost only 75k and you can return them if you dislike them"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Guarantees",
+        "Anchoring & Comparison",
+        "Concreteness"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Guarantees",
+            "Concreteness"
+          ]
+        },
+        "headline": {
+          "status": "labeled",
+          "strategies": [
+            "Anchoring & Comparison"
+          ]
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "none",
+          "strategies": []
+        }
+      },
+      "hard_pairs": "Guarantees / Overcoming Resistance",
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "[PT] \"Mặc Là Mê - Chê Thì Trả Lại\" (Guarantees); \"#75K_1Quần\", \"Đủ size từ 30-90 kg\" (Concreteness). [HL] \"Giảm 70% chỉ còn 75k/1Quần\" (so sánh với giá gốc).",
+      "notes": "Video: chỉ thấy khung hình đầu nên chưa đánh giá được lời thoại."
+    },
+    "layer3": {
+      "format": "Video",
+      "aspect_ratio": "9:16 (dọc đứng)",
+      "layout_type": "Người cầm hoặc dùng sản phẩm",
+      "components": {
+        "logo": false,
+        "product": true,
+        "human": true,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Không có",
+        "product": "Giữa-Giữa",
+        "text_block": "Không rõ"
+      },
+      "focal_element": "Người mặc quần baggy ở giữa khung (khung hình đầu)",
+      "text_ratio": "<20%",
+      "text_fields": {
+        "primary": {
+          "role": "Nêu offer",
+          "length": "Trung bình (3-5 dòng)",
+          "truncated": "Không rõ"
+        },
+        "headline": {
+          "role": "Nêu offer"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": "Video: chỉ mô tả khung hình đầu. Giảm 70% và cam kết trả lại."
+    },
+    "layer4": {
+      "has_offer": true,
+      "promise_types": [
+        "Giảm giá theo %",
+        "Bảo hành / hoàn trả"
+      ],
+      "promise_text": "Giảm 70%, còn 75k/quần; chê thì trả lại",
+      "price": "75.000đ/quần",
+      "conditions": [
+        "Không thấy điều kiện"
+      ],
+      "conditions_text": null,
+      "how_to_get": {
+        "channels": [
+          "Nhắn tin"
+        ],
+        "cta_text": "Gửi tin nhắn",
+        "link": null
+      },
+      "completeness": "Thiếu 1 phần",
+      "evidence": "[PT] \"Mặc Là Mê - Chê Thì Trả Lại\", \"#75K_1Quần\". [HL] \"Giảm 70% chỉ còn 75k/1Quần\".",
+      "notes": "Video: chưa biết lời thoại."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "QC07",
+    "status": "reviewed",
+    "split": "tune",
+    "meta": {
+      "advertiser": "Thế Giới Di Động / Điện máy Xanh (suy từ logo)",
+      "language": "vi",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "images/QC07.png",
+      "primary_text": "✅ Thu cũ đổi mới, trợ giá đến 5 triệu đồng ✅ Bảo hành 18 tháng ✅ Trả góp 0% lãi suất, trả trước chỉ từ 0 đồng ...",
+      "headline": null,
+      "description": null,
+      "cta": null,
+      "display_link": null,
+      "text_in_image": "thegioididong.com; Điện máy XANH; Hế lô \"XINH\" viên DEAL NGON DỮ!; REDMI Note 17 Series; Pin MAX. Bền MAX.; GIẢM ĐẾN 1.7 TRIỆU; Thu cũ đổi mới trợ giá đến 5 triệu; Bảo hành 18 Tháng; Trả trước 0đ; Trả chậm 0%",
+      "notes": "Chỉ thấy phần cuối primary text; chưa thấy tên trang, headline, CTA."
+    },
+    "layer1": {
+      "topic": "electronics",
+      "sentiments": [
+        "thrifty",
+        "persuaded"
+      ],
+      "strategies": [
+        "Literal",
+        "Human"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "buy a Redmi Note 17 at Thế Giới Di Động",
+        "reason": "you get up to 1.7 million off, trade-in support, an 18-month warranty and 0% installments"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Concreteness",
+        "Guarantees",
+        "Overcoming Resistance"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Concreteness",
+            "Guarantees",
+            "Overcoming Resistance"
+          ]
+        },
+        "headline": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Concreteness",
+            "Overcoming Resistance"
+          ]
+        }
+      },
+      "hard_pairs": "Anchoring & Comparison (\"giảm đến 1.7 triệu\") / Concreteness",
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "[PT] \"Giảm đến 1,7 triệu\", \"trợ giá đến 5 triệu đồng\" (Concreteness); \"Bảo hành 18 tháng\" (Guarantees); \"Trả góp 0%\" (Overcoming Resistance). [ẢNH] \"REDMI Note 17 Series\", \"Trả trước 0đ / Trả chậm 0%\".",
+      "notes": "HL và DS giữ theo nhãn Value Formulation của bản cũ (quy về Concreteness) nhưng CHƯA có trích dẫn: bạn bổ sung chữ của hai ô này."
+    },
+    "layer3": {
+      "format": "Ảnh đơn",
+      "aspect_ratio": "1:1 (vuông)",
+      "layout_type": "Chữ là chủ đạo",
+      "components": {
+        "logo": true,
+        "product": true,
+        "human": true,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Trên-Trái",
+        "product": "Giữa-Phải",
+        "text_block": "Giữa-Giữa"
+      },
+      "focal_element": "Chữ \"GIẢM ĐẾN 1.7 TRIỆU\"",
+      "text_ratio": "20-50%",
+      "text_fields": {
+        "primary": {
+          "role": "Nêu offer",
+          "length": "Dài (>5 dòng)",
+          "truncated": "Không rõ"
+        },
+        "headline": {
+          "role": "Không thấy"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": "Giảm 1.7 triệu, Thu cũ, Trả góp 0%. HL và DS theo nhãn trong bảng Lớp 2 của bạn, cần bổ sung chữ để xác nhận."
+    },
+    "layer4": {
+      "has_offer": true,
+      "promise_types": [
+        "Giảm giá số tiền cố định",
+        "Trả góp / trả sau",
+        "Bảo hành / hoàn trả"
+      ],
+      "promise_text": "Giảm đến 1,7 triệu; thu cũ đổi mới trợ giá đến 5 triệu; bảo hành 18 tháng; trả góp 0%",
+      "price": "Giảm đến 1.700.000đ; trợ giá đến 5.000.000đ",
+      "conditions": [
+        "Đối tượng / điều kiện tham gia"
+      ],
+      "conditions_text": "Thu cũ đổi mới cần có máy cũ; trả trước 0đ, trả chậm 0% lãi suất",
+      "how_to_get": {
+        "channels": [
+          "Không thấy"
+        ],
+        "cta_text": null,
+        "link": null
+      },
+      "completeness": "Thiếu 1 phần",
+      "evidence": "[PT] \"Giảm đến 1,7 triệu\", \"Thu cũ đổi mới, trợ giá đến 5 triệu đồng\", \"Bảo hành 18 tháng\", \"Trả góp 0% lãi suất\".",
+      "notes": "Ảnh bị cắt: không thấy CTA và nơi mua."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "QC08",
+    "status": "reviewed",
+    "split": "test",
+    "meta": {
+      "advertiser": "Greenwich Việt Nam",
+      "language": "vi",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "images/QC08.png",
+      "primary_text": "BỐN THÍ SINH CHUNG KẾT ĐƯỜNG LÊN ĐỈNH OLYMPIA 2026 NHẬN HỌC BỔNG 100% TỪ ĐẠI HỌC GREENWICH VÀ GREENWICH VIỆT NAM [Talent Empowerment | Chắp cánh tài năng trẻ] Năm thứ ba triển khai chương trình học bổng dành cho thí sinh Đường lên đỉnh Olympia, Đại học … (bị cắt)",
+      "headline": null,
+      "description": null,
+      "cta": null,
+      "display_link": null,
+      "text_in_image": "LỄ TRAO HỌC BỔNG OLYMPIA; Olympia Scholarship Award Ceremony; logo VTV3",
+      "notes": null
+    },
+    "layer1": {
+      "topic": "education",
+      "sentiments": [
+        "inspired",
+        "proud"
+      ],
+      "strategies": [
+        "Literal",
+        "Human"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "consider studying at Greenwich Vietnam",
+        "reason": "it supports young talents with scholarships"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Authority",
+        "Social Impact",
+        "Concreteness"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Authority",
+            "Social Impact",
+            "Concreteness"
+          ]
+        },
+        "headline": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Authority"
+          ]
+        }
+      },
+      "hard_pairs": "Authority / Trustworthiness",
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "[PT] \"ĐƯỜNG LÊN ĐỈNH OLYMPIA 2026\", \"Đại học Greenwich\" (Authority); \"Chắp cánh tài năng trẻ\" (Social Impact); \"HỌC BỔNG 100%\", \"BỐN THÍ SINH\" (Concreteness). [ẢNH] \"LỄ TRAO HỌC BỔNG OLYMPIA\", logo VTV3.",
+      "notes": "Quảng cáo kiểu truyền thông thương hiệu, không có offer bán hàng. HL, DS, CTA, display link không thấy trong ảnh."
+    },
+    "layer3": {
+      "format": "Carousel",
+      "aspect_ratio": "Khác",
+      "layout_type": "Ảnh địa điểm / phong cảnh / sự kiện",
+      "components": {
+        "logo": true,
+        "product": false,
+        "human": true,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Không rõ",
+        "product": "Không có",
+        "text_block": "Trên-Giữa"
+      },
+      "focal_element": "Nhóm người cầm bảng học bổng ở giữa",
+      "text_ratio": "20-50%",
+      "text_fields": {
+        "primary": {
+          "role": "Kể chuyện / giới thiệu",
+          "length": "Trung bình (3-5 dòng)",
+          "truncated": "Có"
+        },
+        "headline": {
+          "role": "Không thấy"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": "Carousel: chỉ mô tả thẻ đầu. Không có sản phẩm nên vị trí = Không có. Học bổng 100%, nút bấm không rõ ràng do carousel."
+    },
+    "layer4": {
+      "has_offer": false,
+      "promise_types": [
+        "Học bổng / ưu đãi tổ chức"
+      ],
+      "promise_text": "Học bổng 100% cho 4 thí sinh chung kết Đường lên đỉnh Olympia 2026 (thông tin sự kiện, không phải ưu đãi mở cho công chúng)",
+      "price": "Học bổng 100%",
+      "conditions": [
+        "Đối tượng / điều kiện tham gia"
+      ],
+      "conditions_text": "Dành cho thí sinh chung kết Olympia 2026; chương trình năm thứ ba",
+      "how_to_get": {
+        "channels": [
+          "Không thấy"
+        ],
+        "cta_text": null,
+        "link": null
+      },
+      "completeness": "Thiếu nhiều",
+      "evidence": "[PT] \"NHẬN HỌC BỔNG 100% TỪ ĐẠI HỌC GREENWICH...\".",
+      "notes": "Quảng cáo truyền thông thương hiệu; học bổng không phải giảm giá."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "QC09",
+    "status": "reviewed",
+    "split": "tune",
+    "meta": {
+      "advertiser": "TADA Cambodia",
+      "language": "km",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "images/QC09.png",
+      "primary_text": null,
+      "headline": null,
+      "description": null,
+      "cta": "Đặt ngay",
+      "display_link": "TADA Cambodia (dòng gạch chân, có thể là tên trang)",
+      "text_in_image": "TADA; tiêu đề tiếng Khmer có \"5KM\"; ba mức giá 4,200 / 7,000 / 13,000 (ký hiệu tiền đọc chưa chắc); mô tả ngắn từng loại phương tiện",
+      "notes": "Primary text tiếng Khmer chưa dịch; ý chính: so sánh việc đi 5km bằng xe máy, tuk-tuk, ô tô và kèm link tải ứng dụng TADA."
+    },
+    "layer1": {
+      "topic": "other_service",
+      "sentiments": [
+        "educated",
+        "thrifty"
+      ],
+      "strategies": [
+        "Literal"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "use the TADA app for your 5km trip",
+        "reason": "it lets you compare moto-taxi, tuk-tuk and car prices"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Concreteness",
+        "Anchoring & Comparison"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Unclear"
+          ]
+        },
+        "headline": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Concreteness",
+            "Anchoring & Comparison"
+          ]
+        }
+      },
+      "hard_pairs": "Anchoring & Comparison / Concreteness",
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "[ẢNH] ba mức giá (4,200 / 7,000 / 13,000, ký hiệu tiền đọc chưa chắc), \"5KM\", so sánh xe máy - tuk-tuk - ô tô. [PT] tiếng Khmer, chưa dịch.",
+      "notes": "Primary Text tiếng Khmer chưa dịch nên để Unclear. Cần dịch rồi gán lại, và hỏi thầy có giữ quảng cáo ngôn ngữ này không."
+    },
+    "layer3": {
+      "format": "Ảnh đơn",
+      "aspect_ratio": "4:5 (dọc)",
+      "layout_type": "Chia đôi / so sánh / lưới nhiều mục",
+      "components": {
+        "logo": true,
+        "product": true,
+        "human": false,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Trên-Trái",
+        "product": "Toàn khung / trải đều",
+        "text_block": "Trên-Giữa"
+      },
+      "focal_element": "Ba thẻ giá của ba loại phương tiện",
+      "text_ratio": ">50%",
+      "text_fields": {
+        "primary": {
+          "role": "Khác",
+          "length": "Trung bình (3-5 dòng)",
+          "truncated": "Có"
+        },
+        "headline": {
+          "role": "Không thấy"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": "Chữ Khmer chưa dịch. Giá hiển thị bằng tiếng Khmer, có Link app. Primary text tiếng Khmer chưa dịch."
+    },
+    "layer4": {
+      "has_offer": false,
+      "promise_types": [
+        "Không có offer"
+      ],
+      "promise_text": "Bảng giá chuyến đi 5km: 4,200 / 7,000 / 13,000 (xe máy / tuk-tuk / ô tô; ký hiệu tiền đọc chưa chắc)",
+      "price": null,
+      "conditions": [
+        "Không áp dụng (không có offer)"
+      ],
+      "conditions_text": null,
+      "how_to_get": {
+        "channels": [
+          "Ứng dụng"
+        ],
+        "cta_text": "Đặt ngay",
+        "link": "Link ứng dụng TADA (app.link)"
+      },
+      "completeness": "Không áp dụng (không có offer)",
+      "evidence": "[ẢNH] ba mức giá và \"5KM\".",
+      "notes": "Chỉ là bảng giá, không thấy giảm giá; chữ Khmer chưa dịch."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "QC10",
+    "status": "reviewed",
+    "split": "test",
+    "meta": {
+      "advertiser": "Xinhua Culture&Travel",
+      "language": "en",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "images/QC10.png",
+      "primary_text": "Discover the beautiful places and diversified culture. Like us on Facebook.",
+      "headline": null,
+      "description": null,
+      "cta": "Thích Trang (bị cắt: \"Thích Tra…\")",
+      "display_link": "Xinhua Culture&Travel (Media/news company, 27.051.847 người thích)",
+      "text_in_image": null,
+      "notes": "Chữ trong ảnh: không có chữ trong ảnh"
+    },
+    "layer1": {
+      "topic": "media",
+      "sentiments": [
+        "creative",
+        "fashionable"
+      ],
+      "strategies": [
+        "Literal"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "like the Xinhua Culture&Travel page",
+        "reason": "you will discover beautiful places and diverse culture"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Foot in the door",
+        "Creative"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Foot in the door"
+          ]
+        },
+        "headline": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Creative"
+          ]
+        }
+      },
+      "hard_pairs": "Creative / Fashionable",
+      "missing_label": true,
+      "wanted_label": "Nhãn cho quảng cáo tăng lượt thích trang / truyền thông",
+      "evidence": "[PT] \"Like us on Facebook\" (Foot in the door). [Chân QC] \"27.051.847 người thích\" (Social Proof, thông tin của trang). [ẢNH] giày vải họa tiết sặc sỡ độc đáo (Creative).",
+      "notes": "Bản cũ gán Social Proof cho Description nhưng số lượt thích nằm ở chân quảng cáo, không phải ô Description; đã chuyển sang Tổng thể."
+    },
+    "layer3": {
+      "format": "Ảnh đơn",
+      "aspect_ratio": "1:1 (vuông)",
+      "layout_type": "Sản phẩm ở trung tâm",
+      "components": {
+        "logo": false,
+        "product": true,
+        "human": false,
+        "overlay_text": false
+      },
+      "positions": {
+        "logo": "Không có",
+        "product": "Giữa-Giữa",
+        "text_block": "Không có"
+      },
+      "focal_element": "Chiếc giày vải họa tiết ở giữa",
+      "text_ratio": "Không có chữ",
+      "text_fields": {
+        "primary": {
+          "role": "Kêu gọi hành động",
+          "length": "Ngắn (<3 dòng)",
+          "truncated": "Không"
+        },
+        "headline": {
+          "role": "Không thấy"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": "Ảnh giày không thấy logo (avatar trang không tính). Nút Like Page (Thích trang)."
+    },
+    "layer4": {
+      "has_offer": false,
+      "promise_types": [
+        "Không có offer"
+      ],
+      "promise_text": "Kêu gọi thích trang",
+      "price": null,
+      "conditions": [
+        "Không áp dụng (không có offer)"
+      ],
+      "conditions_text": null,
+      "how_to_get": {
+        "channels": [
+          "Nút CTA"
+        ],
+        "cta_text": "Thích Trang",
+        "link": "Xinhua Culture&Travel (tên trang)"
+      },
+      "completeness": "Không áp dụng (không có offer)",
+      "evidence": "[PT] \"Like us on Facebook\".",
+      "notes": "Mục tiêu là tăng lượt thích trang."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "QC11",
+    "status": "reviewed",
+    "split": "tune",
+    "meta": {
+      "advertiser": "Study in India",
+      "language": "en",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "images/QC11.png",
+      "primary_text": "Get India Visa Online!",
+      "headline": "Explore Educational destinations across India.",
+      "description": "Authorized Portal for Visa Application to India Indianvisaonline.gov.in. All foreign nationals entering India are required to possess a valid international travel document i… (bị cắt)",
+      "cta": "Learn More",
+      "display_link": null,
+      "text_in_image": "Ministry of Education; STUDY IN INDIA; YOUR FUTURE STARTS HERE; Where knowledge meets opportunity and ambition meets innovation; World Class Education; Global Exposure; English as the Medium of Instruction; Industry-Focused Programs; Affordable Education & Living; Career Opportunities; Build your future in a country where tradition meets innovation; Apply now: www.studyinindia.gov.in",
+      "notes": null
+    },
+    "layer1": {
+      "topic": "education",
+      "sentiments": [
+        "inspired",
+        "educated"
+      ],
+      "strategies": [
+        "Literal",
+        "Human"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "explore studying in India through the official portal",
+        "reason": "it offers affordable education and career opportunities"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Authority",
+        "Trustworthiness",
+        "Cheerful"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "none",
+          "strategies": []
+        },
+        "headline": {
+          "status": "none",
+          "strategies": []
+        },
+        "description": {
+          "status": "labeled",
+          "strategies": [
+            "Authority",
+            "Trustworthiness"
+          ]
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Authority",
+            "Cheerful"
+          ]
+        }
+      },
+      "hard_pairs": "Authority / Trustworthiness",
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "[DS] \"Authorized Portal for Visa Application\", \"Indianvisaonline.gov.in\". [ẢNH] logo \"Ministry of Education\", \"STUDY IN INDIA\"; sinh viên tươi cười.",
+      "notes": "Primary \"Get India Visa Online!\" chưa đủ bằng chứng để gán Foot in the door nên để None; bạn kiểm tra lại. Primary nói về visa còn hình nói về du học."
+    },
+    "layer3": {
+      "format": "Ảnh đơn",
+      "aspect_ratio": "1:1 (vuông)",
+      "layout_type": "Chữ là chủ đạo",
+      "components": {
+        "logo": true,
+        "product": false,
+        "human": true,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Trên-Trái",
+        "product": "Không có",
+        "text_block": "Trên-Trái"
+      },
+      "focal_element": "Chữ \"STUDY IN INDIA\" và hai sinh viên",
+      "text_ratio": ">50%",
+      "text_fields": {
+        "primary": {
+          "role": "Kêu gọi hành động",
+          "length": "Ngắn (<3 dòng)",
+          "truncated": "Không"
+        },
+        "headline": {
+          "role": "Kêu gọi hành động"
+        },
+        "description": {
+          "role": "Kể chuyện / giới thiệu"
+        }
+      },
+      "notes": "Không có sản phẩm nên vị trí = Không có. Yêu cầu tài liệu hợp lệ để nhập cảnh."
+    },
+    "layer4": {
+      "has_offer": false,
+      "promise_types": [
+        "Không có offer"
+      ],
+      "promise_text": "Giới thiệu cổng thông tin du học và xin visa Ấn Độ",
+      "price": null,
+      "conditions": [
+        "Không áp dụng (không có offer)"
+      ],
+      "conditions_text": null,
+      "how_to_get": {
+        "channels": [
+          "Website"
+        ],
+        "cta_text": "Learn More",
+        "link": "studyinindia.gov.in; Indianvisaonline.gov.in"
+      },
+      "completeness": "Không áp dụng (không có offer)",
+      "evidence": "[ẢNH] \"Apply now: www.studyinindia.gov.in\". [DS] \"Authorized Portal for Visa Application...\".",
+      "notes": "Yêu cầu tài liệu nhập cảnh là quy định visa, không phải điều kiện của ưu đãi."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "QC12",
+    "status": "reviewed",
+    "split": "tune",
+    "meta": {
+      "advertiser": "Khu Du Lịch Sinh Thái Khe Nước Lạnh - Quảng Bình",
+      "language": "vi",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "images/QC12.png",
+      "primary_text": "Giữa Trường Xuân, huyện Quảng Ninh hoang sơ, Khe Nước Lạnh hiện ra như một bức tranh không vẽ bằng màu, mà bằng nước suối, bóng cây và tiếng gió. Nơi đây khiến con người lùi lại một bước để nghe rừng thở, nhìn nước chảy và thấy chính mình trong sự yên tĩnh. Khe Nước Lạnh không \"quy hoạch\" lại thiên nhiên mà để thiên nhiên trở thành điểm tựa cho con người. ---…",
+      "headline": null,
+      "description": null,
+      "cta": "Gửi tin nhắn (màu xám)",
+      "display_link": null,
+      "text_in_image": "VIETNAM (watermark trong video)",
+      "notes": null
+    },
+    "layer1": {
+      "topic": "travel",
+      "sentiments": [
+        "calm",
+        "amazed"
+      ],
+      "strategies": [
+        "Literal"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "visit the Khe Nước Lạnh eco-tourism area",
+        "reason": "it offers a quiet escape into untouched nature"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Amazed",
+        "Creative"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Creative"
+          ]
+        },
+        "headline": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Amazed"
+          ]
+        }
+      },
+      "hard_pairs": "Amazed / Creative",
+      "missing_label": true,
+      "wanted_label": "Gợi bình yên, thư giãn, hòa mình thiên nhiên",
+      "evidence": "[PT] \"một bức tranh không vẽ bằng màu, mà bằng nước suối, bóng cây và tiếng gió\" (Creative, ẩn dụ). [ẢNH] video toàn cảnh khe suối giữa rừng (Amazed).",
+      "notes": "Nhãn Empathy trong bản cũ không có trong bộ gốc nên quy về Creative; ý chính của quảng cáo (yên tĩnh giữa thiên nhiên) không có nhãn riêng."
+    },
+    "layer3": {
+      "format": "Video",
+      "aspect_ratio": "9:16 (dọc đứng)",
+      "layout_type": "Ảnh địa điểm / phong cảnh / sự kiện",
+      "components": {
+        "logo": true,
+        "product": true,
+        "human": false,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Trên-Trái",
+        "product": "Giữa-Giữa",
+        "text_block": "Trên-Trái"
+      },
+      "focal_element": "Dòng suối giữa rừng (khung hình đầu)",
+      "text_ratio": "<20%",
+      "text_fields": {
+        "primary": {
+          "role": "Kể chuyện / giới thiệu",
+          "length": "Trung bình (3-5 dòng)",
+          "truncated": "Có"
+        },
+        "headline": {
+          "role": "Không thấy"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": "Video: chỉ mô tả khung hình đầu. Nút Play video ở giữa."
+    },
+    "layer4": {
+      "has_offer": false,
+      "promise_types": [
+        "Không có offer"
+      ],
+      "promise_text": "Giới thiệu khu du lịch sinh thái",
+      "price": null,
+      "conditions": [
+        "Không áp dụng (không có offer)"
+      ],
+      "conditions_text": null,
+      "how_to_get": {
+        "channels": [
+          "Nhắn tin"
+        ],
+        "cta_text": "Gửi tin nhắn (nút xám)",
+        "link": null
+      },
+      "completeness": "Không áp dụng (không có offer)",
+      "evidence": "[PT] mô tả cảnh quan, không nêu ưu đãi trong phần thấy được.",
+      "notes": "Primary text bị cắt."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "QC13",
+    "status": "reviewed",
+    "split": "test",
+    "meta": {
+      "advertiser": "Repossessed Cars",
+      "language": "en",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "images/QC13.png",
+      "primary_text": "Buy Car Pay Later (emoji xe, chìa khóa) Interested in finding out how it all works? Discover more!",
+      "headline": "Buy Car Pay Later (emoji) … (bị cắt, mỗi thẻ)",
+      "description": null,
+      "cta": "Learn More",
+      "display_link": "QUICKKEYZ.COM",
+      "text_in_image": null,
+      "notes": "Chữ trong ảnh: chữ trên xe: biển số, \"CLS 63\"; không phải chữ quảng cáo"
+    },
+    "layer1": {
+      "topic": "cars",
+      "sentiments": [
+        "thrifty",
+        "alert"
+      ],
+      "strategies": [
+        "Literal"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "find out how to buy a repossessed car and pay later",
+        "reason": "you can buy a car now and pay later"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Overcoming Resistance",
+        "Foot in the door"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Overcoming Resistance",
+            "Foot in the door"
+          ]
+        },
+        "headline": {
+          "status": "labeled",
+          "strategies": [
+            "Overcoming Resistance"
+          ]
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "none",
+          "strategies": []
+        }
+      },
+      "hard_pairs": "Overcoming Resistance / Foot in the door",
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "[PT] \"Buy Car Pay Later\" (Overcoming Resistance); \"Interested in finding out how it all works? Discover more!\" (Foot in the door). [HL] \"Buy Car Pay Later\".",
+      "notes": "Ảnh (xe bám bụi) không thấy chiến lược rõ."
+    },
+    "layer3": {
+      "format": "Carousel",
+      "aspect_ratio": "Khác",
+      "layout_type": "Sản phẩm ở trung tâm",
+      "components": {
+        "logo": false,
+        "product": true,
+        "human": false,
+        "overlay_text": false
+      },
+      "positions": {
+        "logo": "Không có",
+        "product": "Giữa-Giữa",
+        "text_block": "Không có"
+      },
+      "focal_element": "Chiếc xe bám bụi ở thẻ đầu",
+      "text_ratio": "Không có chữ",
+      "text_fields": {
+        "primary": {
+          "role": "Kêu gọi hành động",
+          "length": "Ngắn (<3 dòng)",
+          "truncated": "Không"
+        },
+        "headline": {
+          "role": "Nêu offer"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": "Carousel: chỉ mô tả thẻ đầu. Buy Car Pay Later."
+    },
+    "layer4": {
+      "has_offer": true,
+      "promise_types": [
+        "Trả góp / trả sau"
+      ],
+      "promise_text": "Mua xe, trả sau",
+      "price": null,
+      "conditions": [
+        "Không thấy điều kiện"
+      ],
+      "conditions_text": null,
+      "how_to_get": {
+        "channels": [
+          "Website"
+        ],
+        "cta_text": "Learn More",
+        "link": "quickkeyz.com"
+      },
+      "completeness": "Thiếu 1 phần",
+      "evidence": "[PT] \"Buy Car Pay Later\".",
+      "notes": "Điều kiện trả sau chưa nêu trong phần thấy được."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "QC14",
+    "status": "reviewed",
+    "split": "tune",
+    "meta": {
+      "advertiser": "Evans Automotive Group",
+      "language": "en",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "images/QC14.png",
+      "primary_text": "Quality Used Cars In Canandaigua, NY",
+      "headline": "We Got The Trucks!!!",
+      "description": "Let Evans Automotive Group show you how easy it is to buy a quality used car in Canandaigua. We believe fair prices, superior service, and treating customers right… (bị cắt)",
+      "cta": "Xem chi tiết",
+      "display_link": "EVANSAUTOS.COM",
+      "text_in_image": "EVANS AUTOMOTIVE GROUP; Thank You; Brendon & Aleida; www.EvansAutos.com",
+      "notes": null
+    },
+    "layer1": {
+      "topic": "cars",
+      "sentiments": [
+        "grateful",
+        "confident"
+      ],
+      "strategies": [
+        "Literal",
+        "Human"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "buy a used truck from Evans Automotive Group",
+        "reason": "they promise fair prices and good service"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Social Proof",
+        "Trustworthiness",
+        "Overcoming Resistance"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "none",
+          "strategies": []
+        },
+        "headline": {
+          "status": "none",
+          "strategies": []
+        },
+        "description": {
+          "status": "labeled",
+          "strategies": [
+            "Trustworthiness",
+            "Overcoming Resistance"
+          ]
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Social Proof"
+          ]
+        }
+      },
+      "hard_pairs": "Social Proof / Social Identity; Trustworthiness / Guarantees",
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "[DS] \"We believe fair prices, superior service, and treating customers right\" (Trustworthiness); \"show you how easy it is to buy\" (Overcoming Resistance). [ẢNH] khách hàng thật kèm \"Thank You Brendon & Aleida\" (Social Proof).",
+      "notes": "Bản cũ gán Guarantees nhưng đây là lời khẳng định, không có cam kết hoàn tiền hay bảo hành."
+    },
+    "layer3": {
+      "format": "Ảnh đơn",
+      "aspect_ratio": "1:1 (vuông)",
+      "layout_type": "Người cầm hoặc dùng sản phẩm",
+      "components": {
+        "logo": true,
+        "product": true,
+        "human": true,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Trên-Trái",
+        "product": "Giữa-Giữa",
+        "text_block": "Toàn khung / trải đều"
+      },
+      "focal_element": "Xe bán tải trắng và hai khách hàng",
+      "text_ratio": "20-50%",
+      "text_fields": {
+        "primary": {
+          "role": "Kể chuyện / giới thiệu",
+          "length": "Trung bình (3-5 dòng)",
+          "truncated": "Không"
+        },
+        "headline": {
+          "role": "Kể chuyện / giới thiệu"
+        },
+        "description": {
+          "role": "Kể chuyện / giới thiệu"
+        }
+      },
+      "notes": "Quảng bá thương hiệu uy tín."
+    },
+    "layer4": {
+      "has_offer": false,
+      "promise_types": [
+        "Không có offer"
+      ],
+      "promise_text": "Giới thiệu xe cũ chất lượng; nhấn mạnh giá hợp lý (không nêu giá)",
+      "price": null,
+      "conditions": [
+        "Không áp dụng (không có offer)"
+      ],
+      "conditions_text": null,
+      "how_to_get": {
+        "channels": [
+          "Website"
+        ],
+        "cta_text": "Xem chi tiết",
+        "link": "evansautos.com"
+      },
+      "completeness": "Không áp dụng (không có offer)",
+      "evidence": "[PT] \"Quality Used Cars In Canandaigua, NY\". [HL] \"We Got The Trucks!!!\".",
+      "notes": "Description bị cắt."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "id": "QC15",
+    "status": "reviewed",
+    "split": "tune",
+    "meta": {
+      "advertiser": "XSA Software",
+      "language": "en",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "images/QC15.png",
+      "primary_text": "Police Simulator Game",
+      "headline": "Police Simulator Game",
+      "description": null,
+      "cta": "Tải xuống",
+      "display_link": "ITUNES.APPLE.COM",
+      "text_in_image": null,
+      "notes": "Chữ trong ảnh: giao diện trò chơi, chữ rất nhỏ: \"Choose an Action\" và các biểu tượng"
+    },
+    "layer1": {
+      "topic": "game",
+      "sentiments": [
+        "active",
+        "alert"
+      ],
+      "strategies": [
+        "Literal"
+      ],
+      "symbolism": [],
+      "action_reason": {
+        "action": "download the Police Simulator game",
+        "reason": "it lets you play a realistic police role"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Concreteness",
+        "Active"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "none",
+          "strategies": []
+        },
+        "headline": {
+          "status": "duplicate",
+          "strategies": []
+        },
+        "description": {
+          "status": "not_visible",
+          "strategies": []
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Concreteness",
+            "Active"
+          ]
+        }
+      },
+      "hard_pairs": "Concreteness / Active",
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "[ẢNH] ảnh chụp màn hình trò chơi (cảnh cảnh sát, bản đồ, \"Choose an Action\").",
+      "notes": "Gần như không có chữ; có thể chọn Unclear nếu bạn thấy dấu hiệu chưa đủ. \"ITUNES.APPLE.COM\" là nền tảng tải ứng dụng, không gán Authority."
+    },
+    "layer3": {
+      "format": "Ảnh đơn",
+      "aspect_ratio": "1.91:1 (ngang)",
+      "layout_type": "Ảnh chụp màn hình giao diện",
+      "components": {
+        "logo": false,
+        "product": true,
+        "human": false,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Không có",
+        "product": "Giữa-Giữa",
+        "text_block": "Toàn khung / trải đều"
+      },
+      "focal_element": "Cảnh sát bên chiếc xe đen ở giữa",
+      "text_ratio": "<20%",
+      "text_fields": {
+        "primary": {
+          "role": "Kể chuyện / giới thiệu",
+          "length": "Ngắn (<3 dòng)",
+          "truncated": "Không"
+        },
+        "headline": {
+          "role": "Lặp lại ô khác"
+        },
+        "description": {
+          "role": "Không thấy"
+        }
+      },
+      "notes": "Chữ trong ảnh là giao diện trò chơi, rất nhỏ. Nút Tải xuống ứng dụng."
+    },
+    "layer4": {
+      "has_offer": false,
+      "promise_types": [
+        "Không có offer"
+      ],
+      "promise_text": "Tải trò chơi",
+      "price": null,
+      "conditions": [
+        "Không áp dụng (không có offer)"
+      ],
+      "conditions_text": null,
+      "how_to_get": {
+        "channels": [
+          "Ứng dụng"
+        ],
+        "cta_text": "Tải xuống",
+        "link": "itunes.apple.com"
+      },
+      "completeness": "Không áp dụng (không có offer)",
+      "evidence": "[HL] \"Police Simulator Game\"; nút \"Tải xuống\".",
+      "notes": "Không thấy giá hay ưu đãi."
+    }
+  }
+]

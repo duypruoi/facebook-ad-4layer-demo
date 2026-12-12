@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0",
+  "id": "té",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Trang Duong Group Tự Học IELTS 8.0",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "366x636",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 73,
+        "so_ky_tu": 360,
+        "so_doan": 1,
+        "cac_doan": [
+          "ID Lưu: 1055219423373010 ĐỪNG TÓN TIÈN ĐKI KHOÁ IELTS 6.5+ CUA STUDY4 MÁY BAN ƠI Đúng phục mấy thánh chua học mà phán z đó. Là 1 real user bò ra gần 2 cuđế học full 4 kỹ năng ở đây và thỉ được 6.5 sau 6 tháng (base 5.0) Mình sẽ review chi tiết khoá cho mn tự càm nhận và có cái nhìn rố nhất nhé >>Link khoá: https: /study4 com/Ip/combo-4kn-ielts-intensive-v2I_"
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 7,
+        "so_ky_tu": 34,
+        "so_doan": 1,
+        "cac_doan": [
+          "Tăng 2+ Band IELTS chỉ với 3k/ngày"
+        ]
+      },
+      "description": {
+        "co_chu": true,
+        "so_tu": 10,
+        "so_ky_tu": 40,
+        "so_doan": 1,
+        "cac_doan": [
+          "Khóa học phù hop vỚỉ các bạn từ band 4.0"
+        ]
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 13,
+        "so_doan": 1,
+        "cac_doan": [
+          "Tìm Hiểu Thêm"
+        ]
+      },
+      "display_link": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 38,
+        "so_ky_tu": 205,
+        "so_doan": 9,
+        "cac_doan": [
+          "IELTS",
+          "INTENSIVE",
+          "1.525.0o0đ",
+          "hoc mà chưa biết hiệu quà và chất lượng sao 2??",
+          "Ai học rồi cho mÌnh xin review thực tế về khoá này với",
+          "COMBO",
+          "king Ưu đẵi đặc biệt tháng 6/2025:",
+          "tcning Iheo",
+          "StuoYs"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "té.png",
+    "primary_text": "ID Lưu: 1055219423373010 ĐỪNG TÓN TIÈN ĐKI KHOÁ IELTS 6.5+ CUA STUDY4 MÁY BAN ƠI Đúng phục mấy thánh chua học mà phán z đó. Là 1 real user bò ra gần 2 cuđế học full 4 kỹ năng ở đây và thỉ được 6.5 sau 6 tháng (base 5.0) Mình sẽ review chi tiết khoá cho mn tự càm nhận và có cái nhìn rố nhất nhé >>Link khoá: https: /study4 com/Ip/combo-4kn-ielts-intensive-v2I_",
+    "headline": "Tăng 2+ Band IELTS chỉ với 3k/ngày",
+    "description": "Khóa học phù hop vỚỉ các bạn từ band 4.0",
+    "cta": "Tìm Hiểu Thêm",
+    "display_link": null,
+    "text_in_image": "IELTS | INTENSIVE | 1.525.0o0đ | hoc mà chưa biết hiệu quà và chất lượng sao 2?? | Ai học rồi cho mÌnh xin review thực tế về khoá này với | COMBO | king Ưu đẵi đặc biệt tháng 6/2025: | tcning Iheo | StuoYs",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en)"
+  },
+  "layer1": {
+    "topic": "shopping",
+    "sentiments": [
+      "loving",
+      "cheerful"
+    ],
+    "strategies": [
+      "Contrast",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Tìm Hiểu Thêm",
+      "reason": "IELTS"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Reciprocity",
+      "Scarcity"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "IELTS | INTENSIVE | 1.525.0o0đ | hoc mà chưa biết hiệu quà và chất lượng sao 2?? | Ai học rồi cho mÌnh xin review thực tế về khoá này với | COMBO | king Ưu đẵi ",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "1:1 (vuông)",
+    "layout_type": "Chữ là chủ đạo",
+    "visual_style": "Bố cục chữ là chủ đạo với bảng màu chủ đạo #C5C2BA, #E2E2D7, #410E0E",
+    "color_palette": [
+      "#C5C2BA",
+      "#E2E2D7",
+      "#410E0E"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Trên-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Khối tiêu đề & sản phẩm trung tâm",
+    "text_ratio": ">50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Dài (>5 dòng)",
+        "truncated": "Không"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Mô tả tính năng"
+      }
+    },
+    "notes": "Tỷ lệ khung 1:1, trọng tâm Trên-Giữa"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Mua 1 tặng 1 / tặng kèm",
+      "Giá đặc biệt / bảng giá"
+    ],
+    "promise_text": "IELTS",
+    "price": "3k",
+    "conditions": [
+      "Thời gian"
+    ],
+    "conditions_text": "Áp dụng theo điều kiện nêu trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Website"
+      ],
+      "cta_text": "Tìm Hiểu Thêm",
+      "link": null
+    },
+    "completeness": "Đủ",
+    "evidence": "Tăng 2+ Band IELTS chỉ với 3k/ngày",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "QC_TEST1_MOI",
+  "nguon": "QC_TEST1",
+  "phuong_an": 1,
+  "san_pham": "Mỳ Omachi",
+  "creative": {
+    "primary_text": "Nhận ngay ưu đãi giảm 25% cho thùng mỳ Omachi vị sốt bò hầm khi đặt mua trực tuyến trước 12h hôm nay!",
+    "headline": "Giảm 25% Omachi hôm nay",
+    "description": "Thưởng thức hương vị mỳ khoai tây thơm ngon chuẩn vị và tiết kiệm ngay chi phí.",
+    "cta": "Mua ngay",
+    "display_link": "omachi.vn",
+    "text_in_image": [
+      "GIẢM 25%",
+      "CHỈ HÔM NAY",
+      "MỲ OMACHI KHOAI TÂY"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Một người dùng đang vui vẻ cầm gói mỳ Omachi khoai tây",
+    "phong_cach": "Ảnh chụp thực tế, sáng sủa, sắc nét",
+    "mau_sac": "Đỏ, vàng và cam chủ đạo",
+    "ghi_chu_bo_cuc": "Logo Omachi ở góc trên bên trái, chữ nổi bật phủ đều toàn khung hình vuông 1:1"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Giảm giá 25%",
+    "dieu_kien": "Số lượng có hạn, áp dụng trước 12h hôm nay",
+    "cach_nhan": "Đặt hàng qua website và bấm nút Mua ngay",
+    "gia_dinh": false
+  },
+  "bang_chung": {
+    "Reciprocity": "Nhận ngay ưu đãi",
+    "Scarcity": "trước 12h hôm nay",
+    "Concreteness": "giảm 25%"
+  },
+  "kiem_dinh": {
+    "quang_cao_goc": "QC_TEST1",
+    "phuong_an": 1,
+    "che_do": "api",
+    "chong_sao_chep": {
+      "primary_text": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "headline": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      },
+      "description": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[0]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[1]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[2]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      },
+      "display_link": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      }
+    },
+    "loi_cau_truc": [],
+    "vong_kin": {
+      "phuong_phap": "AI",
+      "L2_tong_the_Jaccard": 1.0,
+      "L4_co_offer_khop": true,
+      "L4_loai_uu_dai_Jaccard": 1.0,
+      "L4_dieu_kien_Jaccard": 0.33,
+      "L4_kenh_nhan_Jaccard": 1.0,
+      "vai_tro_o_chu_khop": {
+        "primary_text": true,
+        "headline": true,
+        "description": false
+      },
+      "luu_y": "So sánh vòng kín trên các trường suy ra được từ nội dung chữ và nút CTA."
+    },
+    "diem_chat_luong": 133.3
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "dung_ielts_02_moi",
+  "nguon_goc": "hhhhhhhhhh",
+  "meta": {
+    "advertiser": "Dũng English Master"
+  },
+  "creative": {
+    "primary_text": "Bứt phá band điểm IELTS thần tốc từ mất gốc, học phí tiết kiệm tối đa ngay.",
+    "headline": "Chinh phục 8.0+",
+    "description": null,
+    "cta": "Nhắn tin ngay",
+    "display_link": null,
+    "text_in_image": [
+      "LỚP IELTS",
+      "Cam kết đầu ra chuẩn 8.5"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Giảng viên nam đứng trực tiếp giảng dạy tại lớp học IELTS với thần thái tự tin, chuyên nghiệp, phong cách hiện đại.",
+    "boi_canh": "Poster đồ họa kết hợp ảnh chụp thực tế lớp học, không gian tối sang trọng điểm xuyết các mảng màu vàng và đỏ nổi bật, góc trên bên phải có dòng chữ tiêu đề lớn màu vàng.",
+    "bang_mau": "#EAB308, #111827, #DC2626"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Học phí tiết kiệm, lộ trình nhanh từ mất gốc đến 8.0+",
+    "dieu_kien": "Dành cho học viên cần tăng band điểm gấp",
+    "cach_nhan": "Nhắn tin qua nút CTA"
+  },
+  "bang_chung": {
+    "Authority": "100% trực tiếp giảng dạy bởi giảng viên 8.5 Overall",
+    "Trustworthiness": "Lộ trình tinh gọn, cam kết chuẩn target rõ ràng"
+  },
+  "prompt_anh": "A high-end Facebook ad poster combining professional real classroom photography with bold graphic elements, dark background theme #111827 accented with vibrant yellow #EAB308 and red #DC2626, confident male instructor teaching in a modern classroom, prominent bright yellow title text 'LỚP IELTS' at the top right corner, high contrast, studio lighting, 1:1 aspect ratio."
+}

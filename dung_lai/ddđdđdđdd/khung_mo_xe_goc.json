@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "ddđdđdđdd",
+  "status": "parsed",
+  "split": "test",
+  "meta": {
+    "advertiser": "Dân trí",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)"
+  },
+  "creative": {
+    "image_file": "ddđdđdđdd.png",
+    "primary_text": "Trả lời đúng - Trúng iPhone 18 Pro Max",
+    "headline": null,
+    "description": null,
+    "cta": null,
+    "display_link": null,
+    "text_in_image": "BỘ NỘI VỤ BÁO DÂN TRÍ DÂN TRÍ | BỘ CÔNG AN CỤC CẢNH SÁT GIAO THÔNG | HIỆP HỘI BẢO HIỂM VIỆT NAM QUỸ BẢO HIỂM XE CƠ GIỚI | THAM GIA NGAY | CUỘC THI | TÌM HIỂU PHÁP LUẬT VỀ TRẬT TỰ AN TOÀN GIAO THÔNG ĐƯỜNG BỘ | NĂM 2026 | CƠ HỘI NHẬN | IPHONE 18 PRO MAX | THAM GIA NGAY HÔM NAY",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite"
+  },
+  "layer1": {
+    "topic": "education",
+    "sentiments": [
+      "eager",
+      "amazed",
+      "urgent"
+    ],
+    "strategies": [
+      "Literal",
+      "Human",
+      "Social Proof"
+    ],
+    "symbolism": [
+      "iPhone 18 Pro Max",
+      "Biển báo giao thông",
+      "Vạch qua đường"
+    ],
+    "action_reason": {
+      "action": "Tham gia cuộc thi tìm hiểu pháp luật về trật tự an toàn giao thông đường bộ năm 2026",
+      "reason": "Cơ hội nhận phần thưởng giá trị cao là iPhone 18 Pro Max khi trả lời đúng"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Emotional Appeal",
+      "Concreteness",
+      "Problem-Solution"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Emotional Appeal"
+        ]
+      },
+      "headline": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Authority"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Câu 'Trả lời đúng - Trúng iPhone 18 Pro Max' kết hợp hình ảnh giải thưởng lớn tạo sức hút mạnh mẽ.",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "1:1 (vuông)",
+    "layout_type": "Sản phẩm ở trung tâm",
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Giữa",
+      "product": "Giữa-Giữa",
+      "text_block": "Giữa-Giữa"
+    },
+    "focal_element": "Điện thoại iPhone 18 Pro Max nằm giữa hộp quà",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Không"
+      },
+      "headline": {
+        "role": "Không thấy"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Tặng quà / Trúng thưởng"
+    ],
+    "promise_text": "Cơ hội nhận iPhone 18 Pro Max khi trả lời đúng",
+    "price": "1 iPhone 18 Pro Max",
+    "conditions": [
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "conditions_text": "Trả lời đúng các câu hỏi của cuộc thi tìm hiểu pháp luật về trật tự an toàn giao thông đường bộ năm 2026",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Nhắn tin"
+      ],
+      "cta_text": null,
+      "link": null
+    },
+    "completeness": "Đủ",
+    "evidence": "Nội dung ghi rõ 'Trả lời đúng - Trúng iPhone 18 Pro Max' và nút 'THAM GIA NGAY HÔM NAY'.",
+    "notes": ""
+  }
+}

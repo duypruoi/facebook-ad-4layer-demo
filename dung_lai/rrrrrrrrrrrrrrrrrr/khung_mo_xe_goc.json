@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0",
+  "id": "rrrrrrrrrrrrrrrrrr",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Luyện thi IELTS LangGo",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)",
+    "kich_thuoc_anh": "577x765",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 38,
+        "so_ky_tu": 176,
+        "so_doan": 1,
+        "cac_doan": [
+          "🎄 KHAI GIẢNG IELTS THÁNG 12 – ĐÓN NOEL RỘN RÀNG, BÚT PHÁ 7.0+! Tháng cuối cùng của năm đã đến, mục tiêu IELTS vẫn còn dang dở? Muốn đạt 7.0+ nhưng vẫn loay hoay vì:... Xem thêm"
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 11,
+        "so_ky_tu": 47,
+        "so_doan": 1,
+        "cac_doan": [
+          "Test trình độ MIỄN PHÍ >> ✍️ Cam kết 7.0+ IELTS"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Gửi tin nhắn"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "MESSENGER"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 37,
+        "so_ky_tu": 184,
+        "so_doan": 8,
+        "cac_doan": [
+          "LỊCH KHAI GIẢNG THÁNG 12",
+          "Giáng sinh rộn ràng Sẵn sàng Rinh Band",
+          "ĐĂNG KÝ NGAY",
+          "CAM KẾT ĐẦU RA",
+          "LỘ TRÌNH BÁM SÁT MỤC TIÊU",
+          "GIẢNG VIÊN 8.0 IELTS+",
+          "LỚP HỌC SĨ SỐ NHỎ",
+          "IELTS LangGo"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "rrrrrrrrrrrrrrrrrr.png",
+    "primary_text": "🎄 KHAI GIẢNG IELTS THÁNG 12 – ĐÓN NOEL RỘN RÀNG, BÚT PHÁ 7.0+! Tháng cuối cùng của năm đã đến, mục tiêu IELTS vẫn còn dang dở? Muốn đạt 7.0+ nhưng vẫn loay hoay vì:... Xem thêm",
+    "headline": "Test trình độ MIỄN PHÍ >> ✍️ Cam kết 7.0+ IELTS",
+    "description": null,
+    "cta": "Gửi tin nhắn",
+    "display_link": "MESSENGER",
+    "text_in_image": "LỊCH KHAI GIẢNG THÁNG 12 | Giáng sinh rộn ràng Sẵn sàng Rinh Band | ĐĂNG KÝ NGAY | CAM KẾT ĐẦU RA | LỘ TRÌNH BÁM SÁT MỤC TIÊU | GIẢNG VIÊN 8.0 IELTS+ | LỚP HỌC SĨ SỐ NHỎ | IELTS LangGo",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite | Cảnh báo kiểm tra: 1"
+  },
+  "layer1": {
+    "topic": "education",
+    "sentiments": [
+      "cheerful",
+      "eager",
+      "inspired"
+    ],
+    "strategies": [
+      "Culture",
+      "Symbol"
+    ],
+    "symbolism": [
+      "Ông già Noel",
+      "Tuần lộc",
+      "Cây thông Noel",
+      "Hộp quà",
+      "Đèn Giáng sinh"
+    ],
+    "action_reason": {
+      "action": "Nhấn nút 'Gửi tin nhắn' hoặc 'Đăng ký ngay' để đăng ký khóa học IELTS tháng 12",
+      "reason": "Không khí Giáng sinh rộn ràng tạo động lực bứt phá mục tiêu IELTS cuối năm kèm cam kết đầu ra 7.0+"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Guarantees",
+      "Social Proof"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees",
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees",
+          "Concreteness",
+          "Cheerful"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Cam kết đầu ra 7.0+, Test trình độ MIỄN PHÍ, Lịch khai giảng chi tiết tháng 12",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Nhiều ảnh (Album)",
+    "grid_layout": "1_tren_2_duoi",
+    "so_anh_con": 4,
+    "aspect_ratio": "1:1 (vuông)",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        110,
+        577,
+        676
+      ],
+      "width": 577,
+      "height": 566,
+      "exact_ratio": 1.0194
+    },
+    "layout_type": "Chia đôi / so sánh / lưới nhiều mục",
+    "visual_style": "Poster đồ họa chủ đề Giáng sinh nền đỏ rực rỡ, kết hợp hình ảnh 3D hoạt hình (tuần lộc, ông già Noel) và bảng lịch khai giảng chi tiết",
+    "color_palette": [
+      "#DC2626",
+      "#FFFFFF",
+      "#F59E0B"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Giữa",
+      "product": "Giữa-Giữa",
+      "text_block": "Toàn khung / trải đều"
+    },
+    "focal_element": "Tiêu đề LỊCH KHAI GIẢNG THÁNG 12 và nhân vật ông già Noel cầm chứng chỉ IELTS",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Giá đặc biệt / bảng giá",
+      "Dùng thử / miễn phí",
+      "Bảo hành / hoàn trả"
+    ],
+    "promise_text": "Cam kết đầu ra 7.0+, Test trình độ MIỄN PHÍ",
+    "price": null,
+    "conditions": [
+      "Thời gian",
+      "Số lượng"
+    ],
+    "conditions_text": "Khai giảng tháng 12, số lượng chỗ ngồi có hạn theo lịch khai giảng từng khóa học",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Nhắn tin"
+      ],
+      "cta_text": "Gửi tin nhắn",
+      "link": "MESSENGER"
+    },
+    "completeness": "Đủ",
+    "evidence": "Test trình độ MIỄN PHÍ, Cam kết đầu ra 7.0+, Lịch khai giảng chi tiết các lớp",
+    "notes": ""
+  }
+}

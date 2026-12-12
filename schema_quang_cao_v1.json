@@ -1,0 +1,997 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "quang-cao-facebook-v1.0",
+  "title": "Mô tả cấu trúc một mẫu quảng cáo Facebook (4 lớp)",
+  "description": "Lược đồ v1.0 chuẩn hóa cấu trúc 4 lớp & 5 ô chữ Facebook.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "enum": [
+        "1.0"
+      ]
+    },
+    "id": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "reviewed",
+        "final"
+      ]
+    },
+    "split": {
+      "enum": [
+        "unassigned",
+        "tune",
+        "test"
+      ]
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "advertiser": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "language": {
+          "enum": [
+            "vi",
+            "en",
+            "km",
+            "other"
+          ]
+        },
+        "library_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "start_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "che_do": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cong_cu_doc": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "kich_thuoc_anh": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cau_truc_chi_tiet": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "advertiser",
+        "language",
+        "library_id",
+        "start_date"
+      ],
+      "additionalProperties": false
+    },
+    "creative": {
+      "type": "object",
+      "properties": {
+        "image_file": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "primary_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "headline": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cta": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "display_link": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "text_in_image": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "image_file",
+        "primary_text",
+        "headline",
+        "description",
+        "cta",
+        "display_link",
+        "text_in_image",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "layer1": {
+      "type": "object",
+      "properties": {
+        "topic": {
+          "enum": [
+            "restaurant",
+            "chocolate",
+            "chips",
+            "seasoning",
+            "petfood",
+            "alcohol",
+            "coffee",
+            "soda",
+            "cars",
+            "electronics",
+            "phone_tv_internet_providers",
+            "financial",
+            "education",
+            "security",
+            "software",
+            "other_service",
+            "beauty",
+            "healthcare",
+            "clothing",
+            "baby",
+            "game",
+            "cleaning",
+            "home_improvement",
+            "home_appliance",
+            "travel",
+            "media",
+            "sports",
+            "shopping",
+            "gambling",
+            "environment",
+            "animal_right",
+            "human_right",
+            "safety",
+            "smoking_alcohol_abuse",
+            "domestic_violence",
+            "self_esteem",
+            "political",
+            "charities",
+            "unclear"
+          ]
+        },
+        "sentiments": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "active",
+              "afraid",
+              "alarmed",
+              "alert",
+              "amazed",
+              "amused",
+              "angry",
+              "calm",
+              "cheerful",
+              "confident",
+              "conscious",
+              "creative",
+              "disturbed",
+              "eager",
+              "educated",
+              "emotional",
+              "empathetic",
+              "fashionable",
+              "feminine",
+              "grateful",
+              "inspired",
+              "jealous",
+              "loving",
+              "manly",
+              "persuaded",
+              "pessimistic",
+              "proud",
+              "sad",
+              "thrifty",
+              "youthful"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "strategies": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "Process",
+              "Symbol",
+              "Atypical",
+              "Contrast",
+              "Transfer",
+              "Culture",
+              "Surprise",
+              "Human",
+              "Literal",
+              "Unclear"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "symbolism": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "action_reason": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "action",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "topic",
+        "sentiments",
+        "strategies",
+        "symbolism",
+        "action_reason"
+      ],
+      "additionalProperties": false
+    },
+    "layer2": {
+      "type": "object",
+      "properties": {
+        "overall": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "Guarantees",
+              "Authority",
+              "Trustworthiness",
+              "Social Identity",
+              "Social Proof",
+              "Concreteness",
+              "Anchoring & Comparison",
+              "Social Impact",
+              "Reciprocity",
+              "Foot in the door",
+              "Overcoming Resistance",
+              "Scarcity",
+              "Anthropomorphism",
+              "Amazed",
+              "Fashionable",
+              "Active",
+              "Eager",
+              "Feminine",
+              "Creative",
+              "Cheerful",
+              "Unclear"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "by_field": {
+          "type": "object",
+          "properties": {
+            "primary_text": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "enum": [
+                    "labeled",
+                    "none",
+                    "not_visible",
+                    "duplicate"
+                  ]
+                },
+                "strategies": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "Guarantees",
+                      "Authority",
+                      "Trustworthiness",
+                      "Social Identity",
+                      "Social Proof",
+                      "Concreteness",
+                      "Anchoring & Comparison",
+                      "Social Impact",
+                      "Reciprocity",
+                      "Foot in the door",
+                      "Overcoming Resistance",
+                      "Scarcity",
+                      "Anthropomorphism",
+                      "Amazed",
+                      "Fashionable",
+                      "Active",
+                      "Eager",
+                      "Feminine",
+                      "Creative",
+                      "Cheerful",
+                      "Unclear"
+                    ]
+                  },
+                  "minItems": 0,
+                  "maxItems": 3,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "status",
+                "strategies"
+              ],
+              "additionalProperties": false
+            },
+            "headline": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "enum": [
+                    "labeled",
+                    "none",
+                    "not_visible",
+                    "duplicate"
+                  ]
+                },
+                "strategies": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "Guarantees",
+                      "Authority",
+                      "Trustworthiness",
+                      "Social Identity",
+                      "Social Proof",
+                      "Concreteness",
+                      "Anchoring & Comparison",
+                      "Social Impact",
+                      "Reciprocity",
+                      "Foot in the door",
+                      "Overcoming Resistance",
+                      "Scarcity",
+                      "Anthropomorphism",
+                      "Amazed",
+                      "Fashionable",
+                      "Active",
+                      "Eager",
+                      "Feminine",
+                      "Creative",
+                      "Cheerful",
+                      "Unclear"
+                    ]
+                  },
+                  "minItems": 0,
+                  "maxItems": 3,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "status",
+                "strategies"
+              ],
+              "additionalProperties": false
+            },
+            "description": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "enum": [
+                    "labeled",
+                    "none",
+                    "not_visible",
+                    "duplicate"
+                  ]
+                },
+                "strategies": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "Guarantees",
+                      "Authority",
+                      "Trustworthiness",
+                      "Social Identity",
+                      "Social Proof",
+                      "Concreteness",
+                      "Anchoring & Comparison",
+                      "Social Impact",
+                      "Reciprocity",
+                      "Foot in the door",
+                      "Overcoming Resistance",
+                      "Scarcity",
+                      "Anthropomorphism",
+                      "Amazed",
+                      "Fashionable",
+                      "Active",
+                      "Eager",
+                      "Feminine",
+                      "Creative",
+                      "Cheerful",
+                      "Unclear"
+                    ]
+                  },
+                  "minItems": 0,
+                  "maxItems": 3,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "status",
+                "strategies"
+              ],
+              "additionalProperties": false
+            },
+            "image": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "enum": [
+                    "labeled",
+                    "none",
+                    "not_visible",
+                    "duplicate"
+                  ]
+                },
+                "strategies": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "Guarantees",
+                      "Authority",
+                      "Trustworthiness",
+                      "Social Identity",
+                      "Social Proof",
+                      "Concreteness",
+                      "Anchoring & Comparison",
+                      "Social Impact",
+                      "Reciprocity",
+                      "Foot in the door",
+                      "Overcoming Resistance",
+                      "Scarcity",
+                      "Anthropomorphism",
+                      "Amazed",
+                      "Fashionable",
+                      "Active",
+                      "Eager",
+                      "Feminine",
+                      "Creative",
+                      "Cheerful",
+                      "Unclear"
+                    ]
+                  },
+                  "minItems": 0,
+                  "maxItems": 3,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "status",
+                "strategies"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "primary_text",
+            "headline",
+            "description",
+            "image"
+          ],
+          "additionalProperties": false
+        },
+        "hard_pairs": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "missing_label": {
+          "type": "boolean"
+        },
+        "wanted_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "overall",
+        "by_field",
+        "hard_pairs",
+        "missing_label",
+        "wanted_label",
+        "evidence",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "layer3": {
+      "type": "object",
+      "properties": {
+        "format": {
+          "enum": [
+            "Ảnh đơn",
+            "Nhiều ảnh (Album)",
+            "Video",
+            "Carousel"
+          ]
+        },
+        "grid_layout": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "so_anh_con": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "aspect_ratio": {
+          "enum": [
+            "1:1 (vuông)",
+            "4:5 (dọc)",
+            "9:16 (dọc đứng)",
+            "1.91:1 (ngang)",
+            "Khác",
+            "Không rõ"
+          ]
+        },
+        "layout_type": {
+          "enum": [
+            "Sản phẩm ở trung tâm",
+            "Người cầm hoặc dùng sản phẩm",
+            "Chia đôi / so sánh / lưới nhiều mục",
+            "Chữ là chủ đạo",
+            "Ảnh nền toàn khung, chữ phủ lên",
+            "Ảnh chụp màn hình giao diện",
+            "Ảnh địa điểm / phong cảnh / sự kiện",
+            "Khác"
+          ]
+        },
+        "visual_style": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "color_palette": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "components": {
+          "type": "object",
+          "properties": {
+            "logo": {
+              "type": "boolean"
+            },
+            "product": {
+              "type": "boolean"
+            },
+            "human": {
+              "type": "boolean"
+            },
+            "overlay_text": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "logo",
+            "product",
+            "human",
+            "overlay_text"
+          ],
+          "additionalProperties": false
+        },
+        "positions": {
+          "type": "object",
+          "properties": {
+            "logo": {
+              "enum": [
+                "Trên-Trái",
+                "Trên-Giữa",
+                "Trên-Phải",
+                "Giữa-Trái",
+                "Giữa-Giữa",
+                "Giữa-Phải",
+                "Dưới-Trái",
+                "Dưới-Giữa",
+                "Dưới-Phải",
+                "Toàn khung / trải đều",
+                "Không có",
+                "Không rõ"
+              ]
+            },
+            "product": {
+              "enum": [
+                "Trên-Trái",
+                "Trên-Giữa",
+                "Trên-Phải",
+                "Giữa-Trái",
+                "Giữa-Giữa",
+                "Giữa-Phải",
+                "Dưới-Trái",
+                "Dưới-Giữa",
+                "Dưới-Phải",
+                "Toàn khung / trải đều",
+                "Không có",
+                "Không rõ"
+              ]
+            },
+            "text_block": {
+              "enum": [
+                "Trên-Trái",
+                "Trên-Giữa",
+                "Trên-Phải",
+                "Giữa-Trái",
+                "Giữa-Giữa",
+                "Giữa-Phải",
+                "Dưới-Trái",
+                "Dưới-Giữa",
+                "Dưới-Phải",
+                "Toàn khung / trải đều",
+                "Không có",
+                "Không rõ"
+              ]
+            }
+          },
+          "required": [
+            "logo",
+            "product",
+            "text_block"
+          ],
+          "additionalProperties": false
+        },
+        "focal_element": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "text_ratio": {
+          "enum": [
+            "Không có chữ",
+            "<20%",
+            "20-50%",
+            ">50%",
+            "Không rõ"
+          ]
+        },
+        "text_fields": {
+          "type": "object",
+          "properties": {
+            "primary": {
+              "type": "object",
+              "properties": {
+                "role": {
+                  "enum": [
+                    "Nêu offer",
+                    "Kể chuyện / giới thiệu",
+                    "Mô tả tính năng",
+                    "Kêu gọi hành động",
+                    "Lặp lại ô khác",
+                    "Khác",
+                    "Không thấy"
+                  ]
+                },
+                "length": {
+                  "enum": [
+                    "Ngắn (<3 dòng)",
+                    "Trung bình (3-5 dòng)",
+                    "Dài (>5 dòng)"
+                  ]
+                },
+                "truncated": {
+                  "enum": [
+                    "Có",
+                    "Không",
+                    "Không rõ"
+                  ]
+                }
+              },
+              "required": [
+                "role",
+                "length",
+                "truncated"
+              ],
+              "additionalProperties": false
+            },
+            "headline": {
+              "type": "object",
+              "properties": {
+                "role": {
+                  "enum": [
+                    "Nêu offer",
+                    "Kể chuyện / giới thiệu",
+                    "Mô tả tính năng",
+                    "Kêu gọi hành động",
+                    "Lặp lại ô khác",
+                    "Khác",
+                    "Không thấy"
+                  ]
+                }
+              },
+              "required": [
+                "role"
+              ],
+              "additionalProperties": false
+            },
+            "description": {
+              "type": "object",
+              "properties": {
+                "role": {
+                  "enum": [
+                    "Nêu offer",
+                    "Kể chuyện / giới thiệu",
+                    "Mô tả tính năng",
+                    "Kêu gọi hành động",
+                    "Lặp lại ô khác",
+                    "Khác",
+                    "Không thấy"
+                  ]
+                }
+              },
+              "required": [
+                "role"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "primary",
+            "headline",
+            "description"
+          ],
+          "additionalProperties": false
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "format",
+        "aspect_ratio",
+        "layout_type",
+        "components",
+        "positions",
+        "focal_element",
+        "text_ratio",
+        "text_fields",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "layer4": {
+      "type": "object",
+      "properties": {
+        "has_offer": {
+          "type": "boolean"
+        },
+        "promise_types": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "Mua 1 tặng 1 / tặng kèm",
+              "Giảm giá theo %",
+              "Giảm giá số tiền cố định",
+              "Giá đặc biệt / bảng giá",
+              "Miễn phí vận chuyển",
+              "Dùng thử / miễn phí",
+              "Trả góp / trả sau",
+              "Bảo hành / hoàn trả",
+              "Học bổng / ưu đãi tổ chức",
+              "Không có offer",
+              "Khác"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "promise_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "price": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "Thời gian",
+              "Số lượng",
+              "Mức tối thiểu mua",
+              "Kênh đặt hàng bắt buộc",
+              "Loại trừ khuyến mãi khác",
+              "Đối tượng / điều kiện tham gia",
+              "Không thấy điều kiện",
+              "Không áp dụng (không có offer)"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "conditions_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "how_to_get": {
+          "type": "object",
+          "properties": {
+            "channels": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "Nút CTA",
+                  "Hotline",
+                  "Website",
+                  "Ứng dụng",
+                  "Nhắn tin",
+                  "Cửa hàng",
+                  "Mã giảm giá",
+                  "Khác",
+                  "Không thấy"
+                ]
+              },
+              "minItems": 1,
+              "maxItems": 2,
+              "uniqueItems": true
+            },
+            "cta_text": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "link": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "channels",
+            "cta_text",
+            "link"
+          ],
+          "additionalProperties": false
+        },
+        "completeness": {
+          "enum": [
+            "Đủ",
+            "Thiếu 1 phần",
+            "Thiếu nhiều",
+            "Không áp dụng (không có offer)"
+          ]
+        },
+        "evidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "has_offer",
+        "promise_types",
+        "promise_text",
+        "price",
+        "conditions",
+        "conditions_text",
+        "how_to_get",
+        "completeness",
+        "evidence",
+        "notes"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "status",
+    "split",
+    "meta",
+    "creative",
+    "layer1",
+    "layer2",
+    "layer3",
+    "layer4"
+  ],
+  "additionalProperties": false
+}

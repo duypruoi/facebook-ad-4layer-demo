@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "id": "hihihihihihihihiiiiiii",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Báo Tiền Phong",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)",
+    "kich_thuoc_anh": "573x766",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 33,
+        "so_ky_tu": 170,
+        "so_doan": 1,
+        "cac_doan": [
+          "IELTS Arena và VPBank ký kết hợp tác chiến lược trong khuôn khổ chương trình học bổng ACCESS Global A91 mùa 2 (giai đoạn 2026-2027) Học bổng ACCESS Global A91 mùa 2 là..."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 14,
+        "so_doan": 1,
+        "cac_doan": [
+          "Báo Tiền Phong"
+        ]
+      },
+      "description": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 3,
+        "so_doan": 1,
+        "cac_doan": [
+          "Báo"
+        ]
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 13,
+        "so_doan": 1,
+        "cac_doan": [
+          "Tìm hiểu thêm"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 20,
+        "so_doan": 1,
+        "cac_doan": [
+          "HOCBONGACCESS.COM.VN"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 10,
+        "so_ky_tu": 51,
+        "so_doan": 3,
+        "cac_doan": [
+          "LỄ KÝ KẾT HỢP TÁC CHIẾN LƯỢC",
+          "IELTS Arena",
+          "VPBank"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "hihihihihihihihiiiiiii.png",
+    "primary_text": "IELTS Arena và VPBank ký kết hợp tác chiến lược trong khuôn khổ chương trình học bổng ACCESS Global A91 mùa 2 (giai đoạn 2026-2027) Học bổng ACCESS Global A91 mùa 2 là...",
+    "headline": "Báo Tiền Phong",
+    "description": "Báo",
+    "cta": "Tìm hiểu thêm",
+    "display_link": "HOCBONGACCESS.COM.VN",
+    "text_in_image": "LỄ KÝ KẾT HỢP TÁC CHIẾN LƯỢC | IELTS Arena | VPBank",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite"
+  },
+  "layer1": {
+    "topic": "education",
+    "sentiments": [
+      "proud",
+      "confident",
+      "educated"
+    ],
+    "strategies": [
+      "Human",
+      "Literal"
+    ],
+    "symbolism": [
+      "Lễ ký kết hợp tác",
+      "Hợp đồng / Thỏa thuận đối tác"
+    ],
+    "action_reason": {
+      "action": "Tìm hiểu thêm thông tin về chương trình học bổng ACCESS Global A91",
+      "reason": "Sự hợp tác uy tín giữa IELTS Arena và VPBank tạo dựng niềm tin vững chắc về chất lượng học bổng."
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Authority",
+      "Trustworthiness",
+      "Social Proof"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Authority",
+          "Trustworthiness"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Authority"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Authority"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Authority",
+          "Trustworthiness"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Bài viết và hình ảnh thể hiện lễ ký kết hợp tác chiến lược giữa IELTS Arena và VPBank cùng sự bảo trợ thông tin từ Báo Tiền Phong.",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "grid_layout": "1_khung",
+    "so_anh_con": 1,
+    "aspect_ratio": "4:5 (dọc)",
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "visual_style": "Ảnh chụp sự kiện thực tế trong phòng họp/hội nghị với backdrop đỏ có logo đối tác",
+    "color_palette": [
+      "#DC2626",
+      "#FFFFFF",
+      "#1E293B"
+    ],
+    "components": {
+      "logo": true,
+      "product": false,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Giữa",
+      "product": "Không có",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Hai nhân vật đại diện cầm bìa tài liệu ký kết",
+    "text_ratio": "<20%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Kể chuyện / giới thiệu"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Học bổng / ưu đãi tổ chức"
+    ],
+    "promise_text": "Học bổng ACCESS Global A91 mùa 2 (giai đoạn 2026-2027)",
+    "price": null,
+    "conditions": [
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "conditions_text": "Theo quy định của chương trình học bổng ACCESS Global A91 mùa 2",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Website"
+      ],
+      "cta_text": "Tìm hiểu thêm",
+      "link": "HOCBONGACCESS.COM.VN"
+    },
+    "completeness": "Thiếu 1 phần",
+    "evidence": "Thông tin về học bổng ACCESS Global A91 mùa 2 và nút Tìm hiểu thêm dẫn về website HOCBONGACCESS.COM.VN",
+    "notes": ""
+  }
+}

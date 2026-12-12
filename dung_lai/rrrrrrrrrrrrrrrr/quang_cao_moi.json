@@ -1,0 +1,33 @@
+{
+  "id": "rrrrrrrrrrrrrrrr_moi",
+  "nguon_goc": "rrrrrrrrrrrrrrrr",
+  "meta": {
+    "advertiser": "Shopee Official"
+  },
+  "creative": {
+    "primary_text": "Đại tiệc âm nhạc cực đỉnh bùng nổ sân khấu hoàng tráng cùng dàn sao hot nhất.",
+    "headline": "Hòa mình vào đại nhạc hội trực tiếp",
+    "description": null,
+    "cta": "Xem ngay",
+    "display_link": "shopee.vn",
+    "text_in_image": [
+      "ĐẠI NHẠC HỘI ĐỈNH CAO",
+      "XEM NGAY"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Ba nghệ sĩ trẻ đang biểu diễn năng động, tay cầm micro đứng giữa sân khấu rực rỡ ánh đèn.",
+    "boi_canh": "Ảnh chụp màn hình buổi biểu diễn trực tiếp với hiệu ứng ánh sáng sân khấu màu đỏ, cam và trắng nổi bật, góc quay ngang chuyên nghiệp.",
+    "bang_mau": "#DC2626, #FFA500, #FFFFFF"
+  },
+  "noi_dung_offer": {
+    "hua_gi": null,
+    "dieu_kien": null,
+    "cach_nhan": null
+  },
+  "bang_chung": {
+    "Social Proof": "Đại tiệc âm nhạc cực đỉnh bùng nổ sân khấu hoàng tráng cùng dàn sao hot nhất.",
+    "Authority": "Ảnh chụp màn hình buổi biểu diễn trực tiếp với ba nghệ sĩ đang biểu diễn."
+  },
+  "prompt_anh": "A professional wide screenshot of a live music concert stage featuring three energetic artists singing into microphones under dazzling red, orange, and bright white stage lights (#DC2626, #FFA500, #FFFFFF), vibrant festival atmosphere, high quality entertainment broadcast style, horizontal ratio 1.91:1."
+}

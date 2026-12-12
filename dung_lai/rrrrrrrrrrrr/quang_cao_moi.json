@@ -1,0 +1,36 @@
+{
+  "id": "rrrrrrrrrrrr_moi",
+  "nguon_goc": "rrrrrrrrrrrr",
+  "che_do": "rule_offline",
+  "meta": {
+    "advertiser": "kẹo dẻo"
+  },
+  "creative": {
+    "primary_text": "Cùng kẹo dẻo lan tỏa trọn vẹn yêu thương, gắn kết khoảnh khắc đáng nhớ bên người thương: Trải nghiệm chất lượng mới từ kẹo dẻo, áp dụng chương trình mua 1 tặng 1 và tặng kèm quà độc quyền. Áp dụng duy nhất trong tuần lễ mở bán giới hạn. Thiết kế chỉn chu từ kẹo dẻo mang đến trải nghiệm hài lòng trong từng chi tiết.",
+    "headline": "kẹo dẻo — Tặng quà kèm ưu đãi",
+    "description": null,
+    "cta": "Tìm hiểu thêm",
+    "display_link": null,
+    "text_in_image": [
+      "KẸO DẺO",
+      "TẶNG QUÀ ĐỘC QUYỀN",
+      "SỐ LƯỢNG CÓ HẠN",
+      "XEM CHI TIẾT"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Sản phẩm & bộ nhận diện mới của kẹo dẻo",
+    "boi_canh": "Thiết kế ảnh quảng cáo hoàn toàn mới theo đúng bố cục 'Ảnh nền toàn khung, chữ phủ lên', trọng tâm tại Trên-Giữa, giữ nguyên cấu trúc 4 lớp gốc",
+    "bang_mau": "#B0DFFD, #68A4CC, #D1E9F5"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "mua 1 tặng 1 và tặng kèm quà độc quyền",
+    "dieu_kien": "Áp dụng duy nhất trong tuần lễ mở bán giới hạn",
+    "cach_nhan": "Nút CTA, Website"
+  },
+  "bang_chung": {
+    "Concreteness": "Thể hiện theo đúng bộ khung 4 lớp gốc",
+    "Reciprocity": "Thể hiện theo đúng bộ khung 4 lớp gốc",
+    "Scarcity": "Thể hiện theo đúng bộ khung 4 lớp gốc"
+  }
+}

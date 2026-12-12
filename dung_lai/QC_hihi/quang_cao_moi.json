@@ -1,0 +1,106 @@
+{
+  "id": "QC_hihi_MOI",
+  "nguon": "QC_hihi",
+  "phuong_an": 1,
+  "san_pham": "Giữ đúng sản phẩm, thương hiệu và cơ chế ưu đãi của mẫu gốc (LG Global | Deal giảm đến 45% + Voucher Shopee giảm đến 4.000.000đ, Freeship 0Đ + hỗ trợ lắp đặt tận nhà, Đổi trả 15 ngày, Bảo hành chính hãng 100% | Tủ lạnh ngăn đá trên 217L đen bóng T21BG | NÂNG CẤP KHÔNG GIAN - RINH NGÀN ƯU ĐÃI\n👍 Khám phá ngay tại LG Brand Shop: https://shopee.vn/lgbrandshop\n\n🎁 Deal giảm đến 45% + Voucher Shope | SHOPEE.VN), nhưng viết lại toàn bộ câu chữ và ý tưởng hình ảnh mới 100%, không lặp lại câu từ cũ.",
+  "creative": {
+    "primary_text": "✨ Làm mới căn bếp gia đình với dòng tủ lạnh ngăn đá trên dung tích 217 lít mã T21BG sắc đen gương cực kỳ sang trọng từ LG.\n\n🔥 Đón ngay chuỗi ưu đãi khủng thiết thực:\n• Mức chiết khấu trực tiếp chạm mốc 45%.\n• Săn ngay mã giảm giá từ sàn trị giá tối đa 4 triệu đồng.\n• Miễn phí hoàn toàn vận chuyển kèm dịch vụ lắp đặt tận nơi.\n• Trải nghiệm đổi trả linh hoạt trong vòng nửa tháng cùng cam kết bảo hành chuẩn hãng trọn vẹn.\n\n🛍️ Khám phá chi tiết tại gian hàng chính hãng: https://bit.ly/lg-t21bg-shopee",
+    "headline": "Tủ Lạnh Đen Bóng T21BG 217L | Ưu Đãi 45%",
+    "description": null,
+    "cta": "Mua ngay",
+    "display_link": "bit.ly/lg-t21bg-shopee",
+    "text_in_image": [
+      "LG Global",
+      "Tủ lạnh T21BG 217L",
+      "Siêu sale hời 45%",
+      "Quà tặng 4 củ khoai",
+      "Miễn ship & Lắp đặt tại nhà",
+      "Cam kết bảo hành chuẩn hãng"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Tủ lạnh LG ngăn đá trên 217L đen bóng T21BG đặt ở góc trái",
+    "phong_cach": "Hiện đại, tối giản, làm nổi bật không gian nội thất sang trọng",
+    "mau_sac": "Đen bóng kết hợp ánh kim sang trọng, chữ hiển thị màu trắng và vàng nổi bật",
+    "ghi_chu_bo_cuc": "Logo LG đặt ở góc trên bên trái, tủ lạnh ở giữa-trái, các thông tin ưu đãi và mức giảm giá được bố trí trải đều khắp khung hình 1:1"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Deal giảm đến 45% + Voucher Shopee giảm đến 4.000.000đ, Freeship 0Đ + hỗ trợ lắp đặt tận nhà, Đổi trả 15 ngày, Bảo hành chính hãng 100%",
+    "dieu_kien": "Áp dụng trong thời gian ưu đãi và số lượng có hạn tại gian hàng trực tuyến",
+    "cach_nhan": "Nhấn nút Mua ngay hoặc truy cập liên kết đặt hàng",
+    "gia_dinh": false
+  },
+  "bang_chung": {
+    "Concreteness": "217 lít, 45%, 4 triệu đồng, nửa tháng",
+    "Overcoming Resistance": "Miễn phí hoàn toàn vận chuyển kèm dịch vụ lắp đặt tận nơi, đổi trả linh hoạt",
+    "Guarantees": "cam kết bảo hành chuẩn hãng trọn vẹn"
+  },
+  "kiem_dinh": {
+    "quang_cao_goc": "QC_hihi",
+    "phuong_an": 1,
+    "che_do": "api",
+    "chong_sao_chep": {
+      "primary_text": {
+        "ti_le_cum_3_tu_trung": 0.04,
+        "doan_trung_dai_nhat_tu": 5,
+        "nghi_sao_chep": false
+      },
+      "headline": {
+        "ti_le_cum_3_tu_trung": 0.14,
+        "doan_trung_dai_nhat_tu": 3,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[0]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[1]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[2]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[3]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[4]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[5]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "display_link": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      }
+    },
+    "loi_cau_truc": [],
+    "vong_kin": {
+      "phuong_phap": "AI",
+      "L2_tong_the_Jaccard": 0.5,
+      "L4_co_offer_khop": true,
+      "L4_loai_uu_dai_Jaccard": 1.0,
+      "L4_dieu_kien_Jaccard": 0.33,
+      "L4_kenh_nhan_Jaccard": 1.0,
+      "vai_tro_o_chu_khop": {
+        "primary_text": true,
+        "headline": true,
+        "description": false
+      },
+      "luu_y": "So sánh vòng kín trên các trường suy ra được từ nội dung chữ và nút CTA."
+    },
+    "diem_chat_luong": 128.3
+  }
+}

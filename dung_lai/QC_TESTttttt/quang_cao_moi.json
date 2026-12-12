@@ -1,0 +1,82 @@
+{
+  "id": "QC_TESTttttt_MOI",
+  "nguon": "QC_TESTttttt",
+  "phuong_an": 1,
+  "san_pham": "Trà sữa Mộc, mua 1 tặng 1 vào thứ 3 và thứ 4 hàng tuần khi mua size L, hotline 1900 8899, website trasuamoc.vn",
+  "creative": {
+    "primary_text": "Ưu đãi mua 1 tặng 1 size L chỉ trong thứ 3 và thứ 4!",
+    "headline": null,
+    "description": null,
+    "cta": "Đặt hàng ngay",
+    "display_link": "trasuamoc.vn",
+    "text_in_image": [
+      "Trà Sữa Mộc",
+      "Mua 1 Tặng 1",
+      "Thứ 3 & Thứ 4 Hàng Tuần"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Hai ly trà sữa size L đầy đặn với trân châu và lớp kem béo ngậy, kèm hình ảnh nhân vật trẻ trung đang vui vẻ thưởng thức.",
+    "phong_cach": "Tươi sáng, năng động, bố cục hiện đại phù hợp với mạng xã hội.",
+    "mau_sac": "Màu nâu trà sữa, màu kem sữa và điểm xuyết sắc xanh dịu mắt của thương hiệu.",
+    "ghi_chu_bo_cuc": "Ảnh vuông 1:1, logo Trà Sữa Mộc đặt ở góc trên bên trái, chữ nổi bật phủ đều trên toàn khung hình."
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Mua 1 tặng 1",
+    "dieu_kien": "Áp dụng cho size L vào thứ 3 và thứ 4 hàng tuần",
+    "cach_nhan": "Đặt hàng qua website trasuamoc.vn hoặc gọi hotline 1900 8899",
+    "gia_dinh": false
+  },
+  "bang_chung": {
+    "Reciprocity": "mua 1 tặng 1",
+    "Scarcity": "thứ 3 và thứ 4"
+  },
+  "kiem_dinh": {
+    "quang_cao_goc": "QC_TESTttttt",
+    "phuong_an": 1,
+    "che_do": "api",
+    "chong_sao_chep": {
+      "primary_text": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[0]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[1]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[2]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      },
+      "display_link": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      }
+    },
+    "loi_cau_truc": [],
+    "vong_kin": {
+      "phuong_phap": "AI",
+      "L2_tong_the_Jaccard": 1.0,
+      "L4_co_offer_khop": true,
+      "L4_loai_uu_dai_Jaccard": 0.0,
+      "L4_dieu_kien_Jaccard": 0.5,
+      "L4_kenh_nhan_Jaccard": 0.33,
+      "vai_tro_o_chu_khop": {
+        "primary_text": true,
+        "headline": false,
+        "description": false
+      },
+      "luu_y": "So sánh vòng kín trên các trường suy ra được từ nội dung chữ và nút CTA."
+    },
+    "diem_chat_luong": 118.3
+  }
+}

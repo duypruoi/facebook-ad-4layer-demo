@@ -1,0 +1,37 @@
+{
+  "id": "té_moi",
+  "nguon_goc": "té",
+  "che_do": "rule_offline",
+  "meta": {
+    "advertiser": "Trang Duong Group Tự Học IELTS 8.0 Studio"
+  },
+  "creative": {
+    "primary_text": "Cùng Trang Duong Group Tự Học IELTS 8.0 Studio lan tỏa trọn vẹn yêu thương, gắn kết khoảnh khắc đáng nhớ bên người thương: Bộ sưu tập & giải pháp thế hệ mới thiết kế tối ưu cho trải nghiệm thực tế, áp dụng chương trình mua 1 tặng 1 và tặng kèm quà độc quyền, bảng giá ưu đãi đặc biệt. Áp dụng duy nhất trong tuần lễ mở bán giới hạn.",
+    "headline": "Trang Duong Group Tự Học IELTS 8.0 Studio — Tặng quà.",
+    "description": "Áp dụng duy nhất trong tuần lễ mở bán giới hạn · Xem chi.",
+    "cta": "Tìm hiểu thêm",
+    "display_link": null,
+    "text_in_image": [
+      "TRANG DUONG GROUP TỰ HỌC",
+      "TẶNG QUÀ ĐỘC QUYỀN",
+      "SỐ LƯỢNG CÓ HẠN",
+      "XEM CHI TIẾT",
+      "PHIÊN BẢN GIỚI HẠN"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Sản phẩm & bộ nhận diện mới của Trang Duong Group Tự Học IELTS 8.0 Studio",
+    "boi_canh": "Thiết kế ảnh quảng cáo hoàn toàn mới theo đúng bố cục 'Chữ là chủ đạo', trọng tâm tại Trên-Giữa, giữ nguyên cấu trúc 4 lớp gốc",
+    "bang_mau": "#C5C2BA, #E2E2D7, #410E0E"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "mua 1 tặng 1 và tặng kèm quà độc quyền, bảng giá ưu đãi đặc biệt",
+    "dieu_kien": "Áp dụng duy nhất trong tuần lễ mở bán giới hạn",
+    "cach_nhan": "Nút CTA, Website"
+  },
+  "bang_chung": {
+    "Concreteness": "Thể hiện theo đúng bộ khung 4 lớp gốc",
+    "Reciprocity": "Thể hiện theo đúng bộ khung 4 lớp gốc",
+    "Scarcity": "Thể hiện theo đúng bộ khung 4 lớp gốc"
+  }
+}

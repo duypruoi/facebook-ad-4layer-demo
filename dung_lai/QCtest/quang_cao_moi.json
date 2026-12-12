@@ -1,0 +1,76 @@
+{
+  "id": "QCtest_MOI",
+  "nguon": "QCtest",
+  "phuong_an": 1,
+  "san_pham": "Ponnie",
+  "creative": {
+    "primary_text": "Tã bỉm Ponnie siêu mềm mại, khô thoáng suốt cả ngày. Nhận ngay ưu đãi đặc biệt và quà tặng hấp dẫn khi đặt mua hôm nay!",
+    "headline": null,
+    "description": null,
+    "cta": "Mua ngay",
+    "display_link": "ponnie.vn",
+    "text_in_image": [
+      "Ponnie - Êm ái cho bé, thảnh thơi cho mẹ",
+      "Mua 1 Tặng 1 + Giảm ngay 20%"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Bé sơ sinh vui cười mặc tã Ponnie, bên cạnh là hộp sản phẩm và quà tặng",
+    "phong_cach": "Ảnh chụp thực tế, sáng sủa, tươi vui và đáng yêu",
+    "mau_sac": "Gam màu pastel nhẹ nhàng, tươi sáng",
+    "ghi_chu_bo_cuc": "Logo Ponnie ở trên-giữa, chữ phủ lên trên-giữa, sản phẩm đặt ở dưới-giữa khung hình vuông 1:1"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Giảm giá đặc biệt và mua 1 tặng 1",
+    "dieu_kien": "Không có điều kiện",
+    "cach_nhan": "Nhấn nút Mua ngay",
+    "gia_dinh": true
+  },
+  "bang_chung": {
+    "Reciprocity": "Nhận ngay ưu đãi đặc biệt và quà tặng hấp dẫn",
+    "Eager": "siêu mềm mại, khô thoáng suốt cả ngày"
+  },
+  "kiem_dinh": {
+    "quang_cao_goc": "QCtest",
+    "phuong_an": 1,
+    "che_do": "api",
+    "chong_sao_chep": {
+      "primary_text": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[0]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[1]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      },
+      "display_link": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 1,
+        "nghi_sao_chep": false
+      }
+    },
+    "loi_cau_truc": [],
+    "vong_kin": {
+      "phuong_phap": "AI",
+      "L2_tong_the_Jaccard": 0.33,
+      "L4_co_offer_khop": true,
+      "L4_loai_uu_dai_Jaccard": 0.33,
+      "L4_dieu_kien_Jaccard": 0.0,
+      "L4_kenh_nhan_Jaccard": 0.5,
+      "vai_tro_o_chu_khop": {
+        "primary_text": false,
+        "headline": true,
+        "description": true
+      },
+      "luu_y": "So sánh vòng kín trên các trường suy ra được từ nội dung chữ và nút CTA."
+    },
+    "diem_chat_luong": 111.6
+  }
+}

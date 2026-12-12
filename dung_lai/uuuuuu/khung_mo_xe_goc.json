@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0",
+  "id": "uuuuuu",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "X",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "576x742",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 26,
+        "so_ky_tu": 114,
+        "so_doan": 1,
+        "cac_doan": [
+          "Cập nhật LỊCH KHAI GIẢNG các Iớp IELTS BAO ĐỖ CHĂM SÓC 1:1 Học trực tiếp cùng thầy TÙNG ĐẶNG 9.0 VÀ THẦY CÔ TOP 1."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 11,
+        "so_ky_tu": 55,
+        "so_doan": 1,
+        "cac_doan": [
+          "Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Gửi Tin Nhắn"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "MESSENGER"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 40,
+        "so_ky_tu": 215,
+        "so_doan": 9,
+        "cac_doan": [
+          "0 12'",
+          "LỊCH KHAI GIẢNG LỊCH KHAI GIẢNG LỊCH KHAI GIẢNG",
+          "NHẬNSUÃTHọC THỬ MIÉN PHÍ CHÍNH SÁCHHỌC PHÍ THÁNG NÀY",
+          "KHOAHOCIELTS CHĂM SÓC 1-1",
+          "THÁNG 3 THÁNG 3 THÁNG 3",
+          "2680 000",
+          "naco chs 7040 000",
+          "40 11033 000",
+          "Qo"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "uuuuuu.png",
+    "primary_text": "Cập nhật LỊCH KHAI GIẢNG các Iớp IELTS BAO ĐỖ CHĂM SÓC 1:1 Học trực tiếp cùng thầy TÙNG ĐẶNG 9.0 VÀ THẦY CÔ TOP 1.",
+    "headline": "Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading",
+    "description": null,
+    "cta": "Gửi Tin Nhắn",
+    "display_link": "MESSENGER",
+    "text_in_image": "0 12' | LỊCH KHAI GIẢNG LỊCH KHAI GIẢNG LỊCH KHAI GIẢNG | NHẬNSUÃTHọC THỬ MIÉN PHÍ CHÍNH SÁCHHỌC PHÍ THÁNG NÀY | KHOAHOCIELTS CHĂM SÓC 1-1 | THÁNG 3 THÁNG 3 THÁNG 3 | 2680 000 | naco chs 7040 000 | 40 11033 000 | Qo",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en) | Cảnh báo schema: 1"
+  },
+  "layer1": {
+    "topic": "shopping",
+    "sentiments": [
+      "loving",
+      "cheerful"
+    ],
+    "strategies": [
+      "Contrast",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Gửi Tin Nhắn",
+      "reason": "0 12'"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Reciprocity",
+      "Authority"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "0 12' | LỊCH KHAI GIẢNG LỊCH KHAI GIẢNG LỊCH KHAI GIẢNG | NHẬNSUÃTHọC THỬ MIÉN PHÍ CHÍNH SÁCHHỌC PHÍ THÁNG NÀY | KHOAHOCIELTS CHĂM SÓC 1-1 | THÁNG 3 THÁNG 3 THÁ",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Nhiều ảnh (Album)",
+    "grid_layout": "1_tren_15_duoi",
+    "so_anh_con": 16,
+    "aspect_ratio": "1:1 (vuông)",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        85,
+        576,
+        604
+      ],
+      "width": 576,
+      "height": 519,
+      "exact_ratio": 1.1098
+    },
+    "layout_type": "Chia đôi / so sánh / lưới nhiều mục",
+    "visual_style": "Bố cục chia đôi / so sánh / lưới nhiều mục với bảng màu chủ đạo #FBF7EA, #D0A872, #C07256",
+    "color_palette": [
+      "#FBF7EA",
+      "#D0A872",
+      "#C07256"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Giữa-Phải",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Lưới nhiều góc nhìn sản phẩm",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": "Tỷ lệ khung 1:1, trọng tâm Giữa-Phải"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Mua 1 tặng 1 / tặng kèm",
+      "Dùng thử / miễn phí"
+    ],
+    "promise_text": "0 12'",
+    "price": null,
+    "conditions": [
+      "Thời gian",
+      "Số lượng"
+    ],
+    "conditions_text": "Áp dụng theo điều kiện nêu trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Website"
+      ],
+      "cta_text": "Gửi Tin Nhắn",
+      "link": "MESSENGER"
+    },
+    "completeness": "Đủ",
+    "evidence": "Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

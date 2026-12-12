@@ -1,0 +1,33 @@
+{
+  "id": "hihihihihihihih_moi",
+  "nguon_goc": "hihihihihihihih",
+  "meta": {
+    "advertiser": "TH true mart"
+  },
+  "creative": {
+    "primary_text": "Thế giới chocolate ngọt ngào và béo ngậy nay càng thêm trọn vẹn tại TH true mart! Tận hưởng ngay chương trình đặc quyền dành riêng cho tín đồ ẩm thực khi ghé hệ thống cửa hàng của chúng tôi. Quý khách khi mua sắm các hóa đơn từ 100.000 đồng có chứa sản phẩm Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella sẽ được nhận ngay phần quà hấp dẫn là 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella hoàn toàn miễn phí. Cơ hội tuyệt vời để làm phong phú thêm tủ lạnh gia đình bằng những nguyên liệu hảo hạng từ thiên nhiên. Số lượng ưu đãi có hạn mỗi ngày, hãy nhanh chân ghé ngay cửa hàng TH true mart gần nhất hoặc bấm vào nút Đăng ký bên dưới để nhận ngay E-coupon quà tặng ngay hôm nay nhé!",
+    "headline": "Nhận ngay E-coupon quà tặng",
+    "description": null,
+    "cta": "Đăng ký ngay",
+    "display_link": "thtruemart.vn",
+    "text_in_image": [
+      "PHOMAT TƯƠI NGON",
+      "QUÀ TẶNG LIỀN TAY"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Gói sản phẩm TH true CHEESE Mozzarella đặt nổi bật ở chính giữa bục trưng bày sáng sủa",
+    "boi_canh": "Poster quảng cáo sản phẩm sữa và phomat với nền xanh dương chủ đạo kết hợp các mảng màu vàng kem tươi sáng, bố cục 3x3 cân đối, phong cách đồ họa hiện đại sạch sẽ",
+    "bang_mau": "#0054A6, #FFFFFF, #FDE047"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Tặng 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella",
+    "dieu_kien": "Hóa đơn từ 100.000 đồng có Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella",
+    "cach_nhan": "Bấm nút Đăng ký nhận E-coupon qua hệ thống"
+  },
+  "bang_chung": {
+    "Guarantees": "Nhận ngay phần quà hấp dẫn là 01 Phomat tươi tự nhiên TH true CHEESE Mozzarella hoàn toàn miễn phí",
+    "Concreteness": "Hóa đơn từ 100.000 đồng có chứa sản phẩm Bơ lạt tự nhiên TH true BUTTER hoặc Phomat tươi tự nhiên TH true CHEESE Mozzarella"
+  },
+  "prompt_anh": "A vibrant 4:5 vertical advertising poster for TH true mart with a clean blue (#0054A6) and cream yellow (#FDE047) background, featuring the TH true CHEESE Mozzarella package placed prominently on a bright illuminated podium in the center, modern graphic style, high-end commercial product photography lighting, crisp details, professional composition."
+}

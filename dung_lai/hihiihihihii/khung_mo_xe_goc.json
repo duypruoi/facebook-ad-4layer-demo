@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0",
+  "id": "hihiihihihii",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "'",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "682x706",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 8,
+        "so_ky_tu": 38,
+        "so_doan": 1,
+        "cac_doan": [
+          "Trả Iời đúng Trúng iPhone 18 Pro Max_."
+        ]
+      },
+      "headline": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "display_link": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 18,
+        "so_ky_tu": 91,
+        "so_doan": 6,
+        "cac_doan": [
+          "CƠ HỘl NHẬN",
+          "IPHONE 18 PRO MAX",
+          "TIM HIỂU PHÁP LUẬT VỂ",
+          "DANIRI",
+          "THAM GIA NGAY",
+          "NAM 2026"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "hihiihihihii.png",
+    "primary_text": "Trả Iời đúng Trúng iPhone 18 Pro Max_.",
+    "headline": null,
+    "description": null,
+    "cta": null,
+    "display_link": null,
+    "text_in_image": "CƠ HỘl NHẬN | IPHONE 18 PRO MAX | TIM HIỂU PHÁP LUẬT VỂ | DANIRI | THAM GIA NGAY | NAM 2026",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en)"
+  },
+  "layer1": {
+    "topic": "shopping",
+    "sentiments": [
+      "loving",
+      "cheerful"
+    ],
+    "strategies": [
+      "Human",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Khám phá sản phẩm / ưu đãi từ '",
+      "reason": "CƠ HỘl NHẬN"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Reciprocity",
+      "Scarcity"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Reciprocity",
+          "Scarcity"
+        ]
+      },
+      "headline": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Reciprocity",
+          "Scarcity"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "CƠ HỘl NHẬN | IPHONE 18 PRO MAX | TIM HIỂU PHÁP LUẬT VỂ | DANIRI | THAM GIA NGAY | NAM 2026",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "aspect_ratio": "1:1 (vuông)",
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "visual_style": "Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #FDDF9C, #FAF1D8, #7C6364",
+    "color_palette": [
+      "#FDDF9C",
+      "#FAF1D8",
+      "#7C6364"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Giữa-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Người dùng / sản phẩm nổi bật",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Không thấy"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": "Tỷ lệ khung 1:1, trọng tâm Giữa-Giữa"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "promise_text": "CƠ HỘl NHẬN",
+    "price": null,
+    "conditions": [
+      "Thời gian",
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "conditions_text": "Áp dụng theo điều kiện nêu trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Không thấy"
+      ],
+      "cta_text": null,
+      "link": null
+    },
+    "completeness": "Thiếu 1 phần",
+    "evidence": "Trả Iời đúng Trúng iPhone 18 Pro Max_.",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

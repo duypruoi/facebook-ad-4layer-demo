@@ -1,0 +1,215 @@
+{
+  "schema_version": "1.0",
+  "id": "hhhhhhhhhh",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Dũng English Speaking",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)",
+    "kich_thuoc_anh": "776x762",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 14,
+        "so_ky_tu": 78,
+        "so_doan": 1,
+        "cac_doan": [
+          "LỚP IELTS 100% MÌNH ĐỨNG LỚP IELTS 8.5 Overall (Speaking 9.0 – Writing 8.5)..."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 21,
+        "so_doan": 1,
+        "cac_doan": [
+          "Dũng English Speaking"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Gửi tin nhắn"
+        ]
+      },
+      "display_link": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 57,
+        "so_ky_tu": 288,
+        "so_doan": 8,
+        "cac_doan": [
+          "LỚP IELTS",
+          "NHANH (3 - 6 THÁNG)",
+          "CHI PHÍ TIẾT KIỆM",
+          "100% MÌNH ĐỨNG LỚP IELTS 8.5 (Speaking 9.0 - Writing 8.5)",
+          "Lô trình nhanh và đảm bảo đạt target",
+          "Có các lớp từ mất gốc, đến những bạn muốn luyện 8.0+",
+          "LỚP ONLINE VÀ OFFLINE (Học ở mọi nơi, đảm bảo tương tác)",
+          "Dung English Speaking"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "hhhhhhhhhh.png",
+    "primary_text": "LỚP IELTS 100% MÌNH ĐỨNG LỚP IELTS 8.5 Overall (Speaking 9.0 – Writing 8.5)...",
+    "headline": "Dũng English Speaking",
+    "description": null,
+    "cta": "Gửi tin nhắn",
+    "display_link": null,
+    "text_in_image": "LỚP IELTS | NHANH (3 - 6 THÁNG) | CHI PHÍ TIẾT KIỆM | 100% MÌNH ĐỨNG LỚP IELTS 8.5 (Speaking 9.0 - Writing 8.5) | Lô trình nhanh và đảm bảo đạt target | Có các lớp từ mất gốc, đến những bạn muốn luyện 8.0+ | LỚP ONLINE VÀ OFFLINE (Học ở mọi nơi, đảm bảo tương tác) | Dung English Speaking",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite | Cảnh báo kiểm tra: 1"
+  },
+  "layer1": {
+    "topic": "education",
+    "sentiments": [
+      "confident",
+      "educated",
+      "eager"
+    ],
+    "strategies": [
+      "Human",
+      "Contrast"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Đăng ký khóa học IELTS",
+      "reason": "Giảng viên giỏi (IELTS 8.5, Speaking 9.0), cam kết lộ trình nhanh, tiết kiệm chi phí và có lớp mọi trình độ."
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Authority",
+      "Trustworthiness",
+      "Concreteness"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Authority",
+          "Trustworthiness"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Authority",
+          "Trustworthiness"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Authority",
+          "Trustworthiness"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "IELTS 8.5 Overall (Speaking 9.0 – Writing 8.5); 100% MÌNH ĐỨNG LỚP; Lộ trình nhanh và đảm bảo đạt target.",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "grid_layout": "1_khung",
+    "so_anh_con": 1,
+    "aspect_ratio": "1:1 (vuông)",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        117,
+        776,
+        693
+      ],
+      "width": 776,
+      "height": 576,
+      "exact_ratio": 1.3472
+    },
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "visual_style": "Poster đồ họa kết hợp ảnh chụp thực tế lớp học, tông màu tối phối vàng nổi bật",
+    "color_palette": [
+      "#EAB308",
+      "#111827",
+      "#DC2626"
+    ],
+    "components": {
+      "logo": true,
+      "product": false,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Dưới-Giữa",
+      "product": "Không có",
+      "text_block": "Giữa-Phải"
+    },
+    "focal_element": "Dòng chữ tiêu đề 'LỚP IELTS' màu vàng nổi bật ở góc trên bên phải",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Khác"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Giá đặc biệt / bảng giá",
+      "Dùng thử / miễn phí"
+    ],
+    "promise_text": "Chi phí tiết kiệm, có các lớp từ mất gốc đến 8.0+",
+    "price": null,
+    "conditions": [
+      "Đối tượng / điều kiện tham gia"
+    ],
+    "conditions_text": "Dành cho mọi trình độ từ mất gốc đến luyện 8.0+",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Nhắn tin"
+      ],
+      "cta_text": "Gửi tin nhắn",
+      "link": null
+    },
+    "completeness": "Thiếu 1 phần",
+    "evidence": "CHI PHÍ TIẾT KIỆM; Nút CTA 'Gửi tin nhắn'.",
+    "notes": ""
+  }
+}

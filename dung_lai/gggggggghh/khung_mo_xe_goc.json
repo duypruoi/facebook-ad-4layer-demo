@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0",
+  "id": "gggggggghh",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "tiếng Đức cùng German Link",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "678x833",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 33,
+        "so_ky_tu": 158,
+        "so_doan": 1,
+        "cac_doan": [
+          "NHẬP CUỘC ĐƯỜNG ĐUA TIẾNG ĐỨC THÁNG 11, XÂY DỰNG NỀN TẢNG A1 VỮNG VÀNG CÙNG GERMAN LINK Trên hành trình chinh phục giấc mơ du học Đức, tiếng Đức chính là chìa"
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 13,
+        "so_ky_tu": 56,
+        "so_doan": 1,
+        "cac_doan": [
+          "Liên hệ tới German Link để được tư vấn Lộ trình học đúng"
+        ]
+      },
+      "description": {
+        "co_chu": true,
+        "so_tu": 4,
+        "so_ky_tu": 11,
+        "so_doan": 1,
+        "cac_doan": [
+          "tiến độ > >"
+        ]
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Gửi Tin Nhắn"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "MESSENGER"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 122,
+        "so_ky_tu": 554,
+        "so_doan": 16,
+        "cac_doan": [
+          "ĐĂNG KÝ Đóng hònh xuyên suổt từ Việt Nam Hoc vui, có dộng luc nhờ môi trườn",
+          "BỆ PHÓNG VỮNG CHẮC CHO SỰ NG",
+          "GERMAN",
+          "LINK",
+          "KHÓA HỌC LICH HOC GIỜ HOC",
+          "Tang toc Thu 2- 6 08,00 12-00 3o/1 25",
+          "Tong tõc Thứ 2. 6 13.00 - 17-00 05/1. 3C",
+          "KHÓA HỌC LỊCH HỌC CIỜ HỌC THƠI CI",
+          "Táng tóc Ihứ 2. 6 08415 11,30 25/1 19",
+          "Tang toc Thứ 2 - 6 13-30 16.45 o4/1 29",
+          "Đat muc tieu tleng Đửc và du hoc",
+          "Chi NHANH TP, HA noi",
+          "Tieu chuín Thử3, 5 18415 20,35 o/1 04",
+          "ChI NHAnH TP. HO CHÍ MINH",
+          "Tiêu chuán Thứ2, 4 6 20.30 O6h - 22",
+          "Tieu chuan Thử 3,5 18:15 20.30 24h 06"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "gggggggghh.png",
+    "primary_text": "NHẬP CUỘC ĐƯỜNG ĐUA TIẾNG ĐỨC THÁNG 11, XÂY DỰNG NỀN TẢNG A1 VỮNG VÀNG CÙNG GERMAN LINK Trên hành trình chinh phục giấc mơ du học Đức, tiếng Đức chính là chìa",
+    "headline": "Liên hệ tới German Link để được tư vấn Lộ trình học đúng",
+    "description": "tiến độ > >",
+    "cta": "Gửi Tin Nhắn",
+    "display_link": "MESSENGER",
+    "text_in_image": "ĐĂNG KÝ Đóng hònh xuyên suổt từ Việt Nam Hoc vui, có dộng luc nhờ môi trườn | BỆ PHÓNG VỮNG CHẮC CHO SỰ NG | GERMAN | LINK | KHÓA HỌC LICH HOC GIỜ HOC | Tang toc Thu 2- 6 08,00 12-00 3o/1 25 | Tong tõc Thứ 2. 6 13.00 - 17-00 05/1. 3C | KHÓA HỌC LỊCH HỌC CIỜ HỌC THƠI CI | Táng tóc Ihứ 2. 6 08415 11,30 25/1 19 | Tang toc Thứ 2 - 6 13-30 16.45 o4/1 29 | Đat muc tieu tleng Đửc và du hoc | Chi NHANH TP, HA noi | Tieu chuín Thử3, 5 18415 20,35 o/1 04 | ChI NHAnH TP. HO CHÍ MINH | Tiêu chuán Thứ2, 4 6 20.30 O6h - 22 | Tieu chuan Thử 3,5 18:15 20.30 24h 06",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en) | Cảnh báo schema: 1"
+  },
+  "layer1": {
+    "topic": "shopping",
+    "sentiments": [
+      "loving",
+      "cheerful"
+    ],
+    "strategies": [
+      "Contrast",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Gửi Tin Nhắn",
+      "reason": "ĐĂNG KÝ Đóng hònh xuyên suổt từ Việt Nam Hoc vui, có dộng luc nhờ môi trườn"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Reciprocity",
+      "Authority"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "ĐĂNG KÝ Đóng hònh xuyên suổt từ Việt Nam Hoc vui, có dộng luc nhờ môi trườn | BỆ PHÓNG VỮNG CHẮC CHO SỰ NG | GERMAN | LINK | KHÓA HỌC LICH HOC GIỜ HOC | Tang to",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Nhiều ảnh (Album)",
+    "grid_layout": "luoi_18x7",
+    "so_anh_con": 126,
+    "aspect_ratio": "9:16 (dọc đứng)",
+    "kich_thuoc_media": {
+      "bbox": [
+        84,
+        133,
+        452,
+        715
+      ],
+      "width": 368,
+      "height": 582,
+      "exact_ratio": 0.6323
+    },
+    "layout_type": "Chia đôi / so sánh / lưới nhiều mục",
+    "visual_style": "Bố cục chia đôi / so sánh / lưới nhiều mục với bảng màu chủ đạo #FFFFFF, #E1DBDA, #F7F7F8",
+    "color_palette": [
+      "#FFFFFF",
+      "#E1DBDA",
+      "#F7F7F8"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Trên-Phải",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Lưới nhiều góc nhìn sản phẩm",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Trung bình (3-5 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Mô tả tính năng"
+      }
+    },
+    "notes": "Tỷ lệ khung 9:16, trọng tâm Trên-Phải"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "promise_text": "ĐĂNG KÝ Đóng hònh xuyên suổt từ Việt Nam Hoc vui, có dộng luc nhờ môi trườn",
+    "price": null,
+    "conditions": [
+      "Thời gian"
+    ],
+    "conditions_text": "Áp dụng theo điều kiện nêu trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Website"
+      ],
+      "cta_text": "Gửi Tin Nhắn",
+      "link": "MESSENGER"
+    },
+    "completeness": "Đủ",
+    "evidence": "Liên hệ tới German Link để được tư vấn Lộ trình học đúng",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

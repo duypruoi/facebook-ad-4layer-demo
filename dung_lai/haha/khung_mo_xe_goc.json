@@ -1,0 +1,132 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "haha",
+    "status": "draft",
+    "split": "unassigned",
+    "meta": {
+      "advertiser": "Huy Thanh Jewelry",
+      "language": "vi",
+      "library_id": null,
+      "start_date": null
+    },
+    "creative": {
+      "image_file": "anh_test\\haha.png",
+      "notes": "Tự nhận diện từ ảnh: primary_text, cta, display_link, text_in_image",
+      "primary_text": "BẠN ĐỜI - BST NHẪN CẦU HÔN 2026 💍\nTham khảo ngay tại: https://q.me-qr.com/l/cauhonBandoi... Xem thêm",
+      "headline": null,
+      "description": null,
+      "cta": "Xem thêm",
+      "display_link": "https://q.me-qr.com/l/cauhonBandoi...",
+      "text_in_image": "Nhẫn cầu hôn Bạn Đời"
+    },
+    "layer1": {
+      "topic": "shopping",
+      "sentiments": [
+        "feminine",
+        "fashionable",
+        "loving"
+      ],
+      "strategies": [
+        "Literal"
+      ],
+      "symbolism": [
+        "Nhẫn cầu hôn",
+        "Tình yêu"
+      ],
+      "action_reason": {
+        "action": "Xem thêm bộ sưu tập nhẫn cầu hôn",
+        "reason": "Giới thiệu bộ sưu tập nhẫn cầu hôn mới cho năm 2026 với thiết kế tinh tế"
+      }
+    },
+    "layer2": {
+      "overall": [
+        "Fashionable",
+        "Feminine"
+      ],
+      "by_field": {
+        "primary_text": {
+          "status": "labeled",
+          "strategies": [
+            "Fashionable"
+          ]
+        },
+        "headline": {
+          "status": "none",
+          "strategies": []
+        },
+        "description": {
+          "status": "none",
+          "strategies": []
+        },
+        "image": {
+          "status": "labeled",
+          "strategies": [
+            "Feminine",
+            "Fashionable"
+          ]
+        }
+      },
+      "hard_pairs": null,
+      "missing_label": false,
+      "wanted_label": null,
+      "evidence": "Hình ảnh trưng bày các mẫu nhẫn cầu hôn thiết kế thanh lịch, sang trọng kết hợp màu sắc hồng pastel phù hợp phái nữ.",
+      "notes": null
+    },
+    "layer3": {
+      "format": "Carousel",
+      "aspect_ratio": "1:1 (vuông)",
+      "layout_type": "Chia đôi / so sánh / lưới nhiều mục",
+      "components": {
+        "logo": true,
+        "product": true,
+        "human": false,
+        "overlay_text": true
+      },
+      "positions": {
+        "logo": "Trên-Trái",
+        "product": "Toàn khung / trải đều",
+        "text_block": "Giữa-Phải"
+      },
+      "focal_element": "Chiếc nhẫn đính kim cương chủ đạo",
+      "text_ratio": "20-50%",
+      "text_fields": {
+        "primary": {
+          "role": "Kể chuyện / giới thiệu",
+          "length": "Ngắn (<3 dòng)",
+          "truncated": "Có"
+        },
+        "headline": {
+          "role": "Khác"
+        },
+        "description": {
+          "role": "Khác"
+        }
+      },
+      "notes": "Quảng cáo dạng carousel hiển thị nhiều mẫu nhẫn và thông tin bộ sưu tập"
+    },
+    "layer4": {
+      "has_offer": false,
+      "promise_types": [
+        "Không có offer"
+      ],
+      "promise_text": null,
+      "price": null,
+      "conditions": [
+        "Không áp dụng (không có offer)"
+      ],
+      "conditions_text": null,
+      "how_to_get": {
+        "channels": [
+          "Website",
+          "Nút CTA"
+        ],
+        "cta_text": "Xem thêm",
+        "link": "https://q.me-qr.com/l/cauhonBandoi"
+      },
+      "completeness": "Không áp dụng (không có offer)",
+      "evidence": "Bài viết giới thiệu bộ sưu tập mới không kèm theo chương trình ưu đãi hay giảm giá cụ thể.",
+      "notes": null
+    }
+  }
+]

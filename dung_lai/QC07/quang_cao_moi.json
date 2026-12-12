@@ -1,0 +1,72 @@
+{
+  "id": "QC07_MOI",
+  "nguon": "QC07",
+  "phuong_an": 1,
+  "san_pham": "Nha khoa Tâm An, tặng gói lấy cao răng và khám tổng quát 0 đồng cho khách hàng bình luận 0Đ, áp dụng cả tuần tại 2 cơ sở 120 Cầu Giấy và 45 Phố Huế, hotline 0988 112 233",
+  "creative": {
+    "primary_text": "Khám phá Nha khoa Tâm An — lựa chọn mới được thiết kế chỉn chu cho nhu cầu mỗi ngày của bạn. Không chỉ chú trọng vào độ bền và tính thẩm mỹ trong từng chi tiết, chúng tôi còn mang đến chính sách hỗ trợ rõ ràng để bạn an tâm lựa chọn. Đặc biệt trong đợt này: Giảm trực tiếp 50.000đ (giá gốc 250.000đ) cho Nha khoa Tâm An (tặng gói lấy cao răng và khám tổng quát 0 đồng cho khách hàng bình luận 0Đ, áp dụng cả tuần tại 2 cơ sở 120 Cầu Giấy và 45 Phố Huế, hotline 0988 112 233). Số lượng ưu đãi giới hạn trong đợt mở bán này. Hãy để lại thông tin hoặc nhấn đặt hàng ngay ngay hôm nay để nhận tư vấn chi tiết!",
+    "headline": null,
+    "description": null,
+    "cta": "Đặt hàng ngay",
+    "display_link": null,
+    "text_in_image": [
+      "NHA KHOA TÂM AN",
+      "ƯU ĐÃI HÔM NAY"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Sản phẩm Nha khoa Tâm An đặt nổi bật theo bố cục Chữ là chủ đạo",
+    "phong_cach": "Ảnh quảng cáo thương mại sắc nét, ánh sáng tự nhiên, hiện đại",
+    "mau_sac": "Tông màu hài hòa, tương phản rõ giữa chủ thể và nền",
+    "ghi_chu_bo_cuc": "Tỉ lệ 1:1 (vuông), sản phẩm ở Giữa-Phải"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Giảm trực tiếp 50.000đ (giá gốc 250.000đ) cho Nha khoa Tâm An (tặng gói lấy cao răng và khám tổng quát 0 đồng cho khách hàng bình luận 0Đ, áp dụng cả tuần tại 2 cơ sở 120 Cầu Giấy và 45 Phố Huế, hotline 0988 112 233)",
+    "dieu_kien": "Số lượng ưu đãi giới hạn trong đợt mở bán này.",
+    "cach_nhan": "Không thấy",
+    "gia_dinh": false
+  },
+  "bang_chung": {
+    "Concreteness": "Nha khoa Tâm An",
+    "Guarantees": "Nha khoa Tâm An",
+    "Overcoming Resistance": "Nha khoa Tâm An"
+  },
+  "kiem_dinh": {
+    "quang_cao_goc": "QC07",
+    "phuong_an": 1,
+    "che_do": "rule",
+    "chong_sao_chep": {
+      "primary_text": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 2,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[0]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      },
+      "text_in_image[1]": {
+        "ti_le_cum_3_tu_trung": 0.0,
+        "doan_trung_dai_nhat_tu": 0,
+        "nghi_sao_chep": false
+      }
+    },
+    "loi_cau_truc": [],
+    "vong_kin": {
+      "phuong_phap": "rule (offline)",
+      "L2_tong_the_Jaccard": 0.2,
+      "L4_co_offer_khop": true,
+      "L4_loai_uu_dai_Jaccard": 0.33,
+      "L4_dieu_kien_Jaccard": 0.0,
+      "L4_kenh_nhan_Jaccard": 0.0,
+      "vai_tro_o_chu_khop": {
+        "primary_text": true,
+        "headline": true,
+        "description": true
+      },
+      "luu_y": "So sánh vòng kín trên các trường suy ra được từ nội dung chữ và nút CTA."
+    },
+    "diem_chat_luong": 105.3
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rrrrrrrrrr_moi",
+  "nguon_goc": "rrrrrrrrrr",
+  "meta": {
+    "advertiser": "Kẹo Dẻo Ngon Vị Trái Cây Tự Nhiên"
+  },
+  "creative": {
+    "primary_text": "Thèm ngọt nhưng sợ tăng cân? Khám phá ngay dòng kẹo dẻo trái cây nguyên chất thượng hạng giúp đánh thức năng lượng tức thì chỉ trong một nốt nhạc! Cam kết 100% hương vị tự nhiên từ nước ép trái cây thật, không chất bảo quản độc hại, an toàn tuyệt đối cho sức khỏe cả gia đình bạn. Đặc biệt, chúng tôi cam kết hoàn tiền 100% nếu bạn không hài lòng về độ mềm dẻo và hương thơm tự nhiên ngay lần nếm thử đầu tiên. Cơ hội vàng chỉ dành cho 50 khách hàng nhanh tay nhất trong ngày hôm nay: Mua ngay 1 hộp kẹo dẻo lớn sẽ được tặng ngay 1 gói vị mix cao cấp trị giá 50k với mức giá ưu đãi cực sốc chưa từng có. Số lượng có hạn, nhanh tay nhắn tin ngay cho chúng tôi qua khung chat để nhận trọn bộ ưu đãi độc quyền này trước khi hết hàng!",
+    "headline": "Mua 1 Tặng 1 Ngay",
+    "description": null,
+    "cta": "Gửi tin nhắn",
+    "display_link": "keodeotraicay.vn",
+    "text_in_image": [
+      "Kẹo Dẻo Trái Cây",
+      "Mua 1 Tặng 1 Hôm Nay"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Hộp kẹo dẻo trái cây bao bì màu vàng rực rỡ nổi bật ở chính giữa, xung quanh là những viên kẹo dẻo đầy màu sắc tươi tắn.",
+    "boi_canh": "Poster quảng cáo đồ họa sạch sẽ, nền xanh dương #005A9C và trắng #FFFFFF làm nổi bật sản phẩm bao bì vàng #FACC15, ánh sáng Studio sắc nét.",
+    "bang_mau": "#005A9C, #FFFFFF, #FACC15"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Mua 1 hộp kẹo dẻo lớn tặng ngay 1 gói vị mix cao cấp",
+    "dieu_kien": "Dành cho 50 khách hàng nhanh tay nhất trong ngày",
+    "cach_nhan": "Nhắn tin trực tiếp qua nút CTA"
+  },
+  "bang_chung": {
+    "Guarantees": "Cam kết hoàn tiền 100% nếu bạn không hài lòng về độ mềm dẻo và hương thơm tự nhiên ngay lần nếm thử đầu tiên.",
+    "Scarcity": "Cơ hội vàng chỉ dành cho 50 khách hàng nhanh tay nhất trong ngày hôm nay",
+    "Concreteness": "Cam kết 100% hương vị tự nhiên từ nước ép trái cây thật, không chất bảo quản độc hại"
+  },
+  "prompt_anh": "A clean graphic advertising poster for fruit jelly candy. In the exact center, a vibrant yellow packaging box of fruit jelly surrounded by colorful gummy candies. The background is a clean combination of deep blue (#005A9C) and crisp white (#FFFFFF). High-end studio lighting, sharp details, commercial product photography style, vibrant color palette featuring #005A9C, #FFFFFF, and #FACC15."
+}
