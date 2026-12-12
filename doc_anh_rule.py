@@ -268,7 +268,7 @@ class _RapidOcrAdapter:
 
 def _get_easy_ocr():
     global _EASY_OCR_READER, _EASY_OCR_UNAVAILABLE
-    if _EASY_OCR_UNAVAILABLE:
+    if os.environ.get("RENDER") or _EASY_OCR_UNAVAILABLE:
         return None
     if _EASY_OCR_READER is None:
         try:
@@ -540,6 +540,8 @@ def _trung_lap_mo(cand_clean: str, existing_list: list[str]) -> bool:
 
 
 def _ocr_vung_anh(crop_img: Image.Image, scale: float = 2.0, is_media: bool = False) -> tuple[list[dict], str]:
+    if os.environ.get("RENDER"):
+        return [], "Pillow (hình học 3×3 & màu sắc - Cloud Lite)"
     cw, ch = crop_img.size
     if cw < 10 or ch < 10:
         return [], ""
