@@ -766,7 +766,7 @@ def sinh_anh_quang_cao_moi(
                     "contents": [{"parts": req_parts}],
                     "generationConfig": {"responseModalities": ["TEXT", "IMAGE"]},
                 }
-                res = _http_post_json(url, payload, timeout=15)
+                res = _http_post_json(url, payload, timeout=50)
                 for cand in res.get("candidates") or []:
                     for part in (cand.get("content") or {}).get("parts") or []:
                         inline = part.get("inlineData") or part.get("inline_data")
@@ -830,7 +830,7 @@ def sinh_anh_quang_cao_moi(
                     "",
                 ))
                 req = urllib.request.Request(poll_url, headers={"User-Agent": "Mozilla/5.0"})
-                with urllib.request.urlopen(req, timeout=12) as resp:
+                with urllib.request.urlopen(req, timeout=30) as resp:
                     ctype = resp.headers.get("Content-Type", "")
                     img_bytes = resp.read()
                     if "image" in ctype and len(img_bytes) > 4000:
@@ -1821,14 +1821,6 @@ class DemoHandler(BaseHTTPRequestHandler):
                         old_f.unlink(missing_ok=True)
                     saved_img = anh_dir / f"{ad_id}{ext}"
                     saved_img.write_bytes(base64.b64decode(anh_b64))
-                    try:
-                        from PIL import Image
-                        with Image.open(saved_img) as im_up:
-                            if max(im_up.size) > 1200:
-                                im_up.thumbnail((1200, 1200))
-                                im_up.save(saved_img)
-                    except Exception:
-                        pass
                     anh_su_dung = str(saved_img.relative_to(ROOT))
                     if step_action in ("moxe", "both"):
                         khung_moxe_path.unlink(missing_ok=True)
@@ -1953,7 +1945,7 @@ class DemoHandler(BaseHTTPRequestHandler):
                         vk_moi = phan_tich_nguoc_4_lop(
                             qc_moi_data,
                             bo_khung_data,
-                            img_path=str(img_moi_f) if (img_moi_f and mode == "rule") else None,
+                            img_path=str(img_moi_f) if img_moi_f else None,
                             mode=mode,
                         )
                         ghi_json(out_dir / "bao_cao_vong_kin_4_lop.json", vk_moi)
