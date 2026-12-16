@@ -302,7 +302,7 @@ Trả về DUY NHẤT JSON hợp lệ (không markdown) theo mẫu:
 }}"""
 
     models = []
-    for m in (os.environ.get("MO_HINH"), "gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-2.5-flash-lite"):
+    for m in (os.environ.get("MO_HINH"), "gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.5-flash-lite"):
         if m and m not in models:
             models.append(m)
 
