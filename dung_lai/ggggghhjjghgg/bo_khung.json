@@ -1,0 +1,127 @@
+{
+  "id_goc": "ggggghhjjghgg",
+  "lop1": {
+    "chu_de": "shopping",
+    "cam_xuc_nguoi_xem": [
+      "loving",
+      "cheerful"
+    ],
+    "thu_phap_hinh_anh": [
+      "Contrast",
+      "Literal"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Reciprocity"
+    ],
+    "theo_o": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Reciprocity"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Reciprocity"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Reciprocity"
+        ]
+      }
+    }
+  },
+  "lop3": {
+    "dang": "Nhiều ảnh (Album)",
+    "kieu_luoi_anh": "luoi_4x2",
+    "so_anh_con": 8,
+    "ti_le_khung": "1:1 (vuông)",
+    "kieu_bo_cuc": "Chia đôi / so sánh / lưới nhiều mục",
+    "phong_cach_do_hoa": "Bố cục chia đôi / so sánh / lưới nhiều mục với bảng màu chủ đạo #F9F9FA, #343045, #BEB5A4",
+    "bang_mau": [
+      "#F9F9FA",
+      "#343045",
+      "#BEB5A4"
+    ],
+    "diem_nhan_thi_giac": "Lưới nhiều góc nhìn sản phẩm",
+    "vi_tri": {
+      "logo": "Trên-Trái",
+      "product": "Giữa-Phải",
+      "text_block": "Trên-Giữa"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "thanh_phan": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "o_chu": {
+      "primary_text": {
+        "co_hien_thi": true,
+        "vai_tro": "Nêu offer",
+        "do_dai": "Ngắn (<3 dòng)",
+        "so_tu_muc_tieu": 21,
+        "so_doan_muc_tieu": 1
+      },
+      "headline": {
+        "co_hien_thi": true,
+        "vai_tro": "Nêu offer",
+        "so_tu_muc_tieu": 3
+      },
+      "description": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy",
+        "so_tu_muc_tieu": 0
+      },
+      "cta": {
+        "co_hien_thi": true,
+        "vai_tro": "Kêu gọi hành động",
+        "so_tu_muc_tieu": 3
+      },
+      "display_link": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy"
+      },
+      "text_in_image": {
+        "co_hien_thi": true,
+        "so_tu_muc_tieu": 45,
+        "so_doan_muc_tieu": 10
+      }
+    },
+    "kich_thuoc_media": {
+      "bbox": [
+        120,
+        126,
+        747,
+        667
+      ],
+      "width": 627,
+      "height": 541,
+      "exact_ratio": 1.159
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "loai_dieu_kien": [
+      "Không thấy điều kiện"
+    ],
+    "kenh_nhan": [
+      "Nút CTA",
+      "Nhắn tin"
+    ],
+    "du_3_phan": "Thiếu 1 phần"
+  }
+}

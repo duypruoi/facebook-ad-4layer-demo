@@ -1,0 +1,324 @@
+{
+  "schema_version": "1.0",
+  "id": "uuuuuuuuuuuuuuuuuuuu",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "The IELTS Workshop",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)",
+    "kich_thuoc_anh": "777x800",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 29,
+        "so_ky_tu": 122,
+        "so_doan": 1,
+        "cac_doan": [
+          "🔥 Cập nhật LỊCH KHAI GIẢNG các lớp IELTS BAO ĐỖ - CHĂM SÓC 1:1 - Học trực tiếp cùng thầy TÙNG ĐẶNG 9.0 VÀ THẦY CÔ TOP 1..."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 11,
+        "so_ky_tu": 55,
+        "so_doan": 1,
+        "cac_doan": [
+          "Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Gửi tin nhắn"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "MESSENGER"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 455,
+        "so_ky_tu": 2189,
+        "so_doan": 113,
+        "cac_doan": [
+          "NHẬN SUẤT HỌC THỬ MIỄN PHÍ KHÓA HỌC IELTS CHĂM SÓC 1-1",
+          "Còn 25 lượt",
+          "Dành cho học sinh cấp 2 - 3 xuất phát sớm, luyện thi theo ma trận đề thi IELTS mới nhất 2026, kết hợp điều chỉnh theo chương trình tiếng Anh phổ thông",
+          "Bao đỗ 7.5+ IELTS và cá nhân hóa theo năng lực học tập",
+          "Thay thế học thêm riêng lẻ IELTS - tiếng Anh, giảm tải áp lực học tập & thi cử cuối cấp",
+          "ĐĂNG KÝ TƯ VẤN LỘ TRÌNH THEO MỤC TIÊU",
+          "CHÍNH SÁCH HỌC PHÍ THÁNG NÀY",
+          "Cam kết đầu ra",
+          "Số buổi",
+          "Mức giảm giá",
+          "Quà tặng",
+          "SOPHOMORE 2.5 -> 3.5 IELTS",
+          "28 buổi",
+          "845.000 VNĐ",
+          "3 - 12 BUỔI BỔ TRỢ CHUYÊN SÂU KỸ NĂNG YẾU (giá gốc: 800.000VNĐ)",
+          "JUNIOR 3.5 -> 4.5+ IELTS",
+          "28 buổi",
+          "2.680.000 VNĐ",
+          "KHÓA LUYỆN ĐỀ NGHE - ĐỌC (giá gốc: 5.000.000VNĐ)",
+          "PR E-SENIOR 4.5 -> 5.5+ IELTS",
+          "30 buổi",
+          "5.820.000 VNĐ",
+          "EBOOK BÀI MẪU BIÊN SOẠN BỞI THẦY TÙNG VÀ GV 9.0 IELTS (giá gốc: 1.500.000VNĐ)",
+          "SENIOR 5.5 -> 6.0+ IELTS 6.0 -> 6.5+ IELTS",
+          "32 buổi",
+          "7.920.000 VNĐ",
+          "MASTER 6.0 -> 7.0+ IELTS 6.5 -> 7.5+ IELTS",
+          "43 buổi",
+          "11.655.000 VNĐ",
+          "XEM BẢNG HỌC PHÍ",
+          "THẦY ĐẶNG TRẦN TÙNG 9.0 IELTS",
+          "LỊCH KHAI GIẢNG THÁNG 3 Cơ sở Thanh Xuân",
+          "LỚP",
+          "KHAI GIẢNG",
+          "BUỔI HỌC",
+          "GIỜ HỌC",
+          "KHỐI TRÌNH ĐỘ",
+          "FRESHMAN",
+          "FM954",
+          "20/3",
+          "T3 - 4 - 6",
+          "6:00 - 8:00 PM",
+          "Cơ bản",
+          "SOPHOMORE",
+          "S01064",
+          "20/3",
+          "T3 - 5 - 7",
+          "6:00 - 8:00 PM",
+          "Cơ bản",
+          "JUNIOR",
+          "JK0995",
+          "20/3",
+          "T3 - 4 - 6",
+          "8:15 - 10:15 PM",
+          "Làm quen về IELTS",
+          "JK0996",
+          "21/3",
+          "T3 - 5 - 7",
+          "6:00 - 8:00 PM",
+          "PR E-SENIOR",
+          "P5462",
+          "6/4",
+          "T3 - 5 - 7",
+          "8:15 - 10:15 PM",
+          "Chuyên sâu về IELTS",
+          "SENIOR",
+          "SR718",
+          "26/3",
+          "T3 - 5 - 7",
+          "6:00 - 8:00 PM",
+          "Chuyên sâu về IELTS",
+          "MASTER",
+          "M758",
+          "4/4",
+          "T3 - 5 - 7",
+          "6:00 - 8:00 PM",
+          "Chuyên sâu về IELTS",
+          "LỊCH KHAI GIẢNG THÁNG 3 Cơ sở Linh Đàm",
+          "FM955",
+          "29/3",
+          "T3 - 5 - 7",
+          "8:15 - 10:15 PM",
+          "S01066",
+          "16/3",
+          "T3 - 4 - 6",
+          "6:00 - 8:00 PM",
+          "JK0998",
+          "16/3",
+          "T3 - 5 - 7",
+          "6:00 - 8:00 PM",
+          "P5464",
+          "28/3",
+          "T3 - 5 - 7",
+          "6:00 - 8:00 PM",
+          "SR720",
+          "24/3",
+          "T3 - 5 - 7",
+          "8:15 - 10:15 PM",
+          "SR721",
+          "24/3",
+          "T3 - 5 - 7",
+          "6:00 - 8:00 PM",
+          "M759",
+          "14/3",
+          "T3 - 5 - 7",
+          "8:15 - 10:15 PM",
+          "LỊCH KHAI GIẢNG THÁNG 3 Cơ sở Times City",
+          "+ 12",
+          "BỔ TRỢ CHUYÊN SÂU Writing/Speaking Reading/Listening - 50 buổi hoặc 25+ 50 buổi khóa tiêu chuẩn",
+          "BTCE",
+          "Theo nhu cầu",
+          "Theo nhu cầu",
+          "Chuyên sâu"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "uuuuuuuuuuuuuuuuuuuu.png",
+    "primary_text": "🔥 Cập nhật LỊCH KHAI GIẢNG các lớp IELTS BAO ĐỖ - CHĂM SÓC 1:1 - Học trực tiếp cùng thầy TÙNG ĐẶNG 9.0 VÀ THẦY CÔ TOP 1...",
+    "headline": "Đăng ký sớm tặng thêm Khóa Luyện Đề Listening & Reading",
+    "description": null,
+    "cta": "Gửi tin nhắn",
+    "display_link": "MESSENGER",
+    "text_in_image": "NHẬN SUẤT HỌC THỬ MIỄN PHÍ KHÓA HỌC IELTS CHĂM SÓC 1-1 | Còn 25 lượt | Dành cho học sinh cấp 2 - 3 xuất phát sớm, luyện thi theo ma trận đề thi IELTS mới nhất 2026, kết hợp điều chỉnh theo chương trình tiếng Anh phổ thông | Bao đỗ 7.5+ IELTS và cá nhân hóa theo năng lực học tập | Thay thế học thêm riêng lẻ IELTS - tiếng Anh, giảm tải áp lực học tập & thi cử cuối cấp | ĐĂNG KÝ TƯ VẤN LỘ TRÌNH THEO MỤC TIÊU | CHÍNH SÁCH HỌC PHÍ THÁNG NÀY | Cam kết đầu ra | Số buổi | Mức giảm giá | Quà tặng | SOPHOMORE 2.5 -> 3.5 IELTS | 28 buổi | 845.000 VNĐ | 3 - 12 BUỔI BỔ TRỢ CHUYÊN SÂU KỸ NĂNG YẾU (giá gốc: 800.000VNĐ) | JUNIOR 3.5 -> 4.5+ IELTS | 28 buổi | 2.680.000 VNĐ | KHÓA LUYỆN ĐỀ NGHE - ĐỌC (giá gốc: 5.000.000VNĐ) | PR E-SENIOR 4.5 -> 5.5+ IELTS | 30 buổi | 5.820.000 VNĐ | EBOOK BÀI MẪU BIÊN SOẠN BỞI THẦY TÙNG VÀ GV 9.0 IELTS (giá gốc: 1.500.000VNĐ) | SENIOR 5.5 -> 6.0+ IELTS 6.0 -> 6.5+ IELTS | 32 buổi | 7.920.000 VNĐ | MASTER 6.0 -> 7.0+ IELTS 6.5 -> 7.5+ IELTS | 43 buổi | 11.655.000 VNĐ | XEM BẢNG HỌC PHÍ | THẦY ĐẶNG TRẦN TÙNG 9.0 IELTS | LỊCH KHAI GIẢNG THÁNG 3 Cơ sở Thanh Xuân | LỚP | KHAI GIẢNG | BUỔI HỌC | GIỜ HỌC | KHỐI TRÌNH ĐỘ | FRESHMAN | FM954 | 20/3 | T3 - 4 - 6 | 6:00 - 8:00 PM | Cơ bản | SOPHOMORE | S01064 | 20/3 | T3 - 5 - 7 | 6:00 - 8:00 PM | Cơ bản | JUNIOR | JK0995 | 20/3 | T3 - 4 - 6 | 8:15 - 10:15 PM | Làm quen về IELTS | JK0996 | 21/3 | T3 - 5 - 7 | 6:00 - 8:00 PM | PR E-SENIOR | P5462 | 6/4 | T3 - 5 - 7 | 8:15 - 10:15 PM | Chuyên sâu về IELTS | SENIOR | SR718 | 26/3 | T3 - 5 - 7 | 6:00 - 8:00 PM | Chuyên sâu về IELTS | MASTER | M758 | 4/4 | T3 - 5 - 7 | 6:00 - 8:00 PM | Chuyên sâu về IELTS | LỊCH KHAI GIẢNG THÁNG 3 Cơ sở Linh Đàm | FM955 | 29/3 | T3 - 5 - 7 | 8:15 - 10:15 PM | S01066 | 16/3 | T3 - 4 - 6 | 6:00 - 8:00 PM | JK0998 | 16/3 | T3 - 5 - 7 | 6:00 - 8:00 PM | P5464 | 28/3 | T3 - 5 - 7 | 6:00 - 8:00 PM | SR720 | 24/3 | T3 - 5 - 7 | 8:15 - 10:15 PM | SR721 | 24/3 | T3 - 5 - 7 | 6:00 - 8:00 PM | M759 | 14/3 | T3 - 5 - 7 | 8:15 - 10:15 PM | LỊCH KHAI GIẢNG THÁNG 3 Cơ sở Times City | + 12 | BỔ TRỢ CHUYÊN SÂU Writing/Speaking Reading/Listening - 50 buổi hoặc 25+ 50 buổi khóa tiêu chuẩn | BTCE | Theo nhu cầu | Theo nhu cầu | Chuyên sâu",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite | Cảnh báo kiểm tra: 1"
+  },
+  "layer1": {
+    "topic": "education",
+    "sentiments": [
+      "educated",
+      "confident",
+      "eager"
+    ],
+    "strategies": [
+      "Process",
+      "Contrast"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Đăng ký tư vấn khóa học IELTS và nhận học thử miễn phí",
+      "reason": "Cam kết đầu ra, học phí ưu đãi kèm nhiều quà tặng hấp dẫn từ giảng viên 9.0 IELTS"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Guarantees",
+      "Authority",
+      "Concreteness"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Authority",
+          "Guarantees"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Guarantees",
+          "Authority"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Cam kết đầu ra 7.5+ IELTS, Thầy Đặng Trần Tùng 9.0 IELTS, Bảng chi tiết học phí và lịch khai giảng cụ thể",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Nhiều ảnh (Album)",
+    "grid_layout": "2_tren_3_duoi",
+    "so_anh_con": 5,
+    "aspect_ratio": "Khác",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        112,
+        777,
+        676
+      ],
+      "width": 777,
+      "height": 564,
+      "exact_ratio": 1.3777
+    },
+    "layout_type": "Chia đôi / so sánh / lưới nhiều mục",
+    "visual_style": "Ảnh ghép bố cục gồm 2 ảnh poster phía trên và 3 ảnh lịch khai giảng chi tiết phía dưới, tone màu vàng cam chủ đạo.",
+    "color_palette": [
+      "#FBBF24",
+      "#FFFFFF",
+      "#1E293B"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Giữa",
+      "product": "Giữa-Giữa",
+      "text_block": "Toàn khung / trải đều"
+    },
+    "focal_element": "Tiêu đề học thử miễn phí và bảng chính sách học phí",
+    "text_ratio": ">50%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Học bổng / ưu đãi tổ chức",
+      "Mua 1 tặng 1 / tặng kèm",
+      "Giảm giá số tiền cố định"
+    ],
+    "promise_text": "Nhận suất học thử miễn phí, giảm giá học phí từ 845.000 VNĐ đến 11.655.000 VNĐ, tặng buổi bổ trợ, khóa luyện đề và ebook bài mẫu",
+    "price": null,
+    "conditions": [
+      "Thời gian",
+      "Số lượng"
+    ],
+    "conditions_text": "Áp dụng trong tháng này, còn 25 lượt, dành cho học sinh cấp 2-3",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Nhắn tin"
+      ],
+      "cta_text": "Gửi tin nhắn",
+      "link": "MESSENGER"
+    },
+    "completeness": "Đủ",
+    "evidence": "Phần ưu đãi học thử miễn phí, bảng chính sách học phí và quà tặng kèm theo",
+    "notes": ""
+  }
+}

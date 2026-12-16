@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0",
+  "id": "QC_TESTjjjjjjjfff",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "'",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "867x836",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 39,
+        "so_ky_tu": 168,
+        "so_doan": 1,
+        "cac_doan": [
+          "SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút \"Đăng ký\" để nhận E-coupon tặng 01 Bơ lạt tự nhiên TH true BUTTER 100g (10 gói x 10g) khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhi"
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 18,
+        "so_doan": 1,
+        "cac_doan": [
+          "NHÂN NGAY E-COUPON"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Đăng Ký Ngay"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "MESSENGER"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 46,
+        "so_ky_tu": 222,
+        "so_doan": 11,
+        "cac_doan": [
+          "TH truemart",
+          "NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ",
+          "Tặng 1 Bơ lạt tự nhiên TH true BUTTER 100 g",
+          "Khi mua hóa dơn từ 100.000 dổng có Bơ hoặc Phomat TH",
+          "true true",
+          "TI TII",
+          "10 1",
+          "TI TH",
+          "DUNER BUITER 128",
+          "106 196",
+          "1e"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "QC_TESTjjjjjjjfff.png",
+    "primary_text": "SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút \"Đăng ký\" để nhận E-coupon tặng 01 Bơ lạt tự nhiên TH true BUTTER 100g (10 gói x 10g) khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhi",
+    "headline": "NHÂN NGAY E-COUPON",
+    "description": null,
+    "cta": "Đăng Ký Ngay",
+    "display_link": "MESSENGER",
+    "text_in_image": "TH truemart | NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Tặng 1 Bơ lạt tự nhiên TH true BUTTER 100 g | Khi mua hóa dơn từ 100.000 dổng có Bơ hoặc Phomat TH | true true | TI TII | 10 1 | TI TH | DUNER BUITER 128 | 106 196 | 1e",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en) | Cảnh báo schema: 1"
+  },
+  "layer1": {
+    "topic": "shopping",
+    "sentiments": [
+      "loving",
+      "cheerful"
+    ],
+    "strategies": [
+      "Contrast",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Đăng Ký Ngay",
+      "reason": "TH truemart"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Reciprocity",
+      "Scarcity"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Reciprocity"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "TH truemart | NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Tặng 1 Bơ lạt tự nhiên TH true BUTTER 100 g | Khi mua hóa dơn từ 100.000 dổng có Bơ hoặc Phomat TH | true ",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Nhiều ảnh (Album)",
+    "grid_layout": "1_hang_3_cot",
+    "so_anh_con": 3,
+    "aspect_ratio": "1.91:1 (ngang)",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        125,
+        867,
+        752
+      ],
+      "width": 867,
+      "height": 627,
+      "exact_ratio": 1.3828
+    },
+    "layout_type": "Chia đôi / so sánh / lưới nhiều mục",
+    "visual_style": "Bố cục chia đôi / so sánh / lưới nhiều mục với bảng màu chủ đạo #B0D7F0, #FEFEFE, #7CACC6",
+    "color_palette": [
+      "#B0D7F0",
+      "#FEFEFE",
+      "#7CACC6"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Trên-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Lưới nhiều góc nhìn sản phẩm",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Trung bình (3-5 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": "Tỷ lệ khung 1.91:1, trọng tâm Trên-Giữa"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "promise_text": "TH truemart",
+    "price": "100.000 dong",
+    "conditions": [
+      "Thời gian",
+      "Số lượng"
+    ],
+    "conditions_text": "Áp dụng theo điều kiện nêu trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Website"
+      ],
+      "cta_text": "Đăng Ký Ngay",
+      "link": "MESSENGER"
+    },
+    "completeness": "Đủ",
+    "evidence": "NHÂN NGAY E-COUPON",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ggggghhjj_moi",
+  "nguon_goc": "ggggghhjj",
+  "che_do": "rule_offline",
+  "meta": {
+    "advertiser": "Thương Hiệu Mới"
+  },
+  "creative": {
+    "primary_text": "Cùng Thương Hiệu Mới lan tỏa niềm vui rộn ràng, tươi mới tràn đầy năng lượng — Bộ.",
+    "headline": null,
+    "description": null,
+    "cta": null,
+    "display_link": null,
+    "text_in_image": [
+      "THƯƠNG HIỆU MỚI",
+      "BỘ SƯU TẬP MỚI",
+      "THIẾT KẾ TINH XẢO",
+      "XEM CHI TIẾT",
+      "PHIÊN BẢN GIỚI HẠN"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Sản phẩm & bộ nhận diện mới của Thương Hiệu Mới",
+    "boi_canh": "Thiết kế ảnh quảng cáo hoàn toàn mới theo đúng bố cục 'Người cầm hoặc dùng sản phẩm', trọng tâm tại Dưới-Phải, giữ nguyên cấu trúc 4 lớp gốc",
+    "bang_mau": "#EF7D1D, #F7CF9B, #945F36"
+  },
+  "noi_dung_offer": {
+    "hua_gi": null,
+    "dieu_kien": null,
+    "cach_nhan": "Không thấy"
+  },
+  "bang_chung": {
+    "Scarcity": "Thể hiện theo đúng bộ khung 4 lớp gốc"
+  }
+}

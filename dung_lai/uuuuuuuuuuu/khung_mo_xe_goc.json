@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "id": "uuuuuuuuuuu",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "English Speaking \"",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "853x737",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 21,
+        "so_ky_tu": 93,
+        "so_doan": 1,
+        "cac_doan": [
+          "Nhiều bạn nhắn tin hỏi: \"Anh ơi, lớp này anh có trực tiếp dạy không hay là giáo viên khác ạ?\""
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 21,
+        "so_doan": 1,
+        "cac_doan": [
+          "Dũng English Speaking"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Gửi Tin Nhắn"
+        ]
+      },
+      "display_link": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 45,
+        "so_ky_tu": 252,
+        "so_doan": 10,
+        "cac_doan": [
+          "1009 MÌNH ĐỨNG LỚP",
+          "TẤTCẢ LỚP BÊN MÌNH",
+          "LỚP MÌNH TỰ LÀM; TỰ DẠY;",
+          "TỰ CHỊU TRÁCH NHIỆM",
+          "Không thuê giáo viên dạy thay",
+          "Không chuyển giao cho ai khác",
+          "Không núp bóng trung tâm",
+          "Không vòng Iặp làm để",
+          "DŨNG ENGLISH SPEAKING",
+          "tiendung08o6@gmail com"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "uuuuuuuuuuu.png",
+    "primary_text": "Nhiều bạn nhắn tin hỏi: \"Anh ơi, lớp này anh có trực tiếp dạy không hay là giáo viên khác ạ?\"",
+    "headline": "Dũng English Speaking",
+    "description": null,
+    "cta": "Gửi Tin Nhắn",
+    "display_link": null,
+    "text_in_image": "1009 MÌNH ĐỨNG LỚP | TẤTCẢ LỚP BÊN MÌNH | LỚP MÌNH TỰ LÀM; TỰ DẠY; | TỰ CHỊU TRÁCH NHIỆM | Không thuê giáo viên dạy thay | Không chuyển giao cho ai khác | Không núp bóng trung tâm | Không vòng Iặp làm để | DŨNG ENGLISH SPEAKING | tiendung08o6@gmail com",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en) | Cảnh báo schema: 1"
+  },
+  "layer1": {
+    "topic": "shopping",
+    "sentiments": [
+      "loving",
+      "cheerful"
+    ],
+    "strategies": [
+      "Human",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Gửi Tin Nhắn",
+      "reason": "1009 MÌNH ĐỨNG LỚP"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Reciprocity"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Reciprocity"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Reciprocity"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Reciprocity"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "1009 MÌNH ĐỨNG LỚP | TẤTCẢ LỚP BÊN MÌNH | LỚP MÌNH TỰ LÀM; TỰ DẠY; | TỰ CHỊU TRÁCH NHIỆM | Không thuê giáo viên dạy thay | Không chuyển giao cho ai khác | Không",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "grid_layout": "1_khung",
+    "so_anh_con": 1,
+    "aspect_ratio": "1:1 (vuông)",
+    "kich_thuoc_media": {
+      "bbox": [
+        120,
+        126,
+        747,
+        667
+      ],
+      "width": 627,
+      "height": 541,
+      "exact_ratio": 1.159
+    },
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "visual_style": "Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #F9F9FA, #343045, #BEB5A4",
+    "color_palette": [
+      "#F9F9FA",
+      "#343045",
+      "#BEB5A4"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Giữa-Phải",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Người dùng / sản phẩm nổi bật",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": "Tỷ lệ khung 1:1, trọng tâm Giữa-Phải"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Mua 1 tặng 1 / tặng kèm"
+    ],
+    "promise_text": "1009 MÌNH ĐỨNG LỚP",
+    "price": null,
+    "conditions": [
+      "Không thấy điều kiện"
+    ],
+    "conditions_text": "Áp dụng theo điều kiện nêu trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Nhắn tin"
+      ],
+      "cta_text": "Gửi Tin Nhắn",
+      "link": null
+    },
+    "completeness": "Thiếu 1 phần",
+    "evidence": "Dũng English Speaking",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

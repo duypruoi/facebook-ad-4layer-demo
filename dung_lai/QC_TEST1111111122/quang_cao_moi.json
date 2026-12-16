@@ -1,0 +1,34 @@
+{
+  "id": "QC_TEST1111111122_moi",
+  "nguon_goc": "QC_TEST1111111122",
+  "che_do": "rule_offline",
+  "meta": {
+    "advertiser": "Thương Hiệu Mới"
+  },
+  "creative": {
+    "primary_text": "Cùng Thương Hiệu Mới lan tỏa niềm vui rộn ràng, tươi mới tràn đầy năng lượng: Bộ sưu tập & giải pháp thế.",
+    "headline": "Thương Hiệu Mới — Ưu đãi giới hạn",
+    "description": "Số lượng suất ưu đãi có hạn cho khách hàng.",
+    "cta": "Đặt hàng ngay",
+    "display_link": null,
+    "text_in_image": [
+      "THƯƠNG HIỆU MỚI",
+      "GIẢM NGAY 20%"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Sản phẩm & bộ nhận diện mới của Thương Hiệu Mới",
+    "boi_canh": "Thiết kế ảnh quảng cáo hoàn toàn mới theo đúng bố cục 'Ảnh nền toàn khung, chữ phủ lên', trọng tâm tại Dưới-Giữa, giữ nguyên cấu trúc 4 lớp gốc",
+    "bang_mau": "#D6E5E1, #794239, #2B2B28"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "giảm ngay 20% trực tiếp",
+    "dieu_kien": "Số lượng suất ưu đãi có hạn cho khách hàng đăng ký sớm",
+    "cach_nhan": "Nút CTA"
+  },
+  "bang_chung": {
+    "Concreteness": "Thể hiện theo đúng bộ khung 4 lớp gốc",
+    "Authority": "Thể hiện theo đúng bộ khung 4 lớp gốc",
+    "Scarcity": "Thể hiện theo đúng bộ khung 4 lớp gốc"
+  }
+}

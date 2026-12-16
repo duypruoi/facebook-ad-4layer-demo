@@ -609,6 +609,72 @@
       "cac_van_de_ghi_nhan": [
         "Độ khớp chiến thuật Lớp 2 còn thấp (0.5)."
       ]
+    },
+    {
+      "id": "QC_TEST1111111122",
+      "thoi_gian": "2026-12-12 20:35:00",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (Báo Thanh Niên | Ngành: clothing | Điểm nhấn: Khối tiêu đề & sản phẩm trung tâm | 88O INTERNATIONAL | Báo Thanh Niên | CHỈ CÒN 1.200 SUẤT HỖ TRỢ 70% HỌC PHÍ IELTS VÀ TIẾNG ANH GIAO TIẾP TRỰC TUYẾN CUỐI CÙNG\" | 88O INTERNATIONAL | S8O | Bố cục ảnh nền toàn khung, chữ phủ lên với bảng màu chủ đạo #D6E5E1, #794239, #2B2B28), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.7812,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.5)."
+      ]
+    },
+    {
+      "id": "QC_TESTjjjjjjj",
+      "thoi_gian": "2026-12-13 19:28:22",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (TH true mart | Ngành: shopping | Điểm nhấn: Tháp sản phẩm bơ TH true BUTTER ở trung tâm | Nhận E-coupon tặng 01 Bơ lạt tự nhiên TH true BUTTER 100g (10 gói x 10g) | NHẬN NGAY E-COUPON | SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút “Đăng ký” để nhận E-coupon tặng 01 Bơ lạt tự nhiên TH true BUTTER 100g (10 gói x 10g) khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhi... | NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Tặng 1 Bơ lạt tự nhiên TH true BUTTER 100 g Khi mua hóa đơn từ 100.000 đồng có Bơ hoặc Phomat TH | TH true mart | Poster quảng cáo đồ họa 2D/3D tươi sáng, nền xanh nhạt, sản phẩm bơ xếp chồng nổi bật trên bục trắng), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "api",
+      "diem_nhat_quan_4_lop": 0.5833,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.5).",
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.25).",
+        "Cơ chế offer Lớp 4 chưa khớp hoàn toàn (0.5833).",
+        "Nghi sao chép ở ô 'primary_text' (trùng 8 từ liên tiếp).",
+        "Nghi sao chép ở ô 'headline' (trùng 4 từ liên tiếp).",
+        "Nghi sao chép ở ô 'text_in_image[1]' (trùng 4 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "QC_TESTjjjjjjjfff",
+      "thoi_gian": "2026-12-13 19:29:40",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (' | Ngành: shopping | Điểm nhấn: Lưới nhiều góc nhìn sản phẩm | TH truemart | NHÂN NGAY E-COUPON | SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút \"Đăng ký\" để nhận E-coupon tặng 01 Bơ lạt tự nhiên TH true BUTTER 100g (10 gói x 10g) khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhi | TH truemart | NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Tặng 1 Bơ lạt tự nhiên TH true BUTTER 100 g | Khi mua hóa dơn từ 100.000 dổng có Bơ hoặc Phomat TH | true  | Bố cục chia đôi / so sánh / lưới nhiều mục với bảng màu chủ đạo #B0D7F0, #FEFEFE, #7CACC6), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.8125,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.25).",
+        "Nghi sao chép ở ô 'text_in_image[2]' (trùng 4 từ liên tiếp)."
+      ]
+    },
+    {
+      "id": "ggggghhjj",
+      "thoi_gian": "2026-12-13 19:59:02",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (Popeyes Vietnam | Ngành: seasoning | Điểm nhấn: Người dùng / sản phẩm nổi bật | 149CCCa CHO 2 NGUOI ĐÚNG GUTUCI GIÒN MỖI NGAY phà lo Ung Lung | ưngý Rpril | Bộ dôi popeves | Đúng gu | Chi | sang MìÝ Phỏ Mai MCCoĐ | Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #EF7D1D, #F7CF9B, #945F36), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.9167,
+      "trang_thai": "ĐẠT",
+      "cac_van_de_ghi_nhan": []
+    },
+    {
+      "id": "ggggghhjjghgg",
+      "thoi_gian": "2026-12-13 20:00:30",
+      "anh_dau_vao": "(Từ dữ liệu chuẩn)",
+      "san_pham_moi": "Giữ đúng sản phẩm, thương hiệu, phong cách đồ họa và cơ chế ưu đãi của mẫu gốc (English Speaking \" | Ngành: shopping | Điểm nhấn: Lưới nhiều góc nhìn sản phẩm | 1009 MÌNH ĐỨNG LỚP | Dũng English Speaking | Nhiều bạn nhắn tin hỏi: \"Anh ơi, lớp này anh có trực tiếp dạy không hay là giáo viên khác ạ?\" | 1009 MÌNH ĐỨNG LỚP | TẤTCẢ LỚP BÊN MÌNH | LỚP MÌNH TỰ LÀM; TỰ DẠY; | TỰ CHỊU TRÁCH NHIỆM | Không thuê giáo viên dạy thay | Không chuyển giao cho ai khác | Không | Bố cục chia đôi / so sánh / lưới nhiều mục với bảng màu chủ đạo #F9F9FA, #343045, #BEB5A4), nhưng viết lại toàn bộ câu chữ và bố cục hình ảnh mới 100%, không lặp lại nguyên văn cũ.",
+      "che_do": "rule",
+      "diem_nhat_quan_4_lop": 0.5938,
+      "trang_thai": "CÓ LƯU Ý / HẠN CHẾ",
+      "cac_van_de_ghi_nhan": [
+        "Độ khớp cảm xúc Lớp 1 còn thấp (0.25).",
+        "Độ khớp chiến thuật Lớp 2 còn thấp (0.5).",
+        "Cơ chế offer Lớp 4 chưa khớp hoàn toàn (0.625)."
+      ]
     }
   ]
 }

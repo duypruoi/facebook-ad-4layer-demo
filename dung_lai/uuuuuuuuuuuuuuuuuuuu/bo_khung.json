@@ -1,0 +1,125 @@
+{
+  "id_goc": "uuuuuuuuuuuuuuuuuuuu",
+  "lop1": {
+    "chu_de": "education",
+    "cam_xuc_nguoi_xem": [
+      "educated",
+      "confident",
+      "eager"
+    ],
+    "thu_phap_hinh_anh": [
+      "Process",
+      "Contrast"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Guarantees",
+      "Authority",
+      "Concreteness"
+    ],
+    "theo_o": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Authority",
+          "Guarantees"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Guarantees",
+          "Authority"
+        ]
+      }
+    }
+  },
+  "lop3": {
+    "dang": "Nhiều ảnh (Album)",
+    "kieu_luoi_anh": "2_tren_3_duoi",
+    "so_anh_con": 5,
+    "ti_le_khung": "Khác",
+    "kieu_bo_cuc": "Chia đôi / so sánh / lưới nhiều mục",
+    "phong_cach_do_hoa": "Ảnh ghép bố cục gồm 2 ảnh poster phía trên và 3 ảnh lịch khai giảng chi tiết phía dưới, tone màu vàng cam chủ đạo.",
+    "bang_mau": [
+      "#FBBF24",
+      "#FFFFFF",
+      "#1E293B"
+    ],
+    "diem_nhan_thi_giac": "Tiêu đề học thử miễn phí và bảng chính sách học phí",
+    "vi_tri": {
+      "logo": "Trên-Giữa",
+      "product": "Giữa-Giữa",
+      "text_block": "Toàn khung / trải đều"
+    },
+    "ti_le_chu_tren_anh": ">50%",
+    "thanh_phan": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "o_chu": {
+      "primary_text": {
+        "co_hien_thi": true,
+        "vai_tro": "Kể chuyện / giới thiệu",
+        "do_dai": "Ngắn (<3 dòng)",
+        "so_tu_muc_tieu": 29,
+        "so_doan_muc_tieu": 1
+      },
+      "headline": {
+        "co_hien_thi": true,
+        "vai_tro": "Nêu offer",
+        "so_tu_muc_tieu": 11
+      },
+      "description": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy",
+        "so_tu_muc_tieu": 0
+      },
+      "cta": {
+        "co_hien_thi": true,
+        "vai_tro": "Kêu gọi hành động",
+        "so_tu_muc_tieu": 3
+      },
+      "display_link": {
+        "co_hien_thi": true,
+        "vai_tro": "Tên miền"
+      },
+      "text_in_image": {
+        "co_hien_thi": true,
+        "so_tu_muc_tieu": 455,
+        "so_doan_muc_tieu": 113
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Học bổng / ưu đãi tổ chức",
+      "Mua 1 tặng 1 / tặng kèm",
+      "Giảm giá số tiền cố định"
+    ],
+    "loai_dieu_kien": [
+      "Thời gian",
+      "Số lượng"
+    ],
+    "kenh_nhan": [
+      "Nút CTA",
+      "Nhắn tin"
+    ],
+    "du_3_phan": "Đủ"
+  }
+}

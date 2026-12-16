@@ -1,0 +1,34 @@
+{
+  "id": "uuuuuuuuuuuuuuuuuuuu_moi",
+  "nguon_goc": "uuuuuuuuuuuuuuuuuuuu",
+  "meta": {
+    "advertiser": "The IELTS Workshop"
+  },
+  "creative": {
+    "primary_text": "Chinh phục IELTS cùng thầy Tùng Đặng 9.0 ngay hôm nay! Trải nghiệm lớp học chuẩn quốc tế, chăm sóc sát sao 1:1 và nắm chắc phương pháp đạt điểm cao nhanh chóng.",
+    "headline": "Nhận ngay suất học thử miễn phí và ưu đãi học phí đến 11.655.000 VNĐ",
+    "description": null,
+    "cta": "Đăng ký ngay",
+    "display_link": "ieltsworkshop.vn",
+    "text_in_image": [
+      "HỌC THỬ IELTS 0 ĐỒNG",
+      "ĐĂNG KÝ NHẬN ƯU ĐÃI NGAY"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Poster giáo dục nổi bật với chân dung giảng viên chuyên môn cao và bảng thông tin học phí rõ ràng",
+    "boi_canh": "Bố cục ghép 5 ảnh gồm 2 poster phía trên và 3 ảnh lịch khai giảng chi tiết phía dưới, phong cách hiện đại, sử dụng tone màu vàng cam chủ đạo (#FBBF24, #FFFFFF, #1E293B)",
+    "bang_mau": "#FBBF24, #FFFFFF, #1E293B"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Nhận suất học thử miễn phí, giảm giá học phí từ 845.000 VNĐ đến 11.655.000 VNĐ, tặng buổi bổ trợ, khóa luyện đề và ebook bài mẫu. Tặng thêm Khóa Luyện Đề Listening & Reading khi đăng ký sớm.",
+    "dieu_kien": "Dành cho học sinh cấp 2 - 3 xuất phát sớm, còn lại 25 lượt.",
+    "cach_nhan": "Nhắn tin qua nút CTA để nhận ưu đãi."
+  },
+  "bang_chung": {
+    "Guarantees": "Cam kết chất lượng với đội ngũ giáo viên 9.0 IELTS và lộ trình chuẩn hóa.",
+    "Authority": "Học trực tiếp cùng thầy Tùng Đặng 9.0 và thầy cô Top 1.",
+    "Concreteness": "Bảng chính sách học phí và lịch khai giảng chi tiết rõ ràng."
+  },
+  "prompt_anh": "Facebook ad image grid layout, 5 images total with 2 posters on top and 3 detailed schedules below, modern education theme, featuring professional teacher and clear tuition fee policy board, bold yellow and orange color palette (#FBBF24, #FFFFFF, #1E293B), high contrast, clean typography, professional graphic design style."
+}

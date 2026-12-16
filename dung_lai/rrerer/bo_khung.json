@@ -1,0 +1,131 @@
+{
+  "id_goc": "rrerer",
+  "lop1": {
+    "chu_de": "clothing",
+    "cam_xuc_nguoi_xem": [
+      "cheerful",
+      "eager"
+    ],
+    "thu_phap_hinh_anh": [
+      "Literal"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Concreteness",
+      "Authority",
+      "Scarcity"
+    ],
+    "theo_o": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Authority"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Authority"
+        ]
+      }
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "kieu_luoi_anh": "1_khung",
+    "so_anh_con": 1,
+    "ti_le_khung": "1.91:1 (ngang)",
+    "kieu_bo_cuc": "Ảnh nền toàn khung, chữ phủ lên",
+    "phong_cach_do_hoa": "Bố cục ảnh nền toàn khung, chữ phủ lên với bảng màu chủ đạo #D6E5E1, #794239, #2B2B28",
+    "bang_mau": [
+      "#D6E5E1",
+      "#794239",
+      "#2B2B28"
+    ],
+    "diem_nhan_thi_giac": "Khối tiêu đề & sản phẩm trung tâm",
+    "vi_tri": {
+      "logo": "Trên-Trái",
+      "product": "Dưới-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "thanh_phan": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "o_chu": {
+      "primary_text": {
+        "co_hien_thi": true,
+        "vai_tro": "Nêu offer",
+        "do_dai": "Ngắn (<3 dòng)",
+        "so_tu_muc_tieu": 19,
+        "so_doan_muc_tieu": 1
+      },
+      "headline": {
+        "co_hien_thi": true,
+        "vai_tro": "Nêu offer",
+        "so_tu_muc_tieu": 3
+      },
+      "description": {
+        "co_hien_thi": true,
+        "vai_tro": "Mô tả tính năng",
+        "so_tu_muc_tieu": 1
+      },
+      "cta": {
+        "co_hien_thi": true,
+        "vai_tro": "Kêu gọi hành động",
+        "so_tu_muc_tieu": 3
+      },
+      "display_link": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy"
+      },
+      "text_in_image": {
+        "co_hien_thi": true,
+        "so_tu_muc_tieu": 3,
+        "so_doan_muc_tieu": 2
+      }
+    },
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        104,
+        590,
+        483
+      ],
+      "width": 590,
+      "height": 379,
+      "exact_ratio": 1.5567
+    }
+  },
+  "lop4": {
+    "co_offer": true,
+    "loai_uu_dai": [
+      "Giảm giá theo %"
+    ],
+    "loai_dieu_kien": [
+      "Số lượng"
+    ],
+    "kenh_nhan": [
+      "Nút CTA"
+    ],
+    "du_3_phan": "Đủ"
+  }
+}

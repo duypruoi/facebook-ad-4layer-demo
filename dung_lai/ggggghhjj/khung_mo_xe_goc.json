@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0",
+  "id": "ggggghhjj",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Popeyes Vietnam",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "301x586",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 13,
+        "so_ky_tu": 61,
+        "so_doan": 1,
+        "cac_doan": [
+          "149CCCa CHO 2 NGUOI ĐÚNG GUTUCI GIÒN MỖI NGAY phà lo Ung Lung"
+        ]
+      },
+      "headline": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "display_link": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 13,
+        "so_ky_tu": 68,
+        "so_doan": 5,
+        "cac_doan": [
+          "ưngý Rpril",
+          "Bộ dôi popeves",
+          "Đúng gu",
+          "Chi",
+          "sang MìÝ Phỏ Mai MCCoĐ"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "ggggghhjj.png",
+    "primary_text": "149CCCa CHO 2 NGUOI ĐÚNG GUTUCI GIÒN MỖI NGAY phà lo Ung Lung",
+    "headline": null,
+    "description": null,
+    "cta": null,
+    "display_link": null,
+    "text_in_image": "ưngý Rpril | Bộ dôi popeves | Đúng gu | Chi | sang MìÝ Phỏ Mai MCCoĐ",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en) | Cảnh báo schema: 1"
+  },
+  "layer1": {
+    "topic": "seasoning",
+    "sentiments": [
+      "cheerful",
+      "eager"
+    ],
+    "strategies": [
+      "Human",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Khám phá sản phẩm / ưu đãi từ Popeyes Vietnam",
+      "reason": "ưngý Rpril | Bộ dôi popeves | Đúng gu | Chi | sang MìÝ Phỏ Mai MCCoĐ"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Scarcity"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Scarcity"
+        ]
+      },
+      "headline": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Scarcity"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "ưngý Rpril | Bộ dôi popeves | Đúng gu | Chi | sang MìÝ Phỏ Mai MCCoĐ",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "grid_layout": "1_khung",
+    "so_anh_con": 1,
+    "aspect_ratio": "4:5 (dọc)",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        146,
+        301,
+        509
+      ],
+      "width": 301,
+      "height": 363,
+      "exact_ratio": 0.8292
+    },
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "visual_style": "Bố cục người cầm hoặc dùng sản phẩm với bảng màu chủ đạo #EF7D1D, #F7CF9B, #945F36",
+    "color_palette": [
+      "#EF7D1D",
+      "#F7CF9B",
+      "#945F36"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Dưới-Phải",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Người dùng / sản phẩm nổi bật",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Không"
+      },
+      "headline": {
+        "role": "Không thấy"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": "Tỷ lệ khung 4:5, trọng tâm Dưới-Phải"
+  },
+  "layer4": {
+    "has_offer": false,
+    "promise_types": [
+      "Không có offer"
+    ],
+    "promise_text": null,
+    "price": null,
+    "conditions": [
+      "Không áp dụng (không có offer)"
+    ],
+    "conditions_text": null,
+    "how_to_get": {
+      "channels": [
+        "Không thấy"
+      ],
+      "cta_text": null,
+      "link": null
+    },
+    "completeness": "Không áp dụng (không có offer)",
+    "evidence": "149CCCa CHO 2 NGUOI ĐÚNG GUTUCI GIÒN MỖI NGAY phà lo Ung Lung",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

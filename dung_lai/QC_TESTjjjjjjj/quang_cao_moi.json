@@ -1,0 +1,32 @@
+{
+  "id": "QC_TESTjjjjjjj_moi",
+  "nguon_goc": "QC_TESTjjjjjjj",
+  "meta": {
+    "advertiser": "TH true mart"
+  },
+  "creative": {
+    "primary_text": "Cơ hội nhận ngay E-coupon quà tặng hấp dẫn từ TH true mart! Săn ngay 01 gói Bơ lạt tự nhiên TH true BUTTER 100g khi bạn mua sắm đơn hàng từ 100.000đ chứa sản phẩm bơ hoặc phomat bất kỳ. Số lượng ưu đãi có hạn, bấm đăng ký liền tay!",
+    "headline": "Nhận ngay E-coupon",
+    "description": null,
+    "cta": "Đăng ký ngay",
+    "display_link": "thtruemart.vn",
+    "text_in_image": [
+      "TẶNG BƠ LẠT TH TRUE BUTTER",
+      "ĐƠN TỪ 100K NHẬN NGAY E-COUPON"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Tháp sản phẩm bơ TH true BUTTER được xếp chồng nghệ thuật, nổi bật ngay tại vị trí trung tâm trên một bục màu trắng tinh khiết.",
+    "boi_canh": "Poster đồ họa 2D/3D phong cách tươi sáng, hiện đại. Nền tổng thể mang sắc xanh nhạt thanh dịu, bố cục 1 khung vuông cân đối tạo điểm nhấn thị giác mạnh mẽ.",
+    "bang_mau": "#70C2E8, #FFFFFF, #0E4B77"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "Tặng 01 Bơ lạt tự nhiên TH true BUTTER 100g (10 gói x 10g)",
+    "dieu_kien": "Mua hóa đơn từ 100.000 đồng có Bơ hoặc Phomat TH",
+    "cach_nhan": "Nhận E-coupon qua nút Đăng ký"
+  },
+  "bang_chung": {
+    "Guarantees": "Cam kết ưu đãi chính hãng từ TH true mart khi đạt giá trị hóa đơn tối thiểu."
+  },
+  "prompt_anh": "A bright and vibrant 2D/3D graphic design advertising poster with a soft light blue background (#70C2E8). At the center, a neat pyramid tower of TH true BUTTER blocks is displayed prominently on a clean white pedestal (#FFFFFF). Deep navy blue (#0E4B77) accents and text spaces. High-end commercial style, clean lighting, minimalist composition, 1:1 aspect ratio."
+}

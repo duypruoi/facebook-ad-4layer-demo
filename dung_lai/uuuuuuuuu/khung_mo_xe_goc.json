@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0",
+  "id": "uuuuuuuuu",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Dũng English Speaking",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)",
+    "kich_thuoc_anh": "853x737",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 21,
+        "so_ky_tu": 96,
+        "so_doan": 1,
+        "cac_doan": [
+          "Nhiều bạn nhắn tin hỏi: “Anh ơi, lớp này anh có trực tiếp dạy không hay là giáo viên khác ạ?”..."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 21,
+        "so_doan": 1,
+        "cac_doan": [
+          "Dũng English Speaking"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Gửi tin nhắn"
+        ]
+      },
+      "display_link": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 50,
+        "so_ky_tu": 280,
+        "so_doan": 10,
+        "cac_doan": [
+          "TẤT CẢ LỚP BÊN MÌNH 100% MÌNH ĐỨNG LỚP",
+          "LỚP MÌNH TỰ LÀM, TỰ DẠY, TỰ CHỊU TRÁCH NHIỆM",
+          "CAM KẾT 4 KHÔNG",
+          "Không thuê giáo viên dạy thay",
+          "Không chuyển giao cho ai khác",
+          "Không núp bóng trung tâm",
+          "Không vòng lặp làm để",
+          "0355104265",
+          "tiendung0806@gmail.com",
+          "DŨNG ENGLISH SPEAKING"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "uuuuuuuuu.png",
+    "primary_text": "Nhiều bạn nhắn tin hỏi: “Anh ơi, lớp này anh có trực tiếp dạy không hay là giáo viên khác ạ?”...",
+    "headline": "Dũng English Speaking",
+    "description": null,
+    "cta": "Gửi tin nhắn",
+    "display_link": null,
+    "text_in_image": "TẤT CẢ LỚP BÊN MÌNH 100% MÌNH ĐỨNG LỚP | LỚP MÌNH TỰ LÀM, TỰ DẠY, TỰ CHỊU TRÁCH NHIỆM | CAM KẾT 4 KHÔNG | Không thuê giáo viên dạy thay | Không chuyển giao cho ai khác | Không núp bóng trung tâm | Không vòng lặp làm để | 0355104265 | tiendung0806@gmail.com | DŨNG ENGLISH SPEAKING",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite | Cảnh báo kiểm tra: 1"
+  },
+  "layer1": {
+    "topic": "education",
+    "sentiments": [
+      "confident",
+      "conscious"
+    ],
+    "strategies": [
+      "Human",
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Nhắn tin đăng ký học",
+      "reason": "Cam kết 100% người sáng lập trực tiếp đứng lớp dạy, không thuê giáo viên thay thế hay chuyển giao."
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Trustworthiness",
+      "Authority",
+      "Guarantees"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Authority"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees",
+          "Trustworthiness",
+          "Authority"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Primary text nhắc đến câu hỏi học viên về việc giáo viên trực tiếp dạy. Ảnh có cam kết '100% mình đứng lớp' và 'CAM KẾT 4 KHÔNG' để tạo uy tín.",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "grid_layout": "1_khung",
+    "so_anh_con": 1,
+    "aspect_ratio": "4:5 (dọc)",
+    "kich_thuoc_media": {
+      "bbox": [
+        120,
+        126,
+        747,
+        667
+      ],
+      "width": 627,
+      "height": 541,
+      "exact_ratio": 1.159
+    },
+    "layout_type": "Người cầm hoặc dùng sản phẩm",
+    "visual_style": "Ảnh thiết kế đồ họa kết hợp ảnh chụp thật nhân vật, tone màu trắng, vàng kem và xanh đậm.",
+    "color_palette": [
+      "#FFFFFF",
+      "#1E293B",
+      "#FBBF24"
+    ],
+    "components": {
+      "logo": false,
+      "product": false,
+      "human": true,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Không có",
+      "product": "Không có",
+      "text_block": "Toàn khung / trải đều"
+    },
+    "focal_element": "Hai người đứng chụp ảnh thật bên phải và khối text cam kết 4 không bên trái",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Kể chuyện / giới thiệu",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Kể chuyện / giới thiệu"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": false,
+    "promise_types": [
+      "Không có offer"
+    ],
+    "promise_text": null,
+    "price": null,
+    "conditions": [
+      "Không áp dụng (không có offer)"
+    ],
+    "conditions_text": null,
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Nhắn tin"
+      ],
+      "cta_text": "Gửi tin nhắn",
+      "link": null
+    },
+    "completeness": "Không áp dụng (không có offer)",
+    "evidence": "Bài viết tập trung khẳng định chất lượng và cam kết trực tiếp giảng dạy thay vì đưa ra chương trình khuyến mại hay giảm giá.",
+    "notes": ""
+  }
+}

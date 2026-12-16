@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "id": "QC_TESTjjjjjjj",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "TH true mart",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "api_gemini",
+    "cong_cu_doc": "Gemini Multimodal (gemini-3.5-flash-lite)",
+    "kich_thuoc_anh": "867x836",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 39,
+        "so_ky_tu": 171,
+        "so_doan": 1,
+        "cac_doan": [
+          "SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút “Đăng ký” để nhận E-coupon tặng 01 Bơ lạt tự nhiên TH true BUTTER 100g (10 gói x 10g) khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhi..."
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 18,
+        "so_doan": 1,
+        "cac_doan": [
+          "NHẬN NGAY E-COUPON"
+        ]
+      },
+      "description": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Đăng ký ngay"
+        ]
+      },
+      "display_link": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 9,
+        "so_doan": 1,
+        "cac_doan": [
+          "MESSENGER"
+        ]
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 33,
+        "so_ky_tu": 151,
+        "so_doan": 3,
+        "cac_doan": [
+          "NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ",
+          "Tặng 1 Bơ lạt tự nhiên TH true BUTTER 100 g Khi mua hóa đơn từ 100.000 đồng có Bơ hoặc Phomat TH",
+          "TH true mart"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "QC_TESTjjjjjjj.png",
+    "primary_text": "SỐ LƯỢNG CÓ HẠN: Bấm ngay vào nút “Đăng ký” để nhận E-coupon tặng 01 Bơ lạt tự nhiên TH true BUTTER 100g (10 gói x 10g) khi mua hóa đơn từ 100.000 đồng có Bơ lạt tự nhi...",
+    "headline": "NHẬN NGAY E-COUPON",
+    "description": null,
+    "cta": "Đăng ký ngay",
+    "display_link": "MESSENGER",
+    "text_in_image": "NHẬN E-COUPON VỚI HOÁ ĐƠN TỪ 100.000Đ | Tặng 1 Bơ lạt tự nhiên TH true BUTTER 100 g Khi mua hóa đơn từ 100.000 đồng có Bơ hoặc Phomat TH | TH true mart",
+    "notes": "Trích xuất bằng gemini-3.5-flash-lite | Cảnh báo kiểm tra: 1"
+  },
+  "layer1": {
+    "topic": "shopping",
+    "sentiments": [
+      "cheerful",
+      "eager"
+    ],
+    "strategies": [
+      "Literal",
+      "Symbol"
+    ],
+    "symbolism": [
+      "E-coupon",
+      "Sản phẩm bơ lạt TH true BUTTER"
+    ],
+    "action_reason": {
+      "action": "Nhấn nút 'Đăng ký ngay' để nhận E-coupon",
+      "reason": "Nhận được quà tặng miễn phí (01 Bơ lạt tự nhiên TH true BUTTER 100g) khi đạt điều kiện mua hóa đơn từ 100.000 đồng."
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Guarantees",
+      "Social Proof"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Eager"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "Nội dung đề rõ quà tặng 'Tặng 1 Bơ lạt tự nhiên TH true BUTTER 100 g' kèm điều kiện 'Khi mua hóa đơn từ 100.000 đồng'.",
+    "notes": "Phân tích AI (gemini-3.5-flash-lite)"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "grid_layout": "1_khung",
+    "so_anh_con": 1,
+    "aspect_ratio": "1:1 (vuông)",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        125,
+        867,
+        752
+      ],
+      "width": 867,
+      "height": 627,
+      "exact_ratio": 1.3828
+    },
+    "layout_type": "Sản phẩm ở trung tâm",
+    "visual_style": "Poster quảng cáo đồ họa 2D/3D tươi sáng, nền xanh nhạt, sản phẩm bơ xếp chồng nổi bật trên bục trắng",
+    "color_palette": [
+      "#70C2E8",
+      "#FFFFFF",
+      "#0E4B77"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Giữa",
+      "product": "Giữa-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Tháp sản phẩm bơ TH true BUTTER ở trung tâm",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Không thấy"
+      }
+    },
+    "notes": ""
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Mua 1 tặng 1 / tặng kèm",
+      "Dùng thử / miễn phí"
+    ],
+    "promise_text": "Nhận E-coupon tặng 01 Bơ lạt tự nhiên TH true BUTTER 100g (10 gói x 10g)",
+    "price": null,
+    "conditions": [
+      "Mức tối thiểu mua"
+    ],
+    "conditions_text": "Khi mua hóa đơn từ 100.000 đồng có Bơ hoặc Phomat TH",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA",
+        "Nhắn tin"
+      ],
+      "cta_text": "Đăng ký ngay",
+      "link": "MESSENGER"
+    },
+    "completeness": "Đủ",
+    "evidence": "Tặng 1 Bơ lạt tự nhiên TH true BUTTER 100 g Khi mua hóa đơn từ 100.000 đồng có Bơ hoặc Phomat TH",
+    "notes": ""
+  }
+}

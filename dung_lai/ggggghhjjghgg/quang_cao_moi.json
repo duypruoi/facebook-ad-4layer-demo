@@ -1,0 +1,35 @@
+{
+  "id": "ggggghhjjghgg_moi",
+  "nguon_goc": "ggggghhjjghgg",
+  "che_do": "rule_offline",
+  "meta": {
+    "advertiser": "Thương Hiệu Mới"
+  },
+  "creative": {
+    "primary_text": "Cùng Thương Hiệu Mới lan tỏa trọn vẹn yêu thương, gắn kết khoảnh khắc đáng nhớ bên người thương: Bộ sưu tập & giải pháp thế.",
+    "headline": "Thương Hiệu Mới — Tặng quà kèm ưu.",
+    "description": null,
+    "cta": "Gửi tin nhắn",
+    "display_link": null,
+    "text_in_image": [
+      "THƯƠNG HIỆU MỚI",
+      "TẶNG QUÀ ĐỘC QUYỀN",
+      "SỐ LƯỢNG CÓ HẠN",
+      "XEM CHI TIẾT",
+      "PHIÊN BẢN GIỚI HẠN"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Sản phẩm & bộ nhận diện mới của Thương Hiệu Mới",
+    "boi_canh": "Thiết kế ảnh quảng cáo hoàn toàn mới theo đúng bố cục 'Chia đôi / so sánh / lưới nhiều mục', trọng tâm tại Giữa-Phải, giữ nguyên cấu trúc 4 lớp gốc",
+    "bang_mau": "#F9F9FA, #343045, #BEB5A4"
+  },
+  "noi_dung_offer": {
+    "hua_gi": "mua 1 tặng 1 và tặng kèm quà độc quyền",
+    "dieu_kien": "Số lượng ưu đãi giới hạn trong đợt ra mắt",
+    "cach_nhan": "Nút CTA, Nhắn tin"
+  },
+  "bang_chung": {
+    "Reciprocity": "Thể hiện theo đúng bộ khung 4 lớp gốc"
+  }
+}

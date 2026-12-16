@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "id": "QC_TEST1111111122",
+  "status": "draft",
+  "split": "test",
+  "meta": {
+    "advertiser": "Báo Thanh Niên",
+    "language": "vi",
+    "library_id": null,
+    "start_date": null,
+    "che_do": "rule_offline",
+    "cong_cu_doc": "EasyOCR Vietnamese (vi+en)",
+    "kich_thuoc_anh": "590x582",
+    "cau_truc_chi_tiet": {
+      "primary_text": {
+        "co_chu": true,
+        "so_tu": 19,
+        "so_ky_tu": 88,
+        "so_doan": 1,
+        "cac_doan": [
+          "CHỈ CÒN 1.200 SUẤT HỖ TRỢ 70% HỌC PHÍ IELTS VÀ TIẾNG ANH GIAO TIẾP TRỰC TUYẾN CUỐI CÙNG\""
+        ]
+      },
+      "headline": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 14,
+        "so_doan": 1,
+        "cac_doan": [
+          "Báo Thanh Niên"
+        ]
+      },
+      "description": {
+        "co_chu": true,
+        "so_tu": 1,
+        "so_ky_tu": 3,
+        "so_doan": 1,
+        "cac_doan": [
+          "Báo"
+        ]
+      },
+      "cta": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 12,
+        "so_doan": 1,
+        "cac_doan": [
+          "Xem Chi Tiết"
+        ]
+      },
+      "display_link": {
+        "co_chu": false,
+        "so_tu": 0,
+        "so_ky_tu": 0,
+        "so_doan": 0,
+        "cac_doan": []
+      },
+      "text_in_image": {
+        "co_chu": true,
+        "so_tu": 3,
+        "so_ky_tu": 23,
+        "so_doan": 2,
+        "cac_doan": [
+          "88O INTERNATIONAL",
+          "S8O"
+        ]
+      }
+    }
+  },
+  "creative": {
+    "image_file": "QC_TEST1111111122.png",
+    "primary_text": "CHỈ CÒN 1.200 SUẤT HỖ TRỢ 70% HỌC PHÍ IELTS VÀ TIẾNG ANH GIAO TIẾP TRỰC TUYẾN CUỐI CÙNG\"",
+    "headline": "Báo Thanh Niên",
+    "description": "Báo",
+    "cta": "Xem Chi Tiết",
+    "display_link": null,
+    "text_in_image": "88O INTERNATIONAL | S8O",
+    "notes": "Trích xuất offline bằng EasyOCR Vietnamese (vi+en) | Cảnh báo schema: 1"
+  },
+  "layer1": {
+    "topic": "clothing",
+    "sentiments": [
+      "cheerful",
+      "eager"
+    ],
+    "strategies": [
+      "Literal"
+    ],
+    "symbolism": [],
+    "action_reason": {
+      "action": "Xem Chi Tiết",
+      "reason": "88O INTERNATIONAL"
+    }
+  },
+  "layer2": {
+    "overall": [
+      "Concreteness",
+      "Authority",
+      "Scarcity"
+    ],
+    "by_field": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Authority"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness"
+        ]
+      },
+      "description": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Concreteness",
+          "Authority"
+        ]
+      }
+    },
+    "hard_pairs": null,
+    "missing_label": false,
+    "wanted_label": null,
+    "evidence": "88O INTERNATIONAL | S8O",
+    "notes": "Phân tích rule offline (EasyOCR Vietnamese (vi+en))"
+  },
+  "layer3": {
+    "format": "Ảnh đơn",
+    "grid_layout": "1_khung",
+    "so_anh_con": 1,
+    "aspect_ratio": "1.91:1 (ngang)",
+    "kich_thuoc_media": {
+      "bbox": [
+        0,
+        104,
+        590,
+        483
+      ],
+      "width": 590,
+      "height": 379,
+      "exact_ratio": 1.5567
+    },
+    "layout_type": "Ảnh nền toàn khung, chữ phủ lên",
+    "visual_style": "Bố cục ảnh nền toàn khung, chữ phủ lên với bảng màu chủ đạo #D6E5E1, #794239, #2B2B28",
+    "color_palette": [
+      "#D6E5E1",
+      "#794239",
+      "#2B2B28"
+    ],
+    "components": {
+      "logo": true,
+      "product": true,
+      "human": false,
+      "overlay_text": true
+    },
+    "positions": {
+      "logo": "Trên-Trái",
+      "product": "Dưới-Giữa",
+      "text_block": "Trên-Giữa"
+    },
+    "focal_element": "Khối tiêu đề & sản phẩm trung tâm",
+    "text_ratio": "20-50%",
+    "text_fields": {
+      "primary": {
+        "role": "Nêu offer",
+        "length": "Ngắn (<3 dòng)",
+        "truncated": "Có"
+      },
+      "headline": {
+        "role": "Nêu offer"
+      },
+      "description": {
+        "role": "Mô tả tính năng"
+      }
+    },
+    "notes": "Tỷ lệ khung 1.91:1, trọng tâm Dưới-Giữa"
+  },
+  "layer4": {
+    "has_offer": true,
+    "promise_types": [
+      "Giảm giá theo %"
+    ],
+    "promise_text": "88O INTERNATIONAL",
+    "price": "1.200 suat",
+    "conditions": [
+      "Số lượng"
+    ],
+    "conditions_text": "Áp dụng theo điều kiện nêu trên bài quảng cáo",
+    "how_to_get": {
+      "channels": [
+        "Nút CTA"
+      ],
+      "cta_text": "Xem Chi Tiết",
+      "link": null
+    },
+    "completeness": "Đủ",
+    "evidence": "Báo Thanh Niên",
+    "notes": "Trích xuất tự động từ OCR tiếng Việt đa vùng + hình học"
+  }
+}

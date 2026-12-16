@@ -1,0 +1,34 @@
+{
+  "id": "uuuuuuuuu_moi",
+  "nguon_goc": "uuuuuuuuu",
+  "meta": {
+    "advertiser": "Dũng English Speaking"
+  },
+  "creative": {
+    "primary_text": "Nhiều học viên hay hỏi mình: Thầy ơi, lớp này chính tay thầy dạy xuyên suốt hay là trợ giảng dạy thay ạ?",
+    "headline": "Cam Kết 100% Thầy Dạy",
+    "description": null,
+    "cta": "Gửi tin nhắn",
+    "display_link": null,
+    "text_in_image": [
+      "CAM KẾT 4 KHÔNG",
+      "CHÍNH TÔI ĐỨNG LỚP"
+    ]
+  },
+  "image_brief": {
+    "chu_the": "Hai giáo viên nam mặc áo sơ mi lịch sự, đứng mỉm cười tự tin nhìn trực diện vào máy ảnh, đặt ở nửa bên phải khung hình.",
+    "boi_canh": "Bố cục chia đôi, nửa bên trái là nền màu vàng kem nhạt chứa khối văn bản cam kết '4 không' nổi bật trên nền xanh đậm. Phong cách thiết kế đồ họa kết hợp ảnh chụp thật, màu sắc chủ đạo trắng, vàng kem và xanh đậm.",
+    "bang_mau": "#FFFFFF, #1E293B, #FBBF24"
+  },
+  "noi_dung_offer": {
+    "hua_gi": null,
+    "dieu_kien": null,
+    "cach_nhan": null
+  },
+  "bang_chung": {
+    "Trustworthiness": "Nhiều học viên hay hỏi mình: Thầy ơi, lớp này chính tay thầy dạy xuyên suốt hay là trợ giảng dạy thay ạ?",
+    "Authority": "Cam Kết 100% Thầy Dạy",
+    "Guarantees": "CAM KẾT 4 KHÔNG"
+  },
+  "prompt_anh": "Professional Facebook ad creative, 4:5 vertical ratio, graphic design combined with real photography. Right side features two confident male teachers standing and smiling, wearing formal shirts. Left side features a solid dark blue block (#1E293B) with cream-yellow (#FBBF24) and white (#FFFFFF) typography displaying the 4-no commitment text. Clean layout, modern educational style, corporate aesthetic, bright studio lighting."
+}

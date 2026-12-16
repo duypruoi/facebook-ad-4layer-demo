@@ -1,0 +1,120 @@
+{
+  "id_goc": "uuuuuuuuu",
+  "lop1": {
+    "chu_de": "education",
+    "cam_xuc_nguoi_xem": [
+      "confident",
+      "conscious"
+    ],
+    "thu_phap_hinh_anh": [
+      "Human",
+      "Literal"
+    ]
+  },
+  "lop2": {
+    "chien_luoc_tong_the": [
+      "Trustworthiness",
+      "Authority",
+      "Guarantees"
+    ],
+    "theo_o": {
+      "primary_text": {
+        "status": "labeled",
+        "strategies": [
+          "Trustworthiness"
+        ]
+      },
+      "headline": {
+        "status": "labeled",
+        "strategies": [
+          "Authority"
+        ]
+      },
+      "description": {
+        "status": "not_visible",
+        "strategies": []
+      },
+      "image": {
+        "status": "labeled",
+        "strategies": [
+          "Guarantees",
+          "Trustworthiness",
+          "Authority"
+        ]
+      }
+    }
+  },
+  "lop3": {
+    "dang": "Ảnh đơn",
+    "kieu_luoi_anh": "1_khung",
+    "so_anh_con": 1,
+    "ti_le_khung": "4:5 (dọc)",
+    "kieu_bo_cuc": "Người cầm hoặc dùng sản phẩm",
+    "phong_cach_do_hoa": "Ảnh thiết kế đồ họa kết hợp ảnh chụp thật nhân vật, tone màu trắng, vàng kem và xanh đậm.",
+    "bang_mau": [
+      "#FFFFFF",
+      "#1E293B",
+      "#FBBF24"
+    ],
+    "diem_nhan_thi_giac": "Hai người đứng chụp ảnh thật bên phải và khối text cam kết 4 không bên trái",
+    "vi_tri": {
+      "logo": "Không có",
+      "product": "Không có",
+      "text_block": "Toàn khung / trải đều"
+    },
+    "ti_le_chu_tren_anh": "20-50%",
+    "thanh_phan": {
+      "logo": false,
+      "product": false,
+      "human": true,
+      "overlay_text": true
+    },
+    "o_chu": {
+      "primary_text": {
+        "co_hien_thi": true,
+        "vai_tro": "Kể chuyện / giới thiệu",
+        "do_dai": "Ngắn (<3 dòng)",
+        "so_tu_muc_tieu": 21,
+        "so_doan_muc_tieu": 1
+      },
+      "headline": {
+        "co_hien_thi": true,
+        "vai_tro": "Kể chuyện / giới thiệu",
+        "so_tu_muc_tieu": 3
+      },
+      "description": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy",
+        "so_tu_muc_tieu": 0
+      },
+      "cta": {
+        "co_hien_thi": true,
+        "vai_tro": "Kêu gọi hành động",
+        "so_tu_muc_tieu": 3
+      },
+      "display_link": {
+        "co_hien_thi": false,
+        "vai_tro": "Không thấy"
+      },
+      "text_in_image": {
+        "co_hien_thi": true,
+        "so_tu_muc_tieu": 50,
+        "so_doan_muc_tieu": 10
+      }
+    }
+  },
+  "lop4": {
+    "co_offer": false,
+    "loai_uu_dai": [
+      "Không có offer"
+    ],
+    "loai_dieu_kien": [
+      "Không áp dụng (không có offer)"
+    ],
+    "kenh_nhan": [
+      "Nút CTA",
+      "Nhắn tin"
+    ],
+    "du_3_phan": "Không áp dụng (không có offer)"
+  }
+}
